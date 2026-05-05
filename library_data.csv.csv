@@ -1,0 +1,1001 @@
+user_id,user_role,book_id,book_title,author,publisher,book_category,shelf_location,borrow_date,due_date,return_date,reservation_status,overdue_status,return_status,days_overdue,fine_amount_lkr,availability_status
+1,student,ed728782-79ea-4cec-ad23-236e745caff6,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-545,13/03/2023,27/03/2023,29/03/2023,TRUE,1,Overdue,2,40,Reserved
+2,student,02903451-e16b-49e3-8afc-69cba817208d,Creative Drawing,Nisha Raj,Northern Books,art,ART-952,02/04/2022,16/04/2022,07/04/2022,TRUE,0,On time,0,0,Reserved
+3,lecturer,ba2eacff-aa53-4950-bd8d-5fe7d8a4db49,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-203,06/06/2023,06/07/2023,08/06/2023,TRUE,0,On time,0,0,Reserved
+4,student,6a350522-8b9a-4581-aaa8-48e8ec90d997,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-376,05/10/2022,19/10/2022,24/10/2022,FALSE,1,Overdue,5,100,Borrowed - Overdue
+5,student,1bcb4fa7-7e2c-41f9-8d6a-73e7c06db0ce,The Last Letter,Meera Collins,Northern Books,fiction,FIC-732,04/07/2020,18/07/2020,09/07/2020,FALSE,0,On time,0,0,Available / Returned
+6,student,3b88f23b-acea-47a0-b152-fef8c15cd092,Principles of Design,Emily Hart,Campus Publications,art,ART-485,28/10/2023,11/11/2023,15/11/2023,FALSE,1,Overdue,4,80,Borrowed - Overdue
+7,staff,d236345c-2c29-4563-b468-864cb04db7d0,Earth and Space Science,L. Anderson,EduWorld Press,science,SCI-458,11/04/2023,02/05/2023,30/04/2023,FALSE,1,Overdue,6,120,Borrowed - Overdue
+8,staff,a0c97d67-f478-4656-8241-cf4be94598a1,The Last Letter,Meera Collins,Pearl Academic Press,fiction,FIC-697,21/07/2023,11/08/2023,09/08/2023,FALSE,1,Overdue,13,260,Borrowed - Overdue
+9,student,66e82aea-b2f9-465c-808f-75e3ca7e5ddd,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-221,01/09/2022,15/09/2022,16/09/2022,TRUE,1,Overdue,1,20,Reserved
+10,student,f068d1ee-c021-4785-bd39-a2761563dbc1,Basics of Biology,Sarah Green,Global Learning House,science,SCI-796,10/07/2023,24/07/2023,16/07/2023,FALSE,0,On time,0,0,Available / Returned
+11,lecturer,189c7d11-a688-4ded-8df6-63421e04d767,Ancient Civilizations,Priya Menon,Campus Publications,history,HIS-706,19/08/2022,18/09/2022,05/09/2022,TRUE,1,Overdue,11,220,Reserved
+12,lecturer,30cdde06-61be-4054-bdee-016d456b752c,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-948,03/05/2022,02/06/2022,10/05/2022,FALSE,0,On time,0,0,Available / Returned
+13,lecturer,b9e9c236-0285-42b7-984a-08882ec33074,Basics of Biology,Sarah Green,Northern Books,science,SCI-571,14/12/2022,13/01/2023,19/12/2022,TRUE,0,On time,0,0,Reserved
+14,staff,5407120b-c070-4847-a64f-3f6ce6b2e564,Learning to Research,Maria Stone,Global Learning House,non-fiction,NF-848,09/01/2022,30/01/2022,14/01/2022,FALSE,0,On time,0,0,Available / Returned
+15,staff,5af59b26-33ab-430f-acbf-0b6bf11fd922,Basics of Biology,Sarah Green,Campus Publications,science,SCI-281,10/06/2020,01/07/2020,19/06/2020,FALSE,1,Overdue,12,240,Borrowed - Overdue
+16,lecturer,6ff5352e-dc52-4c63-95ee-455c60a78cb0,Leadership Basics,A. Jayawardena,EduWorld Press,non-fiction,NF-537,04/07/2022,03/08/2022,21/07/2022,TRUE,1,Overdue,13,260,Reserved
+17,lecturer,378c64bf-80ef-488f-944b-40df16b4b560,Art Through Time,Victor Silva,Northern Books,art,ART-641,27/07/2020,26/08/2020,08/08/2020,FALSE,1,Overdue,15,300,Borrowed - Overdue
+18,student,945274f5-e6be-45b9-b712-8234bb52f086,Midnight Pages,R. K. Fernando,Global Learning House,fiction,FIC-211,16/01/2024,30/01/2024,18/01/2024,FALSE,0,On time,0,0,Available / Returned
+19,lecturer,b49652a5-07b2-43cc-a343-a3d602cde62b,The Silent River,Anita Rao,Global Learning House,fiction,FIC-535,03/01/2025,02/02/2025,19/01/2025,FALSE,1,Overdue,8,160,Borrowed - Overdue
+20,lecturer,90ef82b4-8156-4c4a-a34d-1df5cae07ee3,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-610,11/11/2023,11/12/2023,27/11/2023,FALSE,1,Overdue,16,320,Borrowed - Overdue
+21,staff,4096c676-4694-43f2-965a-d6162c80d273,World History Overview,James Carter,Northern Books,history,HIS-675,24/07/2023,14/08/2023,27/07/2023,TRUE,0,On time,0,0,Reserved
+22,student,5c6db975-7cd8-4a3f-a35d-dc35b6a6739e,Art Through Time,Victor Silva,Northern Books,art,ART-176,10/09/2021,24/09/2021,16/09/2021,TRUE,0,On time,0,0,Reserved
+23,lecturer,9d0f8fc8-6394-41b0-923c-1244f2c85c74,Learning to Research,Maria Stone,Global Learning House,non-fiction,NF-568,25/10/2021,24/11/2021,11/11/2021,TRUE,1,Overdue,10,200,Reserved
+24,lecturer,1a307cc1-1217-4de1-8234-b24acdf56021,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-143,27/02/2020,28/03/2020,09/03/2020,TRUE,1,Overdue,11,220,Reserved
+25,student,b3564146-ad68-49ad-af77-5f91ec5d8a31,Principles of Design,Emily Hart,Northern Books,art,ART-680,28/03/2025,11/04/2025,29/03/2025,FALSE,0,On time,0,0,Available / Returned
+26,lecturer,b4f961c0-98e1-403f-bc0b-da82be245a3f,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-325,03/08/2023,02/09/2023,21/08/2023,TRUE,1,Overdue,9,180,Reserved
+27,student,5428efda-42bc-43fa-97e0-5485cd698ad6,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-982,06/07/2021,20/07/2021,09/07/2021,FALSE,0,On time,0,0,Available / Returned
+28,lecturer,15cf7450-54f8-4c14-ac97-cbdfb126756a,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-686,06/10/2020,05/11/2020,15/10/2020,TRUE,1,Overdue,8,160,Reserved
+29,staff,b0659ecb-415f-4d66-bf9a-2a54a2de993e,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-965,05/08/2020,26/08/2020,07/08/2020,FALSE,0,On time,0,0,Available / Returned
+30,lecturer,99d1b855-06a2-4090-83fd-cdb04d77dac1,Ancient Civilizations,Priya Menon,Global Learning House,history,HIS-151,04/02/2024,05/03/2024,18/02/2024,TRUE,1,Overdue,12,240,Reserved
+31,staff,78c030f4-0fc7-47fa-b722-3bd12d4253e1,The Silent River,Anita Rao,EduWorld Press,fiction,FIC-795,29/12/2024,19/01/2025,30/12/2024,TRUE,0,On time,0,0,Reserved
+32,staff,403ba40e-ddda-4b4b-8550-65c41d799227,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-910,03/07/2020,24/07/2020,19/07/2020,TRUE,1,Overdue,16,320,Reserved
+33,lecturer,c4712426-e35c-4a1c-9226-9e14873036ff,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-829,13/09/2024,13/10/2024,25/09/2024,FALSE,1,Overdue,9,180,Borrowed - Overdue
+34,lecturer,1bcf1313-acbc-4e1f-a61c-fa9eccab9420,Principles of Design,Emily Hart,Pearl Academic Press,art,ART-535,11/06/2021,11/07/2021,26/06/2021,FALSE,1,Overdue,19,380,Borrowed - Overdue
+35,lecturer,1a858966-b403-4417-b229-c4343946e592,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-611,17/03/2022,16/04/2022,05/04/2022,TRUE,1,Overdue,13,260,Reserved
+36,student,d06580ff-6693-4668-b1f4-22025052ad26,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-642,30/07/2021,13/08/2021,06/08/2021,FALSE,0,On time,0,0,Available / Returned
+37,student,e67de719-fe80-4832-b5c9-e6b73c3e167f,Basics of Biology,Sarah Green,Global Learning House,science,SCI-471,29/04/2020,13/05/2020,18/05/2020,TRUE,1,Overdue,5,100,Reserved
+38,staff,9e8a749e-9693-490c-a898-3d131f8b01ae,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-481,14/12/2021,04/01/2022,20/12/2021,TRUE,0,On time,0,0,Reserved
+39,student,588f0d34-8e5c-42b5-9f5e-2ccfc4d8a332,Principles of Design,Emily Hart,Campus Publications,art,ART-130,02/11/2024,16/11/2024,12/11/2024,TRUE,1,Overdue,10,200,Reserved
+40,lecturer,7cfae727-49c9-4207-a3c0-ee0cd0e4bc67,Art Through Time,Victor Silva,Campus Publications,art,ART-896,24/11/2022,24/12/2022,01/12/2022,TRUE,0,On time,0,0,Reserved
+41,student,6c84f847-6d26-449c-9100-6169fb91a9ae,The Last Letter,Meera Collins,Global Learning House,fiction,FIC-397,19/01/2024,02/02/2024,26/01/2024,TRUE,0,On time,0,0,Reserved
+42,staff,5393fb46-e056-41f3-8e2e-fbf3ead1a998,Ancient Civilizations,Priya Menon,Campus Publications,history,HIS-611,29/01/2022,19/02/2022,15/02/2022,FALSE,1,Overdue,17,340,Borrowed - Overdue
+43,student,f0d06384-86cc-4039-bacf-4cc9bc6918d1,World History Overview,James Carter,Campus Publications,history,HIS-590,10/06/2020,24/06/2020,11/06/2020,TRUE,0,On time,0,0,Reserved
+44,student,cefefa8a-17a1-4839-9462-910601ca004a,Ancient Civilizations,Priya Menon,EduWorld Press,history,HIS-336,31/01/2020,14/02/2020,12/02/2020,FALSE,1,Overdue,18,360,Borrowed - Overdue
+45,staff,29062e2a-e20c-4db6-9b4d-475dcecf5ed3,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-754,02/01/2025,23/01/2025,12/01/2025,TRUE,1,Overdue,14,280,Reserved
+46,student,7c6180d8-3a76-48e9-855e-9ac459b8b685,Ancient Civilizations,Priya Menon,EduWorld Press,history,HIS-226,27/12/2022,10/01/2023,14/01/2023,TRUE,1,Overdue,4,80,Reserved
+47,student,a4ccd920-56e6-468e-add2-fc59a3493ef7,Modern Art Guide,Laura King,Global Learning House,art,ART-138,27/01/2021,10/02/2021,02/02/2021,FALSE,0,On time,0,0,Available / Returned
+48,lecturer,dd56fc57-168e-46b3-8795-9ac0ca6ccbeb,Learning to Research,Maria Stone,EduWorld Press,non-fiction,NF-723,12/04/2023,12/05/2023,22/04/2023,FALSE,1,Overdue,11,220,Borrowed - Overdue
+49,staff,488a7a0a-4a9a-4536-a5f1-26dc8a425783,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-990,31/05/2023,21/06/2023,11/06/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+50,staff,78ca698f-8699-4140-9497-61f8814ed526,Earth and Space Science,L. Anderson,Northern Books,science,SCI-373,20/01/2020,10/02/2020,02/02/2020,TRUE,1,Overdue,6,120,Reserved
+51,lecturer,746b79aa-b654-46f9-9f51-3b20b16e5304,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-753,01/07/2023,31/07/2023,10/07/2023,TRUE,1,Overdue,19,380,Reserved
+52,student,a4d81b53-e1b4-42f0-b2c1-9be6a514d6a3,Modern Art Guide,Laura King,Global Learning House,art,ART-548,04/12/2023,18/12/2023,13/12/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+53,student,43d2ae6d-9963-41d0-8b20-3a57f9489455,Modern Art Guide,Laura King,Global Learning House,art,ART-493,14/03/2022,28/03/2022,02/04/2022,TRUE,1,Overdue,5,100,Reserved
+54,staff,a0c10a90-304d-4afc-a3ca-14c32f2721f9,Principles of Design,Emily Hart,Global Learning House,art,ART-315,28/03/2024,18/04/2024,04/04/2024,TRUE,0,On time,0,0,Reserved
+55,lecturer,70b0bb07-b7a8-47e9-b14a-a6edfce8ae10,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-577,02/10/2020,01/11/2020,09/10/2020,TRUE,0,On time,0,0,Reserved
+56,staff,4dd62775-6c66-471e-8fff-c9edaeb6547f,Earth and Space Science,L. Anderson,Northern Books,science,SCI-243,17/11/2022,08/12/2022,07/12/2022,TRUE,1,Overdue,3,60,Reserved
+57,staff,0d8b7088-6f83-42c4-a527-28b81e4519af,Cultural Heritage,Latha Raman,Campus Publications,history,HIS-724,04/01/2021,25/01/2021,08/01/2021,TRUE,0,On time,0,0,Reserved
+58,student,065b33bf-4ba5-44f9-802e-615710ec20c9,Art Through Time,Victor Silva,Global Learning House,art,ART-531,26/03/2022,09/04/2022,14/04/2022,FALSE,1,Overdue,5,100,Borrowed - Overdue
+59,student,50940536-5cad-4904-81e9-fb258ae90dba,History of Sri Lanka,D. Senanayake,Northern Books,history,HIS-127,21/01/2024,04/02/2024,08/02/2024,FALSE,1,Overdue,4,80,Borrowed - Overdue
+60,staff,72e9f9a0-fbb2-41ac-902f-4db7339c84fd,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-411,24/09/2024,15/10/2024,07/10/2024,FALSE,1,Overdue,16,320,Borrowed - Overdue
+61,lecturer,7d132742-8a10-4b3e-a835-eb555766dcbf,The Last Letter,Meera Collins,Campus Publications,fiction,FIC-312,27/07/2020,26/08/2020,07/08/2020,FALSE,1,Overdue,2,40,Borrowed - Overdue
+62,staff,066bfa13-5da6-41e4-a62b-1fa52e13ddca,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-511,24/06/2021,15/07/2021,14/07/2021,FALSE,1,Overdue,13,260,Borrowed - Overdue
+63,staff,6dc214be-d69d-4fe2-bd61-9f4cbcc846c8,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-881,27/08/2022,17/09/2022,03/09/2022,TRUE,0,On time,0,0,Reserved
+64,staff,b9f45299-2aac-4c4e-84a9-7696245e2aba,Modern Art Guide,Laura King,EduWorld Press,art,ART-238,15/06/2022,06/07/2022,16/06/2022,TRUE,0,On time,0,0,Reserved
+65,student,629d82cf-985e-4734-a4a0-17eba2200502,Modern Asia,Robert Adams,Campus Publications,history,HIS-323,29/06/2022,13/07/2022,30/06/2022,FALSE,0,On time,0,0,Available / Returned
+66,lecturer,76bb136f-63bd-4065-a16a-b80537ae3f2b,Color and Composition,A. Silva,Global Learning House,art,ART-944,30/10/2023,29/11/2023,04/11/2023,TRUE,0,On time,0,0,Reserved
+67,staff,6225dbf2-37e3-4406-a7ce-1fbbf031d53b,Modern Asia,Robert Adams,Northern Books,history,HIS-618,14/12/2020,04/01/2021,18/12/2020,TRUE,0,On time,0,0,Reserved
+68,staff,9bbf98c6-09bd-40d8-a353-46124d7fb156,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-357,08/06/2020,29/06/2020,17/06/2020,FALSE,1,Overdue,18,360,Borrowed - Overdue
+69,student,0d1ab944-0cf7-4b93-8652-70ebaa853ee8,Introduction to Physics,Dr. Alan Reed,EduWorld Press,science,SCI-320,08/11/2024,22/11/2024,21/11/2024,TRUE,1,Overdue,2,40,Reserved
+70,lecturer,8bbb5c6f-4268-4216-9983-9fedb9919072,Digital Society,Kevin Brown,Global Learning House,non-fiction,NF-411,29/05/2023,28/06/2023,10/06/2023,FALSE,1,Overdue,12,240,Borrowed - Overdue
+71,student,b8a64e09-3c87-4edc-a5e8-30fd159a1f12,Principles of Design,Emily Hart,EduWorld Press,art,ART-435,28/08/2022,11/09/2022,12/09/2022,FALSE,1,Overdue,1,20,Borrowed - Overdue
+72,student,a28b2502-1217-4a67-9cd9-00ea952f6bf3,World History Overview,James Carter,Global Learning House,history,HIS-975,03/01/2025,17/01/2025,21/01/2025,FALSE,1,Overdue,4,80,Borrowed - Overdue
+73,student,ebc789d6-bcae-45a9-8ddf-934a314366ac,Communication Skills,Peter Clarke,Northern Books,non-fiction,NF-999,13/05/2021,27/05/2021,27/05/2021,TRUE,1,Overdue,5,100,Reserved
+74,staff,06a75f30-5967-4d1c-b0cf-69e3b67e2cf8,Modern Art Guide,Laura King,Northern Books,art,ART-473,07/10/2023,28/10/2023,12/10/2023,FALSE,0,On time,0,0,Available / Returned
+75,lecturer,7ec70de8-385f-4db0-825a-9e9b5617bba2,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-946,27/10/2024,26/11/2024,29/10/2024,TRUE,0,On time,0,0,Reserved
+76,student,2a7e9e16-f449-4789-b279-223894c9bf59,Color and Composition,A. Silva,Northern Books,art,ART-824,09/05/2023,23/05/2023,17/05/2023,TRUE,1,Overdue,16,320,Reserved
+77,student,e142e38a-a359-44ac-98ff-85823e4875a8,Communication Skills,Peter Clarke,Campus Publications,non-fiction,NF-574,04/03/2022,18/03/2022,22/03/2022,FALSE,1,Overdue,4,80,Borrowed - Overdue
+78,student,2fe3988e-64e0-45d2-a729-bde1804b20c8,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-743,29/01/2020,12/02/2020,05/02/2020,FALSE,0,On time,0,0,Available / Returned
+79,student,1efa5f36-45f2-4275-9a40-aa2dc931feb7,The Last Letter,Meera Collins,Global Learning House,fiction,FIC-152,11/11/2022,25/11/2022,27/11/2022,TRUE,1,Overdue,2,40,Reserved
+80,staff,72920b42-2737-4483-b4a7-841b6758fc02,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-534,19/01/2023,09/02/2023,30/01/2023,FALSE,1,Overdue,13,260,Borrowed - Overdue
+81,staff,8b803044-ca35-447e-abcc-0d0a208007eb,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-340,04/08/2023,25/08/2023,06/08/2023,FALSE,0,On time,0,0,Available / Returned
+82,lecturer,2c356203-cf3d-4c0f-9204-6d0177f7eadf,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-732,11/01/2022,10/02/2022,20/01/2022,FALSE,1,Overdue,6,120,Borrowed - Overdue
+83,lecturer,b1451dd5-9995-4c98-a367-cd4ade3076dd,Principles of Design,Emily Hart,Northern Books,art,ART-430,20/04/2023,20/05/2023,10/05/2023,TRUE,1,Overdue,20,400,Reserved
+84,lecturer,b46f4bef-9018-4eea-93ff-24f27e999132,Creative Drawing,Nisha Raj,Pearl Academic Press,art,ART-762,12/11/2020,12/12/2020,13/11/2020,TRUE,0,On time,0,0,Reserved
+85,student,2a9fd75f-9e2f-4ea9-9cfc-a71c86f2f7a8,World History Overview,James Carter,Northern Books,history,HIS-165,06/11/2021,20/11/2021,26/11/2021,FALSE,1,Overdue,6,120,Borrowed - Overdue
+86,student,83285bfd-7399-489b-8c11-1d354ff7eaaf,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-549,02/07/2023,16/07/2023,18/07/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+87,staff,46181f84-cf40-407f-8617-923497c54de8,Modern Asia,Robert Adams,EduWorld Press,history,HIS-273,31/01/2022,21/02/2022,09/02/2022,FALSE,1,Overdue,17,340,Borrowed - Overdue
+88,staff,768c63ee-0467-4710-9849-949d9c2b6a6c,Midnight Pages,R. K. Fernando,Global Learning House,fiction,FIC-671,21/11/2022,12/12/2022,05/12/2022,FALSE,1,Overdue,17,340,Borrowed - Overdue
+89,student,4b5429fe-35bd-49b7-88c6-1f913d2e3957,Basics of Biology,Sarah Green,Global Learning House,science,SCI-736,09/08/2023,23/08/2023,22/08/2023,TRUE,1,Overdue,17,340,Reserved
+90,student,523a130c-7299-42a5-bb0e-e28acdbf81fb,Beyond the Gate,N. Perera,Campus Publications,fiction,FIC-699,11/07/2021,25/07/2021,18/07/2021,FALSE,0,On time,0,0,Available / Returned
+91,student,2ca6b7d7-abdc-44e5-9873-9b39344671fd,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-423,28/02/2020,13/03/2020,09/03/2020,TRUE,1,Overdue,10,200,Reserved
+92,lecturer,3db703fe-9d35-400a-ac3e-1cac913b5ae1,Island Dreams,S. Wijesinghe,EduWorld Press,fiction,FIC-443,12/06/2023,12/07/2023,17/06/2023,TRUE,0,On time,0,0,Reserved
+93,staff,c3fa5d00-cc18-4ed9-b297-97da1a8091c6,Creative Drawing,Nisha Raj,Global Learning House,art,ART-477,04/09/2020,25/09/2020,18/09/2020,FALSE,1,Overdue,13,260,Borrowed - Overdue
+94,lecturer,89bec0db-a885-49fc-9455-f3877b72ca78,Color and Composition,A. Silva,Campus Publications,art,ART-809,05/11/2024,05/12/2024,06/11/2024,TRUE,0,On time,0,0,Reserved
+95,staff,baf28394-a4cd-4fd1-9a8c-3b2e8cf3e9c4,Earth and Space Science,L. Anderson,EduWorld Press,science,SCI-193,10/05/2021,31/05/2021,15/05/2021,TRUE,0,On time,0,0,Reserved
+96,lecturer,74dec5dc-a38e-45a5-b97b-3e449e7b1848,Beyond the Gate,N. Perera,EduWorld Press,fiction,FIC-159,13/09/2023,13/10/2023,24/09/2023,TRUE,1,Overdue,9,180,Reserved
+97,staff,dbb6d158-4408-4699-aea3-7222f64abd91,Principles of Design,Emily Hart,EduWorld Press,art,ART-675,30/09/2024,21/10/2024,13/10/2024,TRUE,1,Overdue,17,340,Reserved
+98,student,2c6699d0-4292-4431-9b12-d13e3cee7340,World History Overview,James Carter,Northern Books,history,HIS-305,22/09/2024,06/10/2024,30/09/2024,TRUE,1,Overdue,5,100,Reserved
+99,student,c656dd74-2aea-469c-9525-202b395b8134,Leadership Basics,A. Jayawardena,EduWorld Press,non-fiction,NF-492,26/05/2020,09/06/2020,29/05/2020,TRUE,0,On time,0,0,Reserved
+100,lecturer,b2546b72-46de-43d2-91f6-7739f72d7215,The Last Letter,Meera Collins,Pearl Academic Press,fiction,FIC-657,13/04/2024,13/05/2024,02/05/2024,TRUE,1,Overdue,5,100,Reserved
+101,student,b614b99b-6cbe-4183-9cad-e3674d6b32ae,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-985,06/07/2021,20/07/2021,16/07/2021,FALSE,1,Overdue,5,100,Borrowed - Overdue
+102,student,9af767ff-21e7-4c8d-abfe-72fa81c12e6b,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-257,24/02/2021,10/03/2021,26/02/2021,TRUE,0,On time,0,0,Reserved
+103,staff,4d0a18c0-9c86-44a4-81dc-7447812fa419,World History Overview,James Carter,Global Learning House,history,HIS-510,27/10/2023,17/11/2023,16/11/2023,FALSE,1,Overdue,17,340,Borrowed - Overdue
+104,lecturer,1fd565e7-52e5-4718-bd3e-dfa47bce812a,Communication Skills,Peter Clarke,EduWorld Press,non-fiction,NF-964,04/01/2023,03/02/2023,15/01/2023,TRUE,1,Overdue,9,180,Reserved
+105,student,1337aa3c-52ad-45ec-8e2e-654f8d9182bb,Learning to Research,Maria Stone,EduWorld Press,non-fiction,NF-393,07/09/2021,21/09/2021,21/09/2021,TRUE,1,Overdue,7,140,Reserved
+106,staff,49f237f7-c8e3-43e0-b922-d2713c1deeb3,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-912,24/02/2023,17/03/2023,12/03/2023,TRUE,1,Overdue,16,320,Reserved
+107,student,51369d2b-ca91-45c7-a488-ed97cc4a2fbf,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-954,06/04/2024,20/04/2024,15/04/2024,TRUE,1,Overdue,14,280,Reserved
+108,lecturer,6a45057d-3758-43fa-9b6c-524daf8c31da,Cultural Heritage,Latha Raman,Campus Publications,history,HIS-639,24/03/2023,23/04/2023,01/04/2023,TRUE,1,Overdue,18,360,Reserved
+109,lecturer,7f3d5a07-4ce4-4d62-b560-db2ebf8751fe,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-371,30/10/2020,29/11/2020,17/11/2020,FALSE,1,Overdue,10,200,Borrowed - Overdue
+110,student,0cb5e6c0-3e60-426b-859f-e3efe98cb3c7,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-829,05/04/2024,19/04/2024,17/04/2024,TRUE,1,Overdue,4,80,Reserved
+111,staff,94ecd6ca-feef-454f-aa52-f28ae0098d73,Beyond the Gate,N. Perera,Campus Publications,fiction,FIC-854,31/07/2022,21/08/2022,13/08/2022,FALSE,1,Overdue,12,240,Borrowed - Overdue
+112,student,3fc16527-abc4-4e6a-83d2-f4af28666406,Ancient Civilizations,Priya Menon,Campus Publications,history,HIS-676,10/05/2024,24/05/2024,26/05/2024,FALSE,1,Overdue,2,40,Borrowed - Overdue
+113,lecturer,8537a03f-fc26-49ad-9e03-bf268c7f789f,History of Sri Lanka,D. Senanayake,Global Learning House,history,HIS-967,14/09/2022,14/10/2022,22/09/2022,FALSE,1,Overdue,7,140,Borrowed - Overdue
+114,student,cfecf6ea-1659-431c-b1a2-7dbece7622be,World History Overview,James Carter,EduWorld Press,history,HIS-425,22/02/2020,07/03/2020,10/03/2020,FALSE,1,Overdue,3,60,Borrowed - Overdue
+115,lecturer,62d6ed4b-610d-4948-ab7a-42a01a9bb54b,Modern Asia,Robert Adams,EduWorld Press,history,HIS-878,18/09/2021,18/10/2021,02/10/2021,FALSE,1,Overdue,8,160,Borrowed - Overdue
+116,lecturer,c2593ef5-f893-4917-bb9e-fa3e61d58295,Chemistry in Daily Life,Prof. David Lee,EduWorld Press,science,SCI-202,15/10/2020,14/11/2020,29/10/2020,TRUE,1,Overdue,2,40,Reserved
+117,lecturer,011adc42-9d74-44c8-b7c0-45912206afc7,Cultural Heritage,Latha Raman,Campus Publications,history,HIS-919,16/07/2022,15/08/2022,01/08/2022,FALSE,1,Overdue,9,180,Borrowed - Overdue
+118,student,6b443787-b61a-4de4-85c0-b4c22b669233,Creative Drawing,Nisha Raj,Campus Publications,art,ART-302,10/03/2022,24/03/2022,14/03/2022,TRUE,0,On time,0,0,Reserved
+119,staff,0e68c106-6d71-4df5-9bf3-8b89a98fcd9e,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-112,07/04/2022,28/04/2022,18/04/2022,TRUE,1,Overdue,20,400,Reserved
+120,student,e7196143-6df0-41f6-9511-e1543a4a69f3,Modern Art Guide,Laura King,Northern Books,art,ART-503,04/10/2023,18/10/2023,07/10/2023,TRUE,0,On time,0,0,Reserved
+121,staff,f54b5cd8-aa62-42ae-a20a-0173874aed49,Modern Art Guide,Laura King,EduWorld Press,art,ART-228,08/07/2024,29/07/2024,09/07/2024,TRUE,0,On time,0,0,Reserved
+122,student,fdcfd052-b5d1-45b7-9328-3a8e96fef90d,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-884,04/02/2023,18/02/2023,10/02/2023,FALSE,0,On time,0,0,Available / Returned
+123,staff,2fe38992-09d1-48b8-96c6-589b8188a43d,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-395,21/10/2021,11/11/2021,09/11/2021,TRUE,1,Overdue,11,220,Reserved
+124,student,baf3d32f-8129-4ab2-8705-9fcf1b56e496,Creative Drawing,Nisha Raj,Campus Publications,art,ART-717,23/07/2021,06/08/2021,02/08/2021,TRUE,1,Overdue,11,220,Reserved
+125,staff,75376c90-3327-47f1-8629-0862346173bd,Midnight Pages,R. K. Fernando,Northern Books,fiction,FIC-416,02/02/2022,23/02/2022,10/02/2022,FALSE,1,Overdue,8,160,Borrowed - Overdue
+126,lecturer,f7f6ce37-806d-448f-ae3a-07b014802d78,Art Through Time,Victor Silva,Pearl Academic Press,art,ART-641,13/08/2023,12/09/2023,14/08/2023,FALSE,0,On time,0,0,Available / Returned
+127,lecturer,0ca6f33f-ad48-4ad6-98d5-ea2ecd249dde,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-146,26/06/2023,26/07/2023,01/07/2023,FALSE,0,On time,0,0,Available / Returned
+128,staff,cc04b09c-71b3-4097-817f-40a67c60bdcb,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-900,17/07/2023,07/08/2023,22/07/2023,TRUE,0,On time,0,0,Reserved
+129,lecturer,3ee8b3eb-c50e-426b-b6ae-dedc5e2a0b66,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-554,23/03/2021,22/04/2021,03/04/2021,FALSE,1,Overdue,4,80,Borrowed - Overdue
+130,lecturer,a19772da-8980-4b5a-8776-4f2de3af5575,Modern Asia,Robert Adams,Northern Books,history,HIS-428,08/04/2021,08/05/2021,18/04/2021,FALSE,1,Overdue,11,220,Borrowed - Overdue
+131,staff,96920ffd-e2f7-4383-b4a7-3f1c340419a9,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-608,19/11/2024,10/12/2024,21/11/2024,TRUE,0,On time,0,0,Reserved
+132,staff,15a24982-5de0-408f-94ed-7697eca49fdd,Modern Asia,Robert Adams,Global Learning House,history,HIS-583,11/12/2022,01/01/2023,19/12/2022,FALSE,1,Overdue,15,300,Borrowed - Overdue
+133,lecturer,bd19dace-c9f1-4c32-92ce-d581e24fb27b,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-806,21/11/2024,21/12/2024,09/12/2024,FALSE,1,Overdue,12,240,Borrowed - Overdue
+134,lecturer,a29b91a9-d7c2-4bfb-bb02-aeee14eab2e7,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-610,16/04/2022,16/05/2022,24/04/2022,FALSE,1,Overdue,12,240,Borrowed - Overdue
+135,student,883bfb7a-1e92-4c24-97ad-c928ecd54223,Earth and Space Science,L. Anderson,Global Learning House,science,SCI-948,23/03/2025,06/04/2025,12/04/2025,FALSE,1,Overdue,6,120,Borrowed - Overdue
+136,student,62d505ad-15e0-4bfb-804c-99d0915125a5,The Last Letter,Meera Collins,Campus Publications,fiction,FIC-267,27/12/2021,10/01/2022,12/01/2022,FALSE,1,Overdue,2,40,Borrowed - Overdue
+137,student,1afb9186-874f-4bac-9078-b816e9ef748f,Chemistry in Daily Life,Prof. David Lee,Global Learning House,science,SCI-707,23/07/2023,06/08/2023,29/07/2023,FALSE,0,On time,0,0,Available / Returned
+138,student,fb90522e-3d28-426a-ac0a-c5d80feb675f,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-640,08/06/2021,22/06/2021,22/06/2021,TRUE,1,Overdue,16,320,Reserved
+139,student,6ce634f1-d550-448f-9d70-baf6815059e8,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-620,12/11/2023,26/11/2023,25/11/2023,TRUE,1,Overdue,18,360,Reserved
+140,lecturer,72b3abfe-31fc-44b9-a538-dccd8fb6c86d,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-147,09/06/2022,09/07/2022,26/06/2022,TRUE,1,Overdue,2,40,Reserved
+141,student,59a05910-cf9c-495b-9e00-2fa4c2413743,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-451,15/10/2024,29/10/2024,23/10/2024,FALSE,1,Overdue,18,360,Borrowed - Overdue
+142,lecturer,33e7b593-cacb-44b8-ad6d-248eb212b199,The Silent River,Anita Rao,Global Learning House,fiction,FIC-285,14/08/2022,13/09/2022,02/09/2022,FALSE,1,Overdue,13,260,Borrowed - Overdue
+143,student,277936ad-06cb-44a7-8b65-c4321f97c155,Island Dreams,S. Wijesinghe,EduWorld Press,fiction,FIC-983,24/09/2020,08/10/2020,13/10/2020,FALSE,1,Overdue,5,100,Borrowed - Overdue
+144,lecturer,a9de27f5-2d4d-47b9-a39e-7ee2df19519d,Earth and Space Science,L. Anderson,Global Learning House,science,SCI-893,24/11/2024,24/12/2024,04/12/2024,TRUE,1,Overdue,8,160,Reserved
+145,staff,f2757ec1-af72-4691-9790-848c50faabad,World History Overview,James Carter,EduWorld Press,history,HIS-205,05/02/2022,26/02/2022,24/02/2022,TRUE,1,Overdue,2,40,Reserved
+146,staff,9b77ff6f-437f-44ed-974f-6499b7ac4e96,Communication Skills,Peter Clarke,Pearl Academic Press,non-fiction,NF-269,29/07/2024,19/08/2024,17/08/2024,TRUE,1,Overdue,7,140,Reserved
+147,lecturer,8dcf8b7b-ded4-4d71-aa05-cfad96245c3a,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-896,04/02/2025,06/03/2025,17/02/2025,TRUE,1,Overdue,2,40,Reserved
+148,staff,fd3802e5-8649-43ec-ac7a-d0bc47448400,Island Dreams,S. Wijesinghe,EduWorld Press,fiction,FIC-818,27/01/2025,17/02/2025,05/02/2025,TRUE,1,Overdue,8,160,Reserved
+149,staff,d00d6886-7ca4-4dbb-936b-389f576992a7,Beyond the Gate,N. Perera,EduWorld Press,fiction,FIC-189,02/10/2023,23/10/2023,12/10/2023,TRUE,1,Overdue,4,80,Reserved
+150,staff,e1f5b880-4fab-4bd5-8e85-94f819142d24,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-614,17/09/2023,08/10/2023,18/09/2023,TRUE,0,On time,0,0,Reserved
+151,staff,dedc58dd-b27f-4a07-b27d-f104bd12b596,Basics of Biology,Sarah Green,Northern Books,science,SCI-861,06/05/2023,27/05/2023,12/05/2023,FALSE,0,On time,0,0,Available / Returned
+152,staff,3434b5f8-b746-4053-aa7e-99d0847529df,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-971,23/12/2023,13/01/2024,04/01/2024,TRUE,1,Overdue,20,400,Reserved
+153,staff,35c20d2b-4d67-4ae1-9323-4bb9d511b168,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-244,07/10/2024,28/10/2024,24/10/2024,TRUE,1,Overdue,9,180,Reserved
+154,student,f0e95e9a-521a-45e9-95bc-c7d4553ffb68,Color and Composition,A. Silva,Campus Publications,art,ART-349,03/03/2023,17/03/2023,17/03/2023,TRUE,1,Overdue,14,280,Reserved
+155,lecturer,45845269-7197-49c1-8a8a-4197108612c8,Earth and Space Science,L. Anderson,Campus Publications,science,SCI-443,02/11/2021,02/12/2021,14/11/2021,FALSE,1,Overdue,19,380,Borrowed - Overdue
+156,student,55a171c2-d74a-471f-b9f7-8f1c5d157e9c,Midnight Pages,R. K. Fernando,Northern Books,fiction,FIC-911,15/04/2021,29/04/2021,22/04/2021,TRUE,0,On time,0,0,Reserved
+157,staff,25684091-7a46-4995-9b15-ea093f651829,Art Through Time,Victor Silva,EduWorld Press,art,ART-811,18/07/2022,08/08/2022,01/08/2022,FALSE,1,Overdue,15,300,Borrowed - Overdue
+158,staff,1669dcf3-b765-4f3b-8193-f61d41482d00,Art Through Time,Victor Silva,Northern Books,art,ART-156,28/03/2023,18/04/2023,06/04/2023,TRUE,1,Overdue,17,340,Reserved
+159,student,901aea63-935e-490a-8a84-99a8daecf9a3,Color and Composition,A. Silva,Global Learning House,art,ART-244,14/05/2023,28/05/2023,20/05/2023,TRUE,0,On time,0,0,Reserved
+160,lecturer,6e8f14dc-fe42-46e2-8648-3deb522d9623,Creative Drawing,Nisha Raj,Pearl Academic Press,art,ART-132,04/08/2024,03/09/2024,13/08/2024,TRUE,1,Overdue,6,120,Reserved
+161,lecturer,073f7ac3-5d4f-4773-a73f-06b34417c4b8,Midnight Pages,R. K. Fernando,Global Learning House,fiction,FIC-751,26/12/2023,25/01/2024,29/12/2023,TRUE,0,On time,0,0,Reserved
+162,student,7548c5bc-5328-4dfb-806e-c36fc838897d,Communication Skills,Peter Clarke,Campus Publications,non-fiction,NF-699,17/09/2024,01/10/2024,22/09/2024,FALSE,0,On time,0,0,Available / Returned
+163,student,d1792694-cf34-4dc5-966e-3b9b5c2f7327,History of Sri Lanka,D. Senanayake,Pearl Academic Press,history,HIS-857,11/03/2022,25/03/2022,12/03/2022,FALSE,0,On time,0,0,Available / Returned
+164,student,c8266f9f-97b2-4ade-b27c-04a974f47232,Introduction to Physics,Dr. Alan Reed,Northern Books,science,SCI-430,23/06/2024,07/07/2024,01/07/2024,TRUE,1,Overdue,11,220,Reserved
+165,lecturer,8f59bec1-395d-4ce5-b98c-9af99aae387e,Color and Composition,A. Silva,Pearl Academic Press,art,ART-989,04/11/2023,04/12/2023,06/11/2023,TRUE,0,On time,0,0,Reserved
+166,student,a96dc874-7c3d-4d9a-b695-6fcd296af5d0,Communication Skills,Peter Clarke,EduWorld Press,non-fiction,NF-459,14/03/2020,28/03/2020,17/03/2020,TRUE,0,On time,0,0,Reserved
+167,staff,4b4d0412-ab71-4716-bdae-a6b9cebbe48f,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-897,06/08/2023,27/08/2023,22/08/2023,TRUE,1,Overdue,14,280,Reserved
+168,staff,4e661083-70c4-4f79-8456-0dfee912c94c,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-374,02/03/2024,23/03/2024,06/03/2024,FALSE,0,On time,0,0,Available / Returned
+169,lecturer,6ed3c4e7-bc09-436e-88b4-732d1b6f960c,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-505,30/12/2024,29/01/2025,15/01/2025,FALSE,1,Overdue,6,120,Borrowed - Overdue
+170,student,942e5807-39d8-4e25-821b-cb42016fea0b,Computer Science Fundamentals,M. Kumar,Pearl Academic Press,science,SCI-224,10/03/2020,24/03/2020,16/03/2020,FALSE,0,On time,0,0,Available / Returned
+171,lecturer,166d8b5b-fb2d-4ed2-b0a1-59d88242a543,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-246,16/02/2023,18/03/2023,07/03/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+172,staff,03f437b6-7aaf-453a-a851-b85c7d9deae6,Principles of Design,Emily Hart,EduWorld Press,art,ART-565,09/12/2024,30/12/2024,15/12/2024,TRUE,0,On time,0,0,Reserved
+173,lecturer,6bb8c44c-9cc7-4b7d-8a7f-d50662c553b4,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-915,15/01/2021,14/02/2021,24/01/2021,TRUE,1,Overdue,16,320,Reserved
+174,student,e0256ece-992c-4a6c-b2f5-75dcce07315b,Midnight Pages,R. K. Fernando,Global Learning House,fiction,FIC-521,28/12/2023,11/01/2024,16/01/2024,TRUE,1,Overdue,5,100,Reserved
+175,staff,fabd6b39-5ec2-4b8d-b955-0d53c9840fd5,The Silent River,Anita Rao,Global Learning House,fiction,FIC-940,04/07/2024,25/07/2024,21/07/2024,TRUE,1,Overdue,12,240,Reserved
+176,student,809f9e4f-9aee-4a4e-9cf1-f166ac393daf,Modern Art Guide,Laura King,Global Learning House,art,ART-503,26/08/2024,09/09/2024,12/09/2024,TRUE,1,Overdue,3,60,Reserved
+177,lecturer,a0634554-a6d9-4636-986a-b3a31bb9256f,Art Through Time,Victor Silva,Northern Books,art,ART-636,16/07/2020,15/08/2020,05/08/2020,TRUE,1,Overdue,6,120,Reserved
+178,staff,372c68c2-c38b-4d22-856e-f6ed50ceb21b,Basics of Biology,Sarah Green,Northern Books,science,SCI-936,09/07/2021,30/07/2021,16/07/2021,FALSE,0,On time,0,0,Available / Returned
+179,student,9df9fc0a-a50f-420f-820e-576719e507e6,Computer Science Fundamentals,M. Kumar,Northern Books,science,SCI-109,15/11/2020,29/11/2020,29/11/2020,FALSE,1,Overdue,4,80,Borrowed - Overdue
+180,lecturer,a83ab243-fb48-4d6c-b4f0-1ed589cfccaa,Basics of Biology,Sarah Green,Northern Books,science,SCI-536,03/06/2023,03/07/2023,21/06/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+181,student,fde49b93-d3c6-4062-9c5a-c03311ad24b7,World History Overview,James Carter,Campus Publications,history,HIS-290,18/05/2022,01/06/2022,24/05/2022,FALSE,0,On time,0,0,Available / Returned
+182,staff,84629672-ae2c-4f12-a4d9-4388c4f200f2,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-568,04/01/2024,25/01/2024,17/01/2024,TRUE,1,Overdue,11,220,Reserved
+183,staff,3a40aba3-7410-4e38-9cc4-9f9844834e9a,Learning to Research,Maria Stone,Global Learning House,non-fiction,NF-323,02/11/2021,23/11/2021,21/11/2021,TRUE,1,Overdue,15,300,Reserved
+184,lecturer,de09b35c-17f7-48b3-809b-954a8030855c,Computer Science Fundamentals,M. Kumar,Pearl Academic Press,science,SCI-624,14/05/2020,13/06/2020,30/05/2020,FALSE,1,Overdue,18,360,Borrowed - Overdue
+185,student,11e54225-400f-4b66-bcb6-441cf565ea76,Communication Skills,Peter Clarke,Pearl Academic Press,non-fiction,NF-124,10/05/2024,24/05/2024,17/05/2024,TRUE,0,On time,0,0,Reserved
+186,staff,dfaa1330-ecdc-40c5-9d01-94d08b172182,Art Through Time,Victor Silva,EduWorld Press,art,ART-241,02/03/2023,23/03/2023,03/03/2023,TRUE,0,On time,0,0,Reserved
+187,staff,88ea0fca-92ea-495e-978b-c8364aedbccc,Modern Asia,Robert Adams,Campus Publications,history,HIS-333,14/09/2021,05/10/2021,25/09/2021,TRUE,1,Overdue,7,140,Reserved
+188,student,92cb4e2d-ca7a-42bf-9b58-983e80724d55,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-758,08/01/2024,22/01/2024,10/01/2024,FALSE,0,On time,0,0,Available / Returned
+189,lecturer,31c7d90a-07b6-4483-b109-8975faaf98c3,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-148,24/03/2023,23/04/2023,29/03/2023,FALSE,0,On time,0,0,Available / Returned
+190,lecturer,c7550c0f-40f3-43a4-bd33-d3885a1ef1f0,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-733,16/02/2021,18/03/2021,19/02/2021,TRUE,0,On time,0,0,Reserved
+191,student,44d14df9-b6f5-485b-aa4c-d500c2de9807,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-562,11/04/2023,25/04/2023,24/04/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+192,student,c6bd2402-23f2-4b6b-94fe-ac422178bb94,Introduction to Physics,Dr. Alan Reed,EduWorld Press,science,SCI-650,12/12/2023,26/12/2023,28/12/2023,TRUE,1,Overdue,2,40,Reserved
+193,student,54c5f0d4-ce75-40dc-a8a8-6a8bba6483a7,Modern Asia,Robert Adams,Northern Books,history,HIS-273,05/02/2022,19/02/2022,20/02/2022,TRUE,1,Overdue,1,20,Reserved
+194,student,12929af8-e53c-456b-b5b9-b1835ca14684,Art Through Time,Victor Silva,EduWorld Press,art,ART-401,30/06/2022,14/07/2022,08/07/2022,FALSE,1,Overdue,16,320,Borrowed - Overdue
+195,student,f04970f1-ee01-489d-b3bd-ad664717b0a7,World History Overview,James Carter,Global Learning House,history,HIS-875,21/10/2022,04/11/2022,04/11/2022,FALSE,1,Overdue,20,400,Borrowed - Overdue
+196,staff,45a86b4f-007b-4a77-b43a-5d436834159f,Basics of Biology,Sarah Green,Global Learning House,science,SCI-761,22/08/2023,12/09/2023,09/09/2023,FALSE,1,Overdue,18,360,Borrowed - Overdue
+197,student,d58419b7-c35f-458f-875f-96e5770751e2,Modern Art Guide,Laura King,EduWorld Press,art,ART-448,17/10/2022,31/10/2022,19/10/2022,FALSE,0,On time,0,0,Available / Returned
+198,student,02c88b28-f2ab-4720-8991-bcab83e58585,Modern Asia,Robert Adams,EduWorld Press,history,HIS-243,12/09/2022,26/09/2022,16/09/2022,TRUE,0,On time,0,0,Reserved
+199,staff,183dc62d-5c4d-4c8e-a08b-a22e282c5cd4,Modern Asia,Robert Adams,Campus Publications,history,HIS-448,04/05/2023,25/05/2023,12/05/2023,FALSE,1,Overdue,12,240,Borrowed - Overdue
+200,student,da1772dc-6d28-4015-abb4-9d8cca7e02a4,Principles of Design,Emily Hart,Campus Publications,art,ART-770,24/10/2022,07/11/2022,31/10/2022,TRUE,0,On time,0,0,Reserved
+201,staff,2474526e-461d-4ea5-842a-178ac6ab4d00,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-691,11/08/2024,01/09/2024,24/08/2024,TRUE,1,Overdue,10,200,Reserved
+202,staff,9521ce2c-97d3-469e-8c29-6d44ea80b5e0,Art Through Time,Victor Silva,Global Learning House,art,ART-446,08/06/2020,29/06/2020,21/06/2020,FALSE,1,Overdue,11,220,Borrowed - Overdue
+203,student,a76561fc-11cc-4102-b190-54aee3575f49,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-595,30/10/2022,13/11/2022,08/11/2022,TRUE,1,Overdue,15,300,Reserved
+204,staff,691a3877-7417-4d62-92e1-34950a8c91a6,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-757,07/01/2025,28/01/2025,16/01/2025,TRUE,1,Overdue,10,200,Reserved
+205,student,17551117-f2ae-4f40-a9e3-24bc7289d845,Learning to Research,Maria Stone,Global Learning House,non-fiction,NF-808,15/01/2023,29/01/2023,31/01/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+206,lecturer,1b4d577c-98d0-4620-8df8-c4db4de60bb5,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-236,08/06/2021,08/07/2021,19/06/2021,FALSE,1,Overdue,19,380,Borrowed - Overdue
+207,lecturer,42b10241-fccb-4f16-98ca-9666b86a0b8a,Computer Science Fundamentals,M. Kumar,Global Learning House,science,SCI-139,12/12/2023,11/01/2024,29/12/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+208,staff,2080eedf-b27d-4e45-96ba-e9a5465c4725,Art Through Time,Victor Silva,Northern Books,art,ART-521,19/03/2025,09/04/2025,04/04/2025,TRUE,1,Overdue,15,300,Reserved
+209,staff,ed53c031-e42b-40a2-8067-73a867ebf2af,Island Dreams,S. Wijesinghe,Global Learning House,fiction,FIC-738,18/06/2022,09/07/2022,21/06/2022,TRUE,0,On time,0,0,Reserved
+210,staff,5bb6e444-8c10-49a7-a97c-2f6117807ad1,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-316,21/05/2020,11/06/2020,02/06/2020,FALSE,1,Overdue,2,40,Borrowed - Overdue
+211,student,6631d906-43d0-49ec-8593-05e9948e45ca,Basics of Biology,Sarah Green,Northern Books,science,SCI-481,26/05/2022,09/06/2022,06/06/2022,FALSE,1,Overdue,6,120,Borrowed - Overdue
+212,student,aa4fda03-2a6f-4f3e-8c3f-4a27a8577502,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-401,02/12/2020,16/12/2020,06/12/2020,TRUE,0,On time,0,0,Reserved
+213,lecturer,aff60a0e-b7bc-43ae-bedb-7547db58b541,The Silent River,Anita Rao,Northern Books,fiction,FIC-275,25/09/2021,25/10/2021,06/10/2021,FALSE,1,Overdue,14,280,Borrowed - Overdue
+214,student,eca9b26a-80ea-4ff5-82cc-1bec02ee9945,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-606,31/03/2022,14/04/2022,06/04/2022,TRUE,0,On time,0,0,Reserved
+215,student,0f4fd475-ed8c-43a8-82a6-3467393b398a,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-601,21/07/2024,04/08/2024,01/08/2024,FALSE,1,Overdue,8,160,Borrowed - Overdue
+216,lecturer,8d9e20cd-b604-4788-ba86-e127fd3ca901,Computer Science Fundamentals,M. Kumar,Pearl Academic Press,science,SCI-614,10/03/2021,09/04/2021,20/03/2021,TRUE,1,Overdue,2,40,Reserved
+217,student,cb3023ec-455a-45e4-9a14-e22461af3a1d,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-873,01/12/2022,15/12/2022,04/12/2022,TRUE,0,On time,0,0,Reserved
+218,lecturer,a9b1dd93-001f-4661-9af0-df9ad80f4c85,Island Dreams,S. Wijesinghe,Global Learning House,fiction,FIC-598,15/07/2021,14/08/2021,19/07/2021,TRUE,0,On time,0,0,Reserved
+219,student,913d9f6d-db43-4b83-ab23-01a88b09b506,The Silent River,Anita Rao,Campus Publications,fiction,FIC-425,23/12/2021,06/01/2022,04/01/2022,TRUE,1,Overdue,20,400,Reserved
+220,lecturer,54fd2233-cd9c-4824-9165-46d429c0243f,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-281,26/09/2024,26/10/2024,27/09/2024,TRUE,0,On time,0,0,Reserved
+221,lecturer,2c9ff48d-b5d6-4df8-b3a8-9557f9451385,Chemistry in Daily Life,Prof. David Lee,Northern Books,science,SCI-602,07/06/2024,07/07/2024,12/06/2024,TRUE,0,On time,0,0,Reserved
+222,staff,56d452e4-06f2-4566-b842-348d24804117,Computer Science Fundamentals,M. Kumar,Northern Books,science,SCI-594,24/01/2025,14/02/2025,05/02/2025,FALSE,1,Overdue,13,260,Borrowed - Overdue
+223,lecturer,28bb3df4-3c75-41a9-a566-ddb3a6275f1a,Modern Art Guide,Laura King,Northern Books,art,ART-403,20/10/2023,19/11/2023,01/11/2023,TRUE,1,Overdue,15,300,Reserved
+224,student,faca9fc4-ff31-4183-bbda-d8b9986eba4d,Color and Composition,A. Silva,Pearl Academic Press,art,ART-859,23/09/2020,07/10/2020,02/10/2020,TRUE,1,Overdue,10,200,Reserved
+225,student,8ee37c9e-f85b-4bdf-820a-951844b92891,The Silent River,Anita Rao,Campus Publications,fiction,FIC-345,26/05/2023,09/06/2023,05/06/2023,TRUE,1,Overdue,1,20,Reserved
+226,staff,450c2bd3-e7dd-4467-9ca6-c9b8f99ec64a,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-736,02/07/2021,23/07/2021,11/07/2021,FALSE,1,Overdue,15,300,Borrowed - Overdue
+227,lecturer,c46b64a6-5a54-415d-aca3-e22d65d91525,Chemistry in Daily Life,Prof. David Lee,Northern Books,science,SCI-357,14/02/2021,16/03/2021,05/03/2021,TRUE,1,Overdue,8,160,Reserved
+228,staff,1e354814-caeb-4655-868d-7ae6d9efb007,Art Through Time,Victor Silva,Global Learning House,art,ART-836,18/07/2022,08/08/2022,04/08/2022,FALSE,1,Overdue,14,280,Borrowed - Overdue
+229,student,bc9e118d-a530-4640-8843-eb822f93a55d,Earth and Space Science,L. Anderson,EduWorld Press,science,SCI-318,27/08/2024,10/09/2024,14/09/2024,FALSE,1,Overdue,4,80,Borrowed - Overdue
+230,lecturer,596690c5-7e13-47fb-8dd2-9876cd5133f7,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-234,07/09/2024,07/10/2024,15/09/2024,FALSE,1,Overdue,13,260,Borrowed - Overdue
+231,student,a3b0a0a5-b159-41ad-afe9-1d2b224b5e5e,Cultural Heritage,Latha Raman,Northern Books,history,HIS-164,01/01/2025,15/01/2025,02/01/2025,FALSE,0,On time,0,0,Available / Returned
+232,staff,ad6ff9e3-7ac3-4ba7-8ca4-69a54b5af79f,Communication Skills,Peter Clarke,Northern Books,non-fiction,NF-399,09/08/2022,30/08/2022,21/08/2022,TRUE,1,Overdue,16,320,Reserved
+233,lecturer,c9e2f944-a6c4-4402-8f45-1ffe836643f4,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-256,20/10/2021,19/11/2021,28/10/2021,TRUE,1,Overdue,13,260,Reserved
+234,student,6245242b-eb29-4ada-9f92-5cf623b93bc3,Ancient Civilizations,Priya Menon,Campus Publications,history,HIS-581,12/06/2024,26/06/2024,17/06/2024,TRUE,0,On time,0,0,Reserved
+235,staff,7d760332-c64f-4e68-a7da-d0ff834ec33e,Digital Society,Kevin Brown,Global Learning House,non-fiction,NF-306,29/09/2022,20/10/2022,05/10/2022,TRUE,0,On time,0,0,Reserved
+236,lecturer,2c56b52a-38d1-4360-b655-823dade2751a,Modern Art Guide,Laura King,Global Learning House,art,ART-373,01/06/2022,01/07/2022,04/06/2022,FALSE,0,On time,0,0,Available / Returned
+237,lecturer,8e2a637d-acd5-4c36-af37-ecb3c0658f21,Communication Skills,Peter Clarke,Campus Publications,non-fiction,NF-939,10/03/2025,09/04/2025,26/03/2025,FALSE,1,Overdue,17,340,Borrowed - Overdue
+238,student,51f6e86c-2773-41c2-b062-15fa956a4377,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-350,06/07/2023,20/07/2023,07/07/2023,FALSE,0,On time,0,0,Available / Returned
+239,lecturer,52075180-7597-4ce9-89f6-73abb21343fe,Creative Drawing,Nisha Raj,Global Learning House,art,ART-692,13/05/2024,12/06/2024,30/05/2024,FALSE,1,Overdue,11,220,Borrowed - Overdue
+240,staff,832cdab2-c13c-43dd-8d23-b8632b5b6257,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-662,28/04/2022,19/05/2022,10/05/2022,TRUE,1,Overdue,18,360,Reserved
+241,student,f2f688dc-b144-49f7-a2f1-ee2ff67aebc7,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-237,10/10/2022,24/10/2022,18/10/2022,FALSE,1,Overdue,4,80,Borrowed - Overdue
+242,staff,8a08a20f-a053-4b53-9c19-e7c9678af2b9,Computer Science Fundamentals,M. Kumar,Northern Books,science,SCI-884,25/10/2023,15/11/2023,29/10/2023,TRUE,0,On time,0,0,Reserved
+243,lecturer,50ce97c0-cdff-4486-b27e-f5e9f05f255f,World History Overview,James Carter,Northern Books,history,HIS-575,17/05/2021,16/06/2021,22/05/2021,FALSE,0,On time,0,0,Available / Returned
+244,lecturer,0bceb847-3ee0-447d-b685-68108e9ad5d7,Beyond the Gate,N. Perera,Campus Publications,fiction,FIC-649,21/04/2022,21/05/2022,05/05/2022,FALSE,1,Overdue,3,60,Borrowed - Overdue
+245,staff,26376480-3449-4078-b9c1-2bd9e53a6002,World History Overview,James Carter,Northern Books,history,HIS-285,25/05/2024,15/06/2024,14/06/2024,TRUE,1,Overdue,2,40,Reserved
+246,student,fe13a96f-2e7c-4187-8474-503124997ec4,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-916,08/01/2022,22/01/2022,20/01/2022,FALSE,1,Overdue,10,200,Borrowed - Overdue
+247,staff,33ea93ab-c4d6-47b6-acdb-7e123cbc7f9b,Earth and Space Science,L. Anderson,Northern Books,science,SCI-233,07/10/2021,28/10/2021,09/10/2021,FALSE,0,On time,0,0,Available / Returned
+248,lecturer,01c3dcf0-1b51-48a7-9542-8861093e65cc,Modern Asia,Robert Adams,Northern Books,history,HIS-518,04/12/2021,03/01/2022,22/12/2021,TRUE,1,Overdue,2,40,Reserved
+249,lecturer,c3c2a2d6-a9d9-454c-8466-2cf5194d4727,Color and Composition,A. Silva,Campus Publications,art,ART-284,02/01/2021,01/02/2021,03/01/2021,TRUE,0,On time,0,0,Reserved
+250,lecturer,219678a8-002d-442b-b69a-197faffc82e4,Earth and Space Science,L. Anderson,EduWorld Press,science,SCI-738,10/06/2021,10/07/2021,24/06/2021,TRUE,1,Overdue,18,360,Reserved
+251,lecturer,177789f9-4792-4870-9308-68073ba0cb39,World History Overview,James Carter,Pearl Academic Press,history,HIS-775,07/05/2023,06/06/2023,22/05/2023,TRUE,1,Overdue,16,320,Reserved
+252,staff,c78d9344-9b62-4f97-b919-d54e3a589c5f,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-447,21/01/2021,11/02/2021,30/01/2021,TRUE,1,Overdue,19,380,Reserved
+253,student,04dca752-fc82-4ee8-907d-f6f866aa7d7e,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-309,25/08/2022,08/09/2022,06/09/2022,TRUE,1,Overdue,11,220,Reserved
+254,student,850dcf6a-b995-4a96-9e24-9ce3089fa4d5,Principles of Design,Emily Hart,Pearl Academic Press,art,ART-755,02/03/2025,16/03/2025,10/03/2025,FALSE,1,Overdue,3,60,Borrowed - Overdue
+255,lecturer,5b487875-0404-4ff1-8526-1c29ebab4e49,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-586,03/09/2020,03/10/2020,21/09/2020,FALSE,1,Overdue,3,60,Borrowed - Overdue
+256,student,001aa816-5309-480e-9b10-cb9767e43af8,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-730,27/05/2020,10/06/2020,16/06/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+257,student,6b7a87ab-d4b0-48a2-b166-4603fc546d84,Introduction to Physics,Dr. Alan Reed,Northern Books,science,SCI-740,17/07/2024,31/07/2024,22/07/2024,TRUE,0,On time,0,0,Reserved
+258,lecturer,5c6273f4-909d-4a48-895d-c77523e97138,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-896,03/06/2020,03/07/2020,19/06/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+259,staff,0856b244-48f4-4ead-a470-a86c4c355a65,The Silent River,Anita Rao,EduWorld Press,fiction,FIC-220,13/10/2021,03/11/2021,18/10/2021,TRUE,0,On time,0,0,Reserved
+260,student,85483efa-2c45-4f94-9159-a2fd95f5b8d3,Art Through Time,Victor Silva,Northern Books,art,ART-256,17/04/2021,01/05/2021,21/04/2021,TRUE,0,On time,0,0,Reserved
+261,student,4f013af2-59c7-4e07-85e2-7d6ddc68111a,Color and Composition,A. Silva,Northern Books,art,ART-539,24/10/2023,07/11/2023,11/11/2023,TRUE,1,Overdue,4,80,Reserved
+262,lecturer,11f1252a-fe76-4b0b-9241-c65738c80efe,Creative Drawing,Nisha Raj,Global Learning House,art,ART-872,18/05/2021,17/06/2021,05/06/2021,TRUE,1,Overdue,2,40,Reserved
+263,staff,add5fc01-1652-45f4-b7c5-f782cc6c9395,Creative Drawing,Nisha Raj,Campus Publications,art,ART-167,12/03/2023,02/04/2023,18/03/2023,TRUE,0,On time,0,0,Reserved
+264,staff,b27ec426-7391-4ac9-9a8f-b38deb2f31c2,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-119,15/11/2020,06/12/2020,16/11/2020,TRUE,0,On time,0,0,Reserved
+265,staff,1ae2d618-adf7-469f-a434-646c8572d75a,Creative Drawing,Nisha Raj,Northern Books,art,ART-867,24/08/2022,14/09/2022,01/09/2022,TRUE,1,Overdue,17,340,Reserved
+266,staff,6712413b-962d-4248-aa34-8f2cf444326e,Art Through Time,Victor Silva,Global Learning House,art,ART-741,03/09/2024,24/09/2024,14/09/2024,FALSE,1,Overdue,6,120,Borrowed - Overdue
+267,staff,cff4871f-7ddc-4d49-ac0b-32cf204a8d8d,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-984,22/08/2021,12/09/2021,07/09/2021,FALSE,1,Overdue,13,260,Borrowed - Overdue
+268,student,cd25b4d6-8ddd-4ebf-9b67-83a89c030451,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-465,28/01/2020,11/02/2020,08/02/2020,FALSE,1,Overdue,17,340,Borrowed - Overdue
+269,staff,3ef6b3a0-fa95-405f-b309-1260721df4fd,The Last Letter,Meera Collins,Campus Publications,fiction,FIC-642,27/06/2021,18/07/2021,14/07/2021,TRUE,1,Overdue,5,100,Reserved
+270,staff,f2c5ae03-3738-487e-9559-3ae08f0e15cc,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-431,23/12/2020,13/01/2021,08/01/2021,FALSE,1,Overdue,10,200,Borrowed - Overdue
+271,lecturer,6af77a3a-d40a-4c6d-afec-f43b8b6b43b1,Modern Art Guide,Laura King,Pearl Academic Press,art,ART-253,14/12/2022,13/01/2023,01/01/2023,FALSE,1,Overdue,4,80,Borrowed - Overdue
+272,student,609ba4b1-720c-499c-bc17-a2dfd10e596c,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-883,30/10/2022,13/11/2022,05/11/2022,TRUE,0,On time,0,0,Reserved
+273,staff,8206bc4a-c825-4c7d-a78f-63857abe0259,World History Overview,James Carter,Campus Publications,history,HIS-795,24/07/2020,14/08/2020,25/07/2020,TRUE,0,On time,0,0,Reserved
+274,staff,0173bedf-6faf-4496-b4d5-83c12de3dca3,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-370,24/11/2020,15/12/2020,26/11/2020,FALSE,0,On time,0,0,Available / Returned
+275,student,d424fde4-44f5-4aa3-bc7c-bc7ec7911232,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-446,27/10/2024,10/11/2024,10/11/2024,TRUE,1,Overdue,11,220,Reserved
+276,student,892b9b03-49d9-49ce-bd53-74ea8b62b0a3,Cultural Heritage,Latha Raman,Campus Publications,history,HIS-449,24/03/2025,07/04/2025,05/04/2025,FALSE,1,Overdue,15,300,Borrowed - Overdue
+277,staff,7b5bfb4a-9889-4019-89e7-3970325f76ac,The Last Letter,Meera Collins,EduWorld Press,fiction,FIC-777,31/12/2020,21/01/2021,12/01/2021,TRUE,1,Overdue,4,80,Reserved
+278,staff,f56c3878-faac-43aa-8a97-b2bf111b60b3,Computer Science Fundamentals,M. Kumar,Global Learning House,science,SCI-424,06/08/2022,27/08/2022,11/08/2022,TRUE,0,On time,0,0,Reserved
+279,staff,7bcd8e04-9577-4cba-a3cc-524dac2aae10,Modern Asia,Robert Adams,Northern Books,history,HIS-263,18/09/2021,09/10/2021,26/09/2021,TRUE,1,Overdue,16,320,Reserved
+280,lecturer,53cb0f7d-3e7f-447e-99f7-ba272966fd94,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-603,11/11/2021,11/12/2021,01/12/2021,FALSE,1,Overdue,14,280,Borrowed - Overdue
+281,student,239c2f25-481d-4742-b39e-4007198f2972,The Silent River,Anita Rao,EduWorld Press,fiction,FIC-675,28/06/2020,12/07/2020,14/07/2020,TRUE,1,Overdue,2,40,Reserved
+282,staff,ea95ce37-7ee7-4dde-bc4a-d7b16192b868,Midnight Pages,R. K. Fernando,Global Learning House,fiction,FIC-211,10/12/2022,31/12/2022,29/12/2022,FALSE,1,Overdue,4,80,Borrowed - Overdue
+283,student,8450f52b-3fe1-4dbc-a6d9-2b6873666775,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-220,29/11/2022,13/12/2022,14/12/2022,TRUE,1,Overdue,1,20,Reserved
+284,lecturer,37d82d44-0178-4fd6-ba2d-b1f585c0bb56,Communication Skills,Peter Clarke,EduWorld Press,non-fiction,NF-844,24/02/2024,25/03/2024,01/03/2024,TRUE,0,On time,0,0,Reserved
+285,staff,3e7e3331-787a-4f2e-b24e-46834bdc1ad1,Creative Drawing,Nisha Raj,Campus Publications,art,ART-357,20/06/2020,11/07/2020,02/07/2020,FALSE,1,Overdue,19,380,Borrowed - Overdue
+286,staff,b9565a4b-de93-4ee7-a0da-ad2b1a035fbb,Principles of Design,Emily Hart,Campus Publications,art,ART-530,29/01/2025,19/02/2025,10/02/2025,TRUE,1,Overdue,12,240,Reserved
+287,student,99b805c8-11ec-4093-97f3-ec35c224dca4,The Silent River,Anita Rao,Northern Books,fiction,FIC-875,30/11/2023,14/12/2023,04/12/2023,FALSE,0,On time,0,0,Available / Returned
+288,student,1da850d1-3947-49a6-ae9a-f6bea74234ee,Art Through Time,Victor Silva,Global Learning House,art,ART-766,14/10/2020,28/10/2020,22/10/2020,FALSE,1,Overdue,5,100,Borrowed - Overdue
+289,student,582f7e48-d181-4e10-a927-7cd73d7a5e22,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-204,29/01/2020,12/02/2020,06/02/2020,FALSE,1,Overdue,1,20,Borrowed - Overdue
+290,student,ebc26c2d-9786-4931-b293-0627b8584b15,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-692,05/07/2020,19/07/2020,21/07/2020,TRUE,1,Overdue,2,40,Reserved
+291,lecturer,c64651f6-0a47-4c3d-bc68-0d0ccca20666,Island Dreams,S. Wijesinghe,Global Learning House,fiction,FIC-338,17/11/2022,17/12/2022,02/12/2022,FALSE,1,Overdue,14,280,Borrowed - Overdue
+292,staff,85e8ad92-9128-40ea-9dca-fd1195f400ba,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-725,27/11/2022,18/12/2022,28/11/2022,FALSE,0,On time,0,0,Available / Returned
+293,staff,1ecb3276-ea47-41e6-bbb3-0ffc08153ef6,The Last Letter,Meera Collins,Campus Publications,fiction,FIC-797,28/11/2024,19/12/2024,03/12/2024,FALSE,0,On time,0,0,Available / Returned
+294,lecturer,da8dcef5-310d-42b2-a41a-e62d5e3a4718,Modern Asia,Robert Adams,Global Learning House,history,HIS-528,19/01/2021,18/02/2021,06/02/2021,TRUE,1,Overdue,4,80,Reserved
+295,student,98912335-6aae-4019-828f-f0f860a2d3b1,Art Through Time,Victor Silva,Northern Books,art,ART-416,20/10/2022,03/11/2022,21/10/2022,TRUE,0,On time,0,0,Reserved
+296,staff,bbfd3931-c877-446a-8044-de36f74924f5,Principles of Design,Emily Hart,Pearl Academic Press,art,ART-520,08/01/2025,29/01/2025,13/01/2025,FALSE,0,On time,0,0,Available / Returned
+297,lecturer,8da81b04-71bf-428f-b573-8f2e5d4137ad,Modern Asia,Robert Adams,EduWorld Press,history,HIS-103,04/12/2020,03/01/2021,05/12/2020,TRUE,0,On time,0,0,Reserved
+298,student,d2ad57fd-81a9-4a8b-9798-640c050fb5ed,Art Through Time,Victor Silva,Pearl Academic Press,art,ART-441,15/10/2023,29/10/2023,31/10/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+299,staff,1e587f26-01f9-4e7b-91f4-151d4f5cb5b6,Modern Asia,Robert Adams,Campus Publications,history,HIS-598,29/07/2023,19/08/2023,02/08/2023,FALSE,0,On time,0,0,Available / Returned
+300,student,e6d56cc9-91f4-441a-843f-2e542584d2b5,Cultural Heritage,Latha Raman,Campus Publications,history,HIS-329,30/03/2020,13/04/2020,01/04/2020,TRUE,0,On time,0,0,Reserved
+301,student,04180466-767e-4c75-874a-bedf6810fe7a,Leadership Basics,A. Jayawardena,EduWorld Press,non-fiction,NF-127,15/07/2022,29/07/2022,17/07/2022,TRUE,0,On time,0,0,Reserved
+302,staff,54cc7451-226a-47c2-8e00-4eda4c094b34,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-670,16/04/2024,07/05/2024,04/05/2024,TRUE,1,Overdue,10,200,Reserved
+303,student,e2e99544-bb58-47d7-aad8-8f07e1083cc4,Modern Asia,Robert Adams,Northern Books,history,HIS-533,22/04/2023,06/05/2023,02/05/2023,TRUE,1,Overdue,5,100,Reserved
+304,student,33239c10-426d-42f9-ad72-aa69ce61772b,Modern Art Guide,Laura King,Pearl Academic Press,art,ART-948,13/11/2020,27/11/2020,01/12/2020,FALSE,1,Overdue,4,80,Borrowed - Overdue
+305,student,ca9adbce-ebe0-41f9-bc06-b7b48f2cea03,Color and Composition,A. Silva,Pearl Academic Press,art,ART-129,17/03/2020,31/03/2020,03/04/2020,FALSE,1,Overdue,3,60,Borrowed - Overdue
+306,lecturer,aa09e21c-bc98-482b-94f3-6238a0886e6f,Earth and Space Science,L. Anderson,EduWorld Press,science,SCI-518,06/05/2022,05/06/2022,16/05/2022,TRUE,1,Overdue,20,400,Reserved
+307,staff,b8fc7c69-0b65-422a-9997-7446085d200c,Chemistry in Daily Life,Prof. David Lee,EduWorld Press,science,SCI-337,19/03/2024,09/04/2024,05/04/2024,TRUE,1,Overdue,14,280,Reserved
+308,student,c056c98e-ffaf-4b77-8c24-70566dffb0c2,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-239,05/08/2021,19/08/2021,11/08/2021,TRUE,0,On time,0,0,Reserved
+309,lecturer,a25424e2-d5c6-4869-84b9-85038f8cdfb0,Art Through Time,Victor Silva,Pearl Academic Press,art,ART-211,12/08/2021,11/09/2021,22/08/2021,FALSE,1,Overdue,5,100,Borrowed - Overdue
+310,student,3774f413-0a88-41f5-a1e3-d2de8c968c00,World History Overview,James Carter,Pearl Academic Press,history,HIS-530,10/12/2020,24/12/2020,29/12/2020,FALSE,1,Overdue,5,100,Borrowed - Overdue
+311,lecturer,b8543240-df48-4037-b518-3a8ea4dff51b,The Silent River,Anita Rao,EduWorld Press,fiction,FIC-825,17/09/2024,17/10/2024,22/09/2024,FALSE,0,On time,0,0,Available / Returned
+312,staff,409a6bf5-589a-467b-83d1-82a8fb440384,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-174,18/08/2022,08/09/2022,27/08/2022,TRUE,1,Overdue,6,120,Reserved
+313,staff,226649e4-1aef-4a34-8dfc-78b2667fb351,Learning to Research,Maria Stone,Global Learning House,non-fiction,NF-128,11/07/2021,01/08/2021,20/07/2021,FALSE,1,Overdue,17,340,Borrowed - Overdue
+314,student,619f6c64-6c23-4014-bb57-13d18755d852,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-486,04/08/2022,18/08/2022,24/08/2022,FALSE,1,Overdue,6,120,Borrowed - Overdue
+315,staff,defedcef-316c-4c29-9605-a80d4fa3bdd8,Principles of Design,Emily Hart,Campus Publications,art,ART-410,24/07/2023,14/08/2023,30/07/2023,TRUE,0,On time,0,0,Reserved
+316,staff,e9ce12a4-764b-4d68-968b-06c17c605d1c,Island Dreams,S. Wijesinghe,Pearl Academic Press,fiction,FIC-223,08/08/2024,29/08/2024,27/08/2024,FALSE,1,Overdue,19,380,Borrowed - Overdue
+317,student,9fa15d2a-6d20-4520-bdb8-17252c9e5f06,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-734,23/06/2022,07/07/2022,25/06/2022,TRUE,0,On time,0,0,Reserved
+318,staff,32379ca7-77b6-4238-9251-1ad7cddaa152,Principles of Design,Emily Hart,Northern Books,art,ART-725,29/02/2020,21/03/2020,09/03/2020,TRUE,1,Overdue,5,100,Reserved
+319,staff,2db04909-80a2-4110-beaf-37ab914629d3,Creative Drawing,Nisha Raj,Northern Books,art,ART-427,15/06/2023,06/07/2023,23/06/2023,FALSE,1,Overdue,10,200,Borrowed - Overdue
+320,staff,4c43cdbd-a67b-406e-b057-ad7874d300ba,Art Through Time,Victor Silva,Global Learning House,art,ART-626,20/08/2023,10/09/2023,06/09/2023,TRUE,1,Overdue,5,100,Reserved
+321,lecturer,5dd64d87-5929-4556-8f7b-73734a9069ee,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-115,15/03/2025,14/04/2025,18/03/2025,FALSE,0,On time,0,0,Available / Returned
+322,staff,1e053d49-bb1f-40d2-8ba9-678539956105,Cultural Heritage,Latha Raman,Campus Publications,history,HIS-119,13/04/2025,04/05/2025,22/04/2025,FALSE,1,Overdue,17,340,Borrowed - Overdue
+323,lecturer,b1ac6aee-332a-419e-bc58-9dc921928603,Island Dreams,S. Wijesinghe,Pearl Academic Press,fiction,FIC-968,18/07/2023,17/08/2023,01/08/2023,FALSE,1,Overdue,15,300,Borrowed - Overdue
+324,lecturer,2c5b2830-a138-4785-9959-17bb653dff41,Basics of Biology,Sarah Green,Campus Publications,science,SCI-276,09/11/2023,09/12/2023,23/11/2023,FALSE,1,Overdue,12,240,Borrowed - Overdue
+325,staff,0376b659-6db8-451f-b10c-b7411b4f41f9,Color and Composition,A. Silva,Northern Books,art,ART-649,20/07/2023,10/08/2023,30/07/2023,FALSE,1,Overdue,11,220,Borrowed - Overdue
+326,student,519307d9-5b96-4a00-aa16-8dc2a6765a6e,Learning to Research,Maria Stone,EduWorld Press,non-fiction,NF-398,01/11/2024,15/11/2024,12/11/2024,TRUE,1,Overdue,8,160,Reserved
+327,student,e2637b47-df3e-4ab1-8a40-57704e4f1648,Chemistry in Daily Life,Prof. David Lee,EduWorld Press,science,SCI-172,06/11/2023,20/11/2023,10/11/2023,TRUE,0,On time,0,0,Reserved
+328,lecturer,bff678e0-6f14-40f1-a2c6-f785dfebd9e0,World History Overview,James Carter,Global Learning House,history,HIS-960,10/06/2023,10/07/2023,19/06/2023,TRUE,1,Overdue,3,60,Reserved
+329,lecturer,e7af04de-044a-4047-bf21-f138c5c8c2d5,Basics of Biology,Sarah Green,Global Learning House,science,SCI-956,28/01/2024,27/02/2024,17/02/2024,FALSE,1,Overdue,4,80,Borrowed - Overdue
+330,student,601e7d72-7b58-4581-aa03-4525361c8186,Principles of Design,Emily Hart,Northern Books,art,ART-470,23/02/2023,09/03/2023,12/03/2023,TRUE,1,Overdue,3,60,Reserved
+331,lecturer,6075f508-20a6-48bc-8c99-f26dd0d513af,World History Overview,James Carter,Global Learning House,history,HIS-755,21/08/2023,20/09/2023,27/08/2023,TRUE,0,On time,0,0,Reserved
+332,student,b2bca833-c918-4c1c-8076-c4f402c3d574,Modern Art Guide,Laura King,Campus Publications,art,ART-638,02/09/2022,16/09/2022,17/09/2022,FALSE,1,Overdue,1,20,Borrowed - Overdue
+333,lecturer,e3a73e2c-b5df-4dde-ab48-2df9e6297d88,Principles of Design,Emily Hart,EduWorld Press,art,ART-910,09/10/2020,08/11/2020,18/10/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+334,staff,5a6f5838-dc7e-4584-bcae-d1dea67ea933,Principles of Design,Emily Hart,Northern Books,art,ART-800,11/10/2021,01/11/2021,17/10/2021,TRUE,0,On time,0,0,Reserved
+335,staff,6e81b3cb-f2bf-4f24-a98a-2be1477de6d8,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-935,30/06/2022,21/07/2022,11/07/2022,FALSE,1,Overdue,13,260,Borrowed - Overdue
+336,student,7ceff713-84af-4e33-aec4-ce6575ec588a,Modern Art Guide,Laura King,Northern Books,art,ART-318,11/02/2025,25/02/2025,20/02/2025,FALSE,1,Overdue,9,180,Borrowed - Overdue
+337,lecturer,79bbe9d8-279b-4595-9363-7a3f31ffd450,Earth and Space Science,L. Anderson,Campus Publications,science,SCI-713,30/08/2023,29/09/2023,13/09/2023,FALSE,1,Overdue,8,160,Borrowed - Overdue
+338,lecturer,403757f5-ed11-45de-a749-5c2d28658f08,Effective Study Skills,Dr. Helen Morris,Global Learning House,non-fiction,NF-820,20/02/2023,22/03/2023,24/02/2023,FALSE,0,On time,0,0,Available / Returned
+339,lecturer,655ee000-4f64-40cb-8918-9a15e02c3d42,The Last Letter,Meera Collins,Campus Publications,fiction,FIC-922,29/05/2020,28/06/2020,11/06/2020,TRUE,1,Overdue,17,340,Reserved
+340,lecturer,202c71ee-24dd-4048-b3b7-752c731b8143,Creative Drawing,Nisha Raj,EduWorld Press,art,ART-417,11/04/2023,11/05/2023,30/04/2023,FALSE,1,Overdue,6,120,Borrowed - Overdue
+341,lecturer,14178da1-758b-4ac4-8a30-445b3300f09e,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-888,03/01/2022,02/02/2022,20/01/2022,TRUE,1,Overdue,7,140,Reserved
+342,student,588d4668-ab5d-42ba-947a-982c6dfd25bf,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-127,16/01/2021,30/01/2021,21/01/2021,TRUE,0,On time,0,0,Reserved
+343,student,3ebf4b46-13bf-4030-ae64-4007be87a06f,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-535,29/11/2022,13/12/2022,03/12/2022,TRUE,0,On time,0,0,Reserved
+344,lecturer,75357434-f652-40ba-8496-11a77bb9f5d2,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-707,10/03/2024,09/04/2024,28/03/2024,FALSE,1,Overdue,5,100,Borrowed - Overdue
+345,lecturer,38391a91-9ce1-4717-971d-2629f11bd9d8,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-804,30/06/2022,30/07/2022,18/07/2022,TRUE,1,Overdue,8,160,Reserved
+346,student,f028a026-267f-47cf-b219-ce94ac2c83d4,Basics of Biology,Sarah Green,Northern Books,science,SCI-166,21/07/2021,04/08/2021,07/08/2021,FALSE,1,Overdue,3,60,Borrowed - Overdue
+347,staff,ad689057-4624-4f3d-a079-1ce9921a844a,Basics of Biology,Sarah Green,Campus Publications,science,SCI-646,04/01/2025,25/01/2025,09/01/2025,FALSE,0,On time,0,0,Available / Returned
+348,student,62712cc7-dbbc-439a-a7ac-d465eb600b53,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-627,08/11/2021,22/11/2021,15/11/2021,FALSE,0,On time,0,0,Available / Returned
+349,staff,6853fd32-9f1b-452d-9e02-0775b4207296,Modern Asia,Robert Adams,Northern Books,history,HIS-213,13/02/2023,06/03/2023,24/02/2023,TRUE,1,Overdue,20,400,Reserved
+350,staff,8d9a67ba-91a0-4c38-b7ee-42d1244a2468,The Silent River,Anita Rao,Campus Publications,fiction,FIC-425,21/12/2020,11/01/2021,25/12/2020,TRUE,0,On time,0,0,Reserved
+351,staff,0373ce25-a01b-4f78-b249-d098f2b811f5,Modern Asia,Robert Adams,Campus Publications,history,HIS-688,30/11/2022,21/12/2022,09/12/2022,FALSE,1,Overdue,1,20,Borrowed - Overdue
+352,student,15d4b3f0-f102-489c-bb89-c4633ec1d5c4,Computer Science Fundamentals,M. Kumar,Global Learning House,science,SCI-944,26/09/2022,10/10/2022,11/10/2022,TRUE,1,Overdue,1,20,Reserved
+353,staff,351b5eac-4d2e-4a98-98ba-9dcb41c11834,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-947,17/05/2021,07/06/2021,06/06/2021,TRUE,1,Overdue,20,400,Reserved
+354,lecturer,9704b302-5b9c-4238-a815-48f16da6ab97,Modern Art Guide,Laura King,EduWorld Press,art,ART-393,05/07/2020,04/08/2020,24/07/2020,TRUE,1,Overdue,2,40,Reserved
+355,lecturer,2e78ddaa-84b5-4496-b97f-aec4b374aff5,Introduction to Physics,Dr. Alan Reed,Northern Books,science,SCI-340,15/12/2021,14/01/2022,18/12/2021,FALSE,0,On time,0,0,Available / Returned
+356,staff,161ca6a6-43e8-437c-8b32-009cc297e6f4,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-268,27/02/2024,19/03/2024,03/03/2024,TRUE,0,On time,0,0,Reserved
+357,student,6152b2e8-a7fa-47a2-93aa-1119d1920b11,Color and Composition,A. Silva,Global Learning House,art,ART-704,29/06/2020,13/07/2020,05/07/2020,TRUE,0,On time,0,0,Reserved
+358,lecturer,369c14f4-8742-4de8-936b-1f325ef51571,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-894,11/05/2021,10/06/2021,30/05/2021,TRUE,1,Overdue,7,140,Reserved
+359,staff,79e66e90-40e3-495a-aa98-eeadd3702607,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-682,22/05/2023,12/06/2023,25/05/2023,TRUE,0,On time,0,0,Reserved
+360,lecturer,2309caa4-a41f-49fc-9360-00b23464d6f7,Basics of Biology,Sarah Green,Global Learning House,science,SCI-521,02/02/2025,04/03/2025,15/02/2025,TRUE,1,Overdue,10,200,Reserved
+361,student,b0182848-94fa-4dab-8142-3e60dfae2415,Color and Composition,A. Silva,Pearl Academic Press,art,ART-929,10/10/2020,24/10/2020,14/10/2020,FALSE,0,On time,0,0,Available / Returned
+362,staff,7105f536-22b4-482d-9125-0bc69e4d5eb8,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-719,08/04/2024,29/04/2024,28/04/2024,TRUE,1,Overdue,8,160,Reserved
+363,staff,8f58ab9b-5468-4c0e-8797-ce2cbb3545b8,Modern Asia,Robert Adams,Northern Books,history,HIS-878,17/07/2022,07/08/2022,26/07/2022,TRUE,1,Overdue,11,220,Reserved
+364,lecturer,0210b30a-3b29-4eff-ba15-36a7163520bb,Creative Drawing,Nisha Raj,Global Learning House,art,ART-917,14/02/2021,16/03/2021,01/03/2021,TRUE,1,Overdue,10,200,Reserved
+365,staff,2b999af2-eafa-4a7e-83c0-9b214a6a0877,Creative Drawing,Nisha Raj,Campus Publications,art,ART-857,21/04/2024,12/05/2024,11/05/2024,FALSE,1,Overdue,5,100,Borrowed - Overdue
+366,student,59e04a5d-1d8f-4bc2-bd0b-c77f3b657c65,The Last Letter,Meera Collins,EduWorld Press,fiction,FIC-872,05/08/2022,19/08/2022,11/08/2022,FALSE,0,On time,0,0,Available / Returned
+367,lecturer,5174f501-bd99-4c4d-a770-2d40b03e0b5f,Basics of Biology,Sarah Green,Global Learning House,science,SCI-171,17/12/2021,16/01/2022,29/12/2021,FALSE,1,Overdue,20,400,Borrowed - Overdue
+368,lecturer,89b877d0-8fbb-4d09-8abe-707a3993d42e,Introduction to Physics,Dr. Alan Reed,Northern Books,science,SCI-130,11/07/2022,10/08/2022,29/07/2022,FALSE,1,Overdue,15,300,Borrowed - Overdue
+369,staff,86dcf76e-030d-44ff-93ce-e3bd448be787,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-406,30/03/2025,20/04/2025,01/04/2025,FALSE,0,On time,0,0,Available / Returned
+370,staff,ea262183-22ca-4a1d-bdfb-f88266a39a27,Chemistry in Daily Life,Prof. David Lee,Northern Books,science,SCI-872,10/12/2024,31/12/2024,24/12/2024,FALSE,1,Overdue,19,380,Borrowed - Overdue
+371,staff,513da8d4-4ad4-4c33-85f4-be943f444af4,Color and Composition,A. Silva,Global Learning House,art,ART-694,05/11/2022,26/11/2022,13/11/2022,TRUE,1,Overdue,19,380,Reserved
+372,student,661b80e3-41ae-465e-97a3-c69cac57b973,The Last Letter,Meera Collins,EduWorld Press,fiction,FIC-237,05/11/2022,19/11/2022,24/11/2022,FALSE,1,Overdue,5,100,Borrowed - Overdue
+373,lecturer,07faee88-45a3-40be-b632-ffe505ed9f8b,Earth and Space Science,L. Anderson,Global Learning House,science,SCI-933,14/02/2023,16/03/2023,17/02/2023,TRUE,0,On time,0,0,Reserved
+374,lecturer,3f8c9994-fb1e-4965-b764-f4e45bfa7197,Art Through Time,Victor Silva,Campus Publications,art,ART-981,29/09/2021,29/10/2021,01/10/2021,FALSE,0,On time,0,0,Available / Returned
+375,student,cc432093-52d3-40a4-868e-23c6c78a9b4f,The Last Letter,Meera Collins,Pearl Academic Press,fiction,FIC-927,04/01/2025,18/01/2025,09/01/2025,FALSE,0,On time,0,0,Available / Returned
+376,staff,be989349-2807-4173-909e-1a53abc04ac6,Art Through Time,Victor Silva,Pearl Academic Press,art,ART-726,18/12/2022,08/01/2023,23/12/2022,FALSE,0,On time,0,0,Available / Returned
+377,student,676235db-14c5-459b-96a8-3b6295b269c7,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-573,16/04/2024,30/04/2024,17/04/2024,FALSE,0,On time,0,0,Available / Returned
+378,student,07f444c7-d0e0-4fe1-b7ca-21f9b291c3a8,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-225,15/12/2024,29/12/2024,24/12/2024,FALSE,1,Overdue,9,180,Borrowed - Overdue
+379,student,b7c8715d-c3f2-4a26-99fd-ea90de36efe8,Midnight Pages,R. K. Fernando,Campus Publications,fiction,FIC-736,09/05/2020,23/05/2020,17/05/2020,FALSE,1,Overdue,7,140,Borrowed - Overdue
+380,lecturer,58aa6bf2-36a6-463f-bc2b-7f0890e52587,Beyond the Gate,N. Perera,Pearl Academic Press,fiction,FIC-339,03/11/2024,03/12/2024,06/11/2024,TRUE,0,On time,0,0,Reserved
+381,staff,201095fe-7ad5-4d85-a201-9b7d9e533949,The Last Letter,Meera Collins,Northern Books,fiction,FIC-147,11/11/2022,02/12/2022,25/11/2022,TRUE,1,Overdue,9,180,Reserved
+382,student,f5fa964a-6153-4be9-a148-39d16afd19d8,History of Sri Lanka,D. Senanayake,Global Learning House,history,HIS-647,18/01/2021,01/02/2021,22/01/2021,FALSE,0,On time,0,0,Available / Returned
+383,lecturer,d20da0f0-8bde-4b4d-aa19-6f6972c9991f,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-315,02/01/2021,01/02/2021,05/01/2021,FALSE,0,On time,0,0,Available / Returned
+384,student,0f355389-3457-4465-9f3d-05e0c7696ef5,Earth and Space Science,L. Anderson,Pearl Academic Press,science,SCI-673,06/04/2025,20/04/2025,11/04/2025,TRUE,0,On time,0,0,Reserved
+385,student,12363a3e-63ed-4b6d-9b29-1c74e5282a80,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-891,10/10/2021,24/10/2021,25/10/2021,TRUE,1,Overdue,1,20,Reserved
+386,lecturer,58d5c53f-2b41-4d15-9cc4-f14ba8875599,Color and Composition,A. Silva,Pearl Academic Press,art,ART-514,25/07/2022,24/08/2022,13/08/2022,TRUE,1,Overdue,8,160,Reserved
+387,staff,8e4cbb28-4e17-4428-a918-a144d4cb19f3,Beyond the Gate,N. Perera,Pearl Academic Press,fiction,FIC-329,24/06/2021,15/07/2021,12/07/2021,TRUE,1,Overdue,20,400,Reserved
+388,student,bfee7776-5d2d-4eb4-8f2e-a39e33b564d5,World History Overview,James Carter,Pearl Academic Press,history,HIS-430,09/01/2021,23/01/2021,22/01/2021,TRUE,1,Overdue,13,260,Reserved
+389,lecturer,9fb139af-c658-4bbd-aad2-8681167922f2,World History Overview,James Carter,Global Learning House,history,HIS-535,21/09/2024,21/10/2024,10/10/2024,TRUE,1,Overdue,9,180,Reserved
+390,staff,59edf742-9476-49f6-b1e6-47553c60adce,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-556,23/01/2022,13/02/2022,28/01/2022,FALSE,0,On time,0,0,Available / Returned
+391,student,13609e2a-b549-4200-a552-c9999803942e,Art Through Time,Victor Silva,EduWorld Press,art,ART-356,17/03/2022,31/03/2022,02/04/2022,TRUE,1,Overdue,2,40,Reserved
+392,staff,08586be8-a72c-49de-bc40-b996897468a2,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-690,18/08/2020,08/09/2020,01/09/2020,FALSE,1,Overdue,3,60,Borrowed - Overdue
+393,lecturer,8b44dca9-e2e9-434f-978f-dfade4353966,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-650,09/11/2020,09/12/2020,12/11/2020,TRUE,0,On time,0,0,Reserved
+394,staff,d4e14764-076b-41a5-86f1-b29ef27817a6,Communication Skills,Peter Clarke,Campus Publications,non-fiction,NF-924,28/04/2023,19/05/2023,18/05/2023,TRUE,1,Overdue,2,40,Reserved
+395,student,a38ab740-ac39-4890-b244-241903a2697b,World History Overview,James Carter,Global Learning House,history,HIS-710,17/06/2022,01/07/2022,18/06/2022,TRUE,0,On time,0,0,Reserved
+396,student,3ca50e00-d14f-4a5c-b36b-a1d2ab4e1d27,History of Sri Lanka,D. Senanayake,Global Learning House,history,HIS-492,08/07/2024,22/07/2024,23/07/2024,TRUE,1,Overdue,1,20,Reserved
+397,staff,e6af620a-5311-4c79-a8ae-69c572c1ae50,Art Through Time,Victor Silva,Campus Publications,art,ART-546,13/03/2021,03/04/2021,26/03/2021,TRUE,1,Overdue,3,60,Reserved
+398,student,69063966-8488-426b-b738-c0a9509dd5a6,Principles of Design,Emily Hart,EduWorld Press,art,ART-720,18/10/2022,01/11/2022,22/10/2022,FALSE,0,On time,0,0,Available / Returned
+399,lecturer,cc765e42-7f65-4102-a053-10a7ad01f22d,Modern Asia,Robert Adams,Campus Publications,history,HIS-963,13/01/2023,12/02/2023,02/02/2023,TRUE,1,Overdue,9,180,Reserved
+400,staff,c54f5d51-de12-4d6d-93f0-b853e5567821,Color and Composition,A. Silva,Northern Books,art,ART-464,08/11/2023,29/11/2023,17/11/2023,FALSE,1,Overdue,20,400,Borrowed - Overdue
+401,staff,dcba6cd1-3c87-4312-8897-95df97163378,History of Sri Lanka,D. Senanayake,EduWorld Press,history,HIS-292,20/04/2020,11/05/2020,08/05/2020,TRUE,1,Overdue,12,240,Reserved
+402,staff,09f11a5f-2fbf-49b3-bfbd-d714d571c665,Cultural Heritage,Latha Raman,EduWorld Press,history,HIS-954,30/06/2020,21/07/2020,01/07/2020,TRUE,0,On time,0,0,Reserved
+403,staff,ee8a4ccf-9470-4547-ac6d-496f37e3aa8e,History of Sri Lanka,D. Senanayake,Pearl Academic Press,history,HIS-197,02/04/2025,23/04/2025,07/04/2025,TRUE,0,On time,0,0,Reserved
+404,staff,4b17b665-748c-4fdc-ae1c-b4612fa200e8,Art Through Time,Victor Silva,Northern Books,art,ART-131,19/09/2021,10/10/2021,24/09/2021,FALSE,0,On time,0,0,Available / Returned
+405,lecturer,137f3ff9-09c9-4b30-89ce-5ac101a3951e,History of Sri Lanka,D. Senanayake,Northern Books,history,HIS-237,18/07/2023,17/08/2023,31/07/2023,FALSE,1,Overdue,7,140,Borrowed - Overdue
+406,staff,624936c2-1862-4406-a83c-8c5298e08737,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-740,10/01/2021,31/01/2021,26/01/2021,TRUE,1,Overdue,6,120,Reserved
+407,staff,a4342532-5ec5-49ac-87bd-259c7981d3ca,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-681,28/08/2023,18/09/2023,04/09/2023,FALSE,0,On time,0,0,Available / Returned
+408,lecturer,3dd32068-afcf-4df2-811f-0686113fe800,Modern Art Guide,Laura King,Global Learning House,art,ART-103,27/08/2021,26/09/2021,31/08/2021,FALSE,0,On time,0,0,Available / Returned
+409,student,08464e20-bbec-45ca-a37e-ff2417b4675d,Creative Drawing,Nisha Raj,Global Learning House,art,ART-902,03/06/2023,17/06/2023,12/06/2023,TRUE,1,Overdue,13,260,Reserved
+410,student,e39c7ab3-3ec2-4483-8792-3ce6c13c5139,Earth and Space Science,L. Anderson,Campus Publications,science,SCI-488,28/07/2020,11/08/2020,08/08/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+411,student,d4a0159e-780d-47d2-8aab-a6a7083a954f,Principles of Design,Emily Hart,Campus Publications,art,ART-780,24/10/2020,07/11/2020,28/10/2020,FALSE,0,On time,0,0,Available / Returned
+412,lecturer,a617eee2-ae49-40c7-ae80-972a490672c4,Island Dreams,S. Wijesinghe,EduWorld Press,fiction,FIC-853,08/02/2020,09/03/2020,23/02/2020,TRUE,1,Overdue,4,80,Reserved
+413,lecturer,ee018d24-8d38-4595-b401-f4aef027101b,Modern Art Guide,Laura King,Northern Books,art,ART-613,22/09/2024,22/10/2024,07/10/2024,FALSE,1,Overdue,15,300,Borrowed - Overdue
+414,lecturer,b8e0d62b-0735-40dd-8a49-a08743499aae,World History Overview,James Carter,Pearl Academic Press,history,HIS-445,29/11/2020,29/12/2020,12/12/2020,FALSE,1,Overdue,3,60,Borrowed - Overdue
+415,staff,fb937c1a-21ef-4b3a-ab9d-2bd2d5a46805,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-485,27/03/2022,17/04/2022,05/04/2022,FALSE,1,Overdue,6,120,Borrowed - Overdue
+416,staff,159606d2-b07e-48b2-b2c1-8d5d51b8aa3b,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-482,03/08/2024,24/08/2024,18/08/2024,TRUE,1,Overdue,3,60,Reserved
+417,student,5131e68f-8e14-4572-974c-47b432944373,Effective Study Skills,Dr. Helen Morris,Global Learning House,non-fiction,NF-915,01/06/2020,15/06/2020,06/06/2020,TRUE,0,On time,0,0,Reserved
+418,staff,f3657486-c3e1-4d4b-85d3-5025f904034a,Chemistry in Daily Life,Prof. David Lee,Northern Books,science,SCI-382,07/08/2021,28/08/2021,12/08/2021,FALSE,0,On time,0,0,Available / Returned
+419,student,69599dd5-e9c8-4dbb-b286-1ff2786abb40,History of Sri Lanka,D. Senanayake,Pearl Academic Press,history,HIS-532,19/03/2023,02/04/2023,03/04/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+420,student,7f206ba9-b601-46cb-97b1-d81af7557a73,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-529,23/01/2025,06/02/2025,25/01/2025,FALSE,0,On time,0,0,Available / Returned
+421,staff,9baa31ec-1a3a-4388-a9fe-f555550320a4,Communication Skills,Peter Clarke,Northern Books,non-fiction,NF-429,01/03/2025,22/03/2025,15/03/2025,TRUE,1,Overdue,7,140,Reserved
+422,staff,ed2d49ae-ee47-4ec5-9ca7-ee7550747c14,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-410,19/03/2025,09/04/2025,29/03/2025,FALSE,1,Overdue,1,20,Borrowed - Overdue
+423,lecturer,4aac024e-61b6-4615-9795-72e78750c94f,Modern Asia,Robert Adams,EduWorld Press,history,HIS-558,15/10/2022,14/11/2022,02/11/2022,TRUE,1,Overdue,13,260,Reserved
+424,staff,51714298-21d9-4ba1-aeab-5e2e280b53e1,History of Sri Lanka,D. Senanayake,EduWorld Press,history,HIS-167,03/09/2022,24/09/2022,06/09/2022,FALSE,0,On time,0,0,Available / Returned
+425,staff,b88823d2-3afe-4968-94c6-8586c0a3856c,Principles of Design,Emily Hart,Campus Publications,art,ART-895,09/12/2024,30/12/2024,27/12/2024,TRUE,1,Overdue,6,120,Reserved
+426,student,2bb3e28f-b646-492a-b16d-e3d1a72a076a,Modern Asia,Robert Adams,Northern Books,history,HIS-128,27/10/2021,10/11/2021,16/11/2021,FALSE,1,Overdue,6,120,Borrowed - Overdue
+427,staff,8a52644d-3706-4ed3-b69a-3c750e4f2f42,Earth and Space Science,L. Anderson,Northern Books,science,SCI-683,05/04/2020,26/04/2020,06/04/2020,FALSE,0,On time,0,0,Available / Returned
+428,staff,ce125e5a-fc8a-4172-8532-c1beeb62a8be,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-195,21/10/2021,11/11/2021,08/11/2021,TRUE,1,Overdue,4,80,Reserved
+429,staff,e1a64454-a8d5-4074-b443-a6f48907860d,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-391,29/05/2021,19/06/2021,17/06/2021,FALSE,1,Overdue,19,380,Borrowed - Overdue
+430,lecturer,6964c135-8f4d-4772-a7ce-fe854b839df4,Earth and Space Science,L. Anderson,EduWorld Press,science,SCI-398,09/08/2023,08/09/2023,16/08/2023,TRUE,0,On time,0,0,Reserved
+431,student,89276628-8819-44e7-b157-b0fb8a9544b2,Art Through Time,Victor Silva,Global Learning House,art,ART-246,06/06/2021,20/06/2021,24/06/2021,FALSE,1,Overdue,4,80,Borrowed - Overdue
+432,staff,c3f9fc73-2628-4692-ab59-18ebdf270c16,Principles of Design,Emily Hart,Global Learning House,art,ART-195,30/08/2023,20/09/2023,07/09/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+433,staff,9bc30274-9604-4b42-9b19-f8b3f818b4c4,The Silent River,Anita Rao,Global Learning House,fiction,FIC-430,07/04/2020,28/04/2020,20/04/2020,TRUE,1,Overdue,8,160,Reserved
+434,lecturer,d239d2e1-9ad4-45f5-bea9-0e117b27d5f5,Leadership Basics,A. Jayawardena,EduWorld Press,non-fiction,NF-507,08/02/2024,09/03/2024,12/02/2024,TRUE,0,On time,0,0,Reserved
+435,staff,574ed31f-8140-4f83-885a-b81e19ce54b0,Ancient Civilizations,Priya Menon,Pearl Academic Press,history,HIS-286,17/05/2021,07/06/2021,19/05/2021,TRUE,0,On time,0,0,Reserved
+436,student,470bdc5e-4645-42e9-8a63-cfd94dd0a45b,Art Through Time,Victor Silva,Global Learning House,art,ART-991,21/06/2023,05/07/2023,04/07/2023,TRUE,1,Overdue,10,200,Reserved
+437,lecturer,31ded40a-b580-40dc-b07b-ea9d20f0300d,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-718,18/08/2023,17/09/2023,04/09/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+438,lecturer,c29db4e5-9845-47d6-bc23-26ff20ad685c,The Last Letter,Meera Collins,Global Learning House,fiction,FIC-597,11/07/2023,10/08/2023,12/07/2023,FALSE,0,On time,0,0,Available / Returned
+439,student,3b5156bc-fde9-42f8-b7f3-18d999058b36,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-290,16/11/2020,30/11/2020,28/11/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+440,lecturer,4fd73b3b-9273-4386-8d5e-c3a701021826,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-529,12/05/2020,11/06/2020,29/05/2020,TRUE,1,Overdue,18,360,Reserved
+441,staff,6ded8a65-0283-4436-9d59-5e70e38d31fc,World History Overview,James Carter,Pearl Academic Press,history,HIS-695,14/03/2020,04/04/2020,18/03/2020,FALSE,0,On time,0,0,Available / Returned
+442,staff,ff4e22a9-98e3-4bed-a889-01b2f2530074,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-588,12/01/2020,02/02/2020,18/01/2020,TRUE,0,On time,0,0,Reserved
+443,staff,d26dc4e5-813e-466e-a1e1-4cadc7fac206,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-812,02/03/2021,23/03/2021,14/03/2021,TRUE,1,Overdue,17,340,Reserved
+444,lecturer,34c4fefb-bbb6-4e44-8a9d-6ef902409a75,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-815,25/10/2023,24/11/2023,05/11/2023,TRUE,1,Overdue,19,380,Reserved
+445,staff,d8ff29ae-4378-44c2-a7b1-d81744f3d43a,Learning to Research,Maria Stone,EduWorld Press,non-fiction,NF-433,08/02/2024,29/02/2024,15/02/2024,FALSE,0,On time,0,0,Available / Returned
+446,student,d0cd5e02-f01d-4a66-85f9-68f0487ff580,Creative Drawing,Nisha Raj,Pearl Academic Press,art,ART-597,09/03/2024,23/03/2024,11/03/2024,FALSE,0,On time,0,0,Available / Returned
+447,staff,350eb012-7f52-4ec4-b9dd-5aa608b0486a,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-564,27/08/2020,17/09/2020,01/09/2020,TRUE,0,On time,0,0,Reserved
+448,student,f444c9d7-8321-4214-8d80-dbb1cc6094a1,Color and Composition,A. Silva,Campus Publications,art,ART-444,19/08/2020,02/09/2020,22/08/2020,TRUE,0,On time,0,0,Reserved
+449,lecturer,83192692-65d4-4621-89e5-8f31ca7e4d2a,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-553,28/01/2022,27/02/2022,29/01/2022,FALSE,0,On time,0,0,Available / Returned
+450,staff,40d22bfc-b002-4fb3-8930-bb78704bcdef,Earth and Space Science,L. Anderson,Campus Publications,science,SCI-443,30/10/2020,20/11/2020,04/11/2020,FALSE,0,On time,0,0,Available / Returned
+451,lecturer,6b8d34d1-a1bd-4103-845d-3177b4326e7a,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-709,02/03/2023,01/04/2023,14/03/2023,TRUE,1,Overdue,5,100,Reserved
+452,staff,be432e42-26a9-49ce-966d-9178ff3f81f8,Introduction to Physics,Dr. Alan Reed,Northern Books,science,SCI-140,18/11/2023,09/12/2023,22/11/2023,TRUE,0,On time,0,0,Reserved
+453,student,d6c22d07-5268-4c0f-865d-4a9b0be55866,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-505,25/06/2022,09/07/2022,12/07/2022,TRUE,1,Overdue,3,60,Reserved
+454,student,b7184f74-6e68-4d2d-8d9f-c22cfedce0f1,Creative Drawing,Nisha Raj,Northern Books,art,ART-877,25/07/2023,08/08/2023,03/08/2023,FALSE,1,Overdue,9,180,Borrowed - Overdue
+455,student,ddfd0277-772b-4be6-8651-585d573c84a3,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-165,02/02/2021,16/02/2021,20/02/2021,FALSE,1,Overdue,4,80,Borrowed - Overdue
+456,staff,3b732b26-638a-4884-9d39-8f54ec75e004,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-179,23/06/2021,14/07/2021,04/07/2021,TRUE,1,Overdue,10,200,Reserved
+457,student,85305ec5-131e-4fdf-8e8e-8485910496a8,Basics of Biology,Sarah Green,Global Learning House,science,SCI-466,09/01/2020,23/01/2020,10/01/2020,TRUE,0,On time,0,0,Reserved
+458,student,c0d18b5e-caf1-4a4c-adfa-a5da8e6a865c,Communication Skills,Peter Clarke,Northern Books,non-fiction,NF-429,02/06/2024,16/06/2024,13/06/2024,FALSE,1,Overdue,11,220,Borrowed - Overdue
+459,lecturer,5aef14d7-822c-4a77-b62d-ebe273019cb3,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-962,28/07/2021,27/08/2021,03/08/2021,TRUE,0,On time,0,0,Reserved
+460,staff,ac0262ee-ae3e-4d59-affe-77e174f3121b,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-473,04/08/2021,25/08/2021,11/08/2021,TRUE,0,On time,0,0,Reserved
+461,lecturer,d3359b08-879a-47c6-bc62-4437fe3f5651,Chemistry in Daily Life,Prof. David Lee,Global Learning House,science,SCI-187,10/08/2022,09/09/2022,23/08/2022,FALSE,1,Overdue,13,260,Borrowed - Overdue
+462,lecturer,b3619954-bb0f-4919-80b2-83ee59f821e8,Ancient Civilizations,Priya Menon,EduWorld Press,history,HIS-326,10/10/2020,09/11/2020,11/10/2020,TRUE,0,On time,0,0,Reserved
+463,student,0de3a457-e6b3-4ad9-8bfe-3872d0d6d1eb,World History Overview,James Carter,Pearl Academic Press,history,HIS-735,25/12/2021,08/01/2022,30/12/2021,FALSE,0,On time,0,0,Available / Returned
+464,student,9d0dcb87-fbca-4f47-8e72-5ced55ca8b00,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-182,27/01/2020,10/02/2020,28/01/2020,TRUE,0,On time,0,0,Reserved
+465,lecturer,766bd69c-f862-4b2b-bbe2-6a41f0a432fc,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-746,01/02/2023,03/03/2023,12/02/2023,TRUE,1,Overdue,14,280,Reserved
+466,student,2475c814-322b-48bf-863b-e5471eb23294,Beyond the Gate,N. Perera,EduWorld Press,fiction,FIC-844,03/10/2024,17/10/2024,17/10/2024,TRUE,1,Overdue,12,240,Reserved
+467,student,bac52f3d-d047-41e1-9ec8-1ee11c0dbb08,Modern Art Guide,Laura King,Campus Publications,art,ART-468,14/07/2021,28/07/2021,31/07/2021,TRUE,1,Overdue,3,60,Reserved
+468,lecturer,060ac135-de78-418a-b17b-7e7a6a2455f1,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-102,14/09/2023,14/10/2023,04/10/2023,TRUE,1,Overdue,15,300,Reserved
+469,lecturer,f5068cf1-c0f7-4d44-a1a0-f7edf15cb51c,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-586,07/06/2020,07/07/2020,19/06/2020,TRUE,1,Overdue,3,60,Reserved
+470,lecturer,d1e5d0c1-1c0b-4b90-9ac8-f78a7f59aaf0,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-574,28/06/2022,28/07/2022,29/06/2022,TRUE,0,On time,0,0,Reserved
+471,student,530a7246-f21e-4595-ba9e-2de604daf1fe,Color and Composition,A. Silva,Campus Publications,art,ART-339,26/11/2020,10/12/2020,16/12/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+472,staff,53d82b11-9570-4588-996c-3156463af5eb,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-740,03/04/2023,24/04/2023,22/04/2023,FALSE,1,Overdue,14,280,Borrowed - Overdue
+473,student,321e6be6-824b-43a4-bdac-93caacaad4bd,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-143,30/12/2021,13/01/2022,17/01/2022,FALSE,1,Overdue,4,80,Borrowed - Overdue
+474,student,cf12217f-6dfd-4372-9e33-5395a394b467,Ancient Civilizations,Priya Menon,EduWorld Press,history,HIS-721,25/01/2022,08/02/2022,07/02/2022,TRUE,1,Overdue,5,100,Reserved
+475,staff,45e712b8-667b-4c9d-99b1-0ff196008681,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-730,28/01/2023,18/02/2023,05/02/2023,FALSE,1,Overdue,8,160,Borrowed - Overdue
+476,staff,52a8bcce-cd74-4acd-acc7-65c051248933,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-193,18/06/2022,09/07/2022,27/06/2022,TRUE,1,Overdue,6,120,Reserved
+477,staff,a9d0543a-fa3e-4e62-ad0c-b9b650c97fb9,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-762,17/10/2023,07/11/2023,20/10/2023,FALSE,0,On time,0,0,Available / Returned
+478,lecturer,1ecf74fa-dcd6-4079-abb9-acdc81501bae,Color and Composition,A. Silva,Campus Publications,art,ART-789,15/07/2021,14/08/2021,17/07/2021,TRUE,0,On time,0,0,Reserved
+479,student,97ccf9b1-1b36-4106-8bd1-82391a3aef9b,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-676,01/09/2022,15/09/2022,18/09/2022,FALSE,1,Overdue,3,60,Borrowed - Overdue
+480,staff,167844cd-9981-467c-a1bc-6151598b419f,Introduction to Physics,Dr. Alan Reed,EduWorld Press,science,SCI-835,09/04/2021,30/04/2021,13/04/2021,FALSE,0,On time,0,0,Available / Returned
+481,student,46f2c22b-b588-4bc4-885a-5fa1800fd163,Creative Drawing,Nisha Raj,Northern Books,art,ART-987,24/07/2022,07/08/2022,07/08/2022,FALSE,1,Overdue,5,100,Borrowed - Overdue
+482,student,24b54972-c61f-4df4-b7d5-4091097a9881,Color and Composition,A. Silva,Campus Publications,art,ART-614,12/09/2024,26/09/2024,23/09/2024,TRUE,1,Overdue,12,240,Reserved
+483,lecturer,b71bf9c0-93bd-4b2d-b094-370ee7353b49,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-496,27/07/2023,26/08/2023,15/08/2023,TRUE,1,Overdue,18,360,Reserved
+484,student,60b9aa44-15fd-408c-8933-99d3d8aaf4e4,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-826,23/08/2021,06/09/2021,07/09/2021,FALSE,1,Overdue,1,20,Borrowed - Overdue
+485,student,ae2c57d0-d94b-493c-b7c6-97a46f5eeda4,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-889,07/11/2024,21/11/2024,25/11/2024,TRUE,1,Overdue,4,80,Reserved
+486,lecturer,0785ef12-41e4-4993-8fc5-348937cf8a47,Communication Skills,Peter Clarke,Pearl Academic Press,non-fiction,NF-744,12/07/2022,11/08/2022,27/07/2022,TRUE,1,Overdue,13,260,Reserved
+487,lecturer,5cb7e623-9383-455e-b3be-f8f77ce2f4d6,Principles of Design,Emily Hart,Global Learning House,art,ART-595,16/10/2022,15/11/2022,28/10/2022,FALSE,1,Overdue,14,280,Borrowed - Overdue
+488,staff,629d2724-dfde-406e-a597-3ea0623c69b7,The Silent River,Anita Rao,Northern Books,fiction,FIC-235,05/09/2023,26/09/2023,18/09/2023,FALSE,1,Overdue,13,260,Borrowed - Overdue
+489,staff,a5816d8c-5997-41bf-b703-e7be606869b9,Cultural Heritage,Latha Raman,EduWorld Press,history,HIS-774,17/07/2021,07/08/2021,27/07/2021,FALSE,1,Overdue,1,20,Borrowed - Overdue
+490,staff,fb447f0a-f0d3-43a3-8b34-24e4ee018282,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-633,28/03/2020,18/04/2020,29/03/2020,FALSE,0,On time,0,0,Available / Returned
+491,lecturer,8da678e9-5e68-4d3a-bea7-f33bd1ca0f3e,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-952,16/06/2023,16/07/2023,20/06/2023,TRUE,0,On time,0,0,Reserved
+492,student,7c4d92ad-f3d1-46c9-b6f2-cdb0ae26790d,The Last Letter,Meera Collins,Global Learning House,fiction,FIC-627,18/04/2022,02/05/2022,03/05/2022,FALSE,1,Overdue,1,20,Borrowed - Overdue
+493,staff,b0e0dee7-1f9b-44fe-b762-73eda2932415,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-765,05/06/2024,26/06/2024,24/06/2024,FALSE,1,Overdue,14,280,Borrowed - Overdue
+494,lecturer,6f005eb8-3ab1-494a-aacc-a608bfedbf78,Color and Composition,A. Silva,Global Learning House,art,ART-654,20/08/2023,19/09/2023,30/08/2023,FALSE,1,Overdue,15,300,Borrowed - Overdue
+495,lecturer,1cc97d3d-e73c-4fe3-a3b6-15a52e3bf86c,The Last Letter,Meera Collins,EduWorld Press,fiction,FIC-302,28/03/2022,27/04/2022,31/03/2022,FALSE,0,On time,0,0,Available / Returned
+496,staff,65e86c4a-bf2b-44f9-a7b6-82b1b4c652f2,Learning to Research,Maria Stone,Global Learning House,non-fiction,NF-338,16/06/2021,07/07/2021,22/06/2021,TRUE,0,On time,0,0,Reserved
+497,staff,9922dac3-964a-4b72-8a4b-59352b073b93,Island Dreams,S. Wijesinghe,Pearl Academic Press,fiction,FIC-238,20/05/2021,10/06/2021,27/05/2021,FALSE,0,On time,0,0,Available / Returned
+498,student,d6db22bf-7e00-49aa-99e8-8c2d77b7f65b,Beyond the Gate,N. Perera,EduWorld Press,fiction,FIC-824,18/03/2021,01/04/2021,28/03/2021,FALSE,1,Overdue,18,360,Borrowed - Overdue
+499,staff,f1c36084-4b6b-41d1-8011-0b516499139b,Color and Composition,A. Silva,Pearl Academic Press,art,ART-394,19/06/2020,10/07/2020,23/06/2020,TRUE,0,On time,0,0,Reserved
+500,student,86451a8d-b9fc-42e6-9f05-c35eb85aa5e0,Color and Composition,A. Silva,Northern Books,art,ART-989,17/03/2023,31/03/2023,28/03/2023,TRUE,1,Overdue,12,240,Reserved
+501,student,8150159e-1600-4402-bee6-544709798dc8,Basics of Biology,Sarah Green,Campus Publications,science,SCI-161,15/08/2022,29/08/2022,30/08/2022,FALSE,1,Overdue,1,20,Borrowed - Overdue
+502,staff,397cd6f8-adfc-448e-a151-104577093eb9,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-910,11/11/2020,02/12/2020,24/11/2020,TRUE,1,Overdue,20,400,Reserved
+503,lecturer,7b20877d-59a8-4563-85fa-15c23510a82e,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-647,01/11/2022,01/12/2022,06/11/2022,FALSE,0,On time,0,0,Available / Returned
+504,staff,036f2fff-0970-41ec-83ca-d595eaa0f9bc,Cultural Heritage,Latha Raman,Northern Books,history,HIS-944,21/02/2020,13/03/2020,27/02/2020,FALSE,0,On time,0,0,Available / Returned
+505,student,6daed069-264e-4859-9e75-b4a4a1d29c96,Communication Skills,Peter Clarke,EduWorld Press,non-fiction,NF-214,24/09/2020,08/10/2020,10/10/2020,TRUE,1,Overdue,2,40,Reserved
+506,student,9ac6eef4-a0c0-4f40-9d8e-35be27e8909a,Art Through Time,Victor Silva,Campus Publications,art,ART-821,06/03/2020,20/03/2020,15/03/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+507,student,2db769b0-15d4-488a-9942-d6d1ca4fc1df,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-164,02/03/2022,16/03/2022,10/03/2022,FALSE,1,Overdue,19,380,Borrowed - Overdue
+508,lecturer,e49c731e-8229-458f-a4b3-64aa4af0ba11,Modern Art Guide,Laura King,Global Learning House,art,ART-878,24/09/2020,24/10/2020,12/10/2020,TRUE,1,Overdue,8,160,Reserved
+509,staff,b1615a53-76b5-47ec-abd8-826322519e17,The Last Letter,Meera Collins,Northern Books,fiction,FIC-127,29/01/2023,19/02/2023,18/02/2023,TRUE,1,Overdue,8,160,Reserved
+510,staff,07ab255e-d760-400f-b3da-5dc4fdef2576,Earth and Space Science,L. Anderson,Pearl Academic Press,science,SCI-353,03/02/2020,24/02/2020,04/02/2020,TRUE,0,On time,0,0,Reserved
+511,lecturer,591ed170-bf8b-4652-91cb-932c1534d916,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-547,06/09/2024,06/10/2024,17/09/2024,TRUE,1,Overdue,14,280,Reserved
+512,student,79d04296-bc42-4963-a8d7-3f7142b90453,World History Overview,James Carter,Northern Books,history,HIS-555,08/09/2024,22/09/2024,13/09/2024,TRUE,0,On time,0,0,Reserved
+513,lecturer,2a7fbe18-d932-4d8d-8098-383932dcc32b,World History Overview,James Carter,Northern Books,history,HIS-835,19/01/2023,18/02/2023,03/02/2023,FALSE,1,Overdue,9,180,Borrowed - Overdue
+514,lecturer,a51e259f-c8bd-4d53-aa8c-64de21712322,Basics of Biology,Sarah Green,Global Learning House,science,SCI-516,05/01/2023,04/02/2023,18/01/2023,TRUE,1,Overdue,5,100,Reserved
+515,student,982f5fd6-1d87-4a44-b688-ccf73630e6ef,Color and Composition,A. Silva,Northern Books,art,ART-514,21/11/2024,05/12/2024,30/11/2024,TRUE,1,Overdue,9,180,Reserved
+516,student,078ed284-2a3b-49e6-9fdd-82f27da2e57b,Midnight Pages,R. K. Fernando,Campus Publications,fiction,FIC-171,30/11/2021,14/12/2021,06/12/2021,TRUE,0,On time,0,0,Reserved
+517,staff,433b176c-c380-40e4-8764-7d889ba6e082,Art Through Time,Victor Silva,Northern Books,art,ART-716,28/12/2024,18/01/2025,11/01/2025,FALSE,1,Overdue,1,20,Borrowed - Overdue
+518,staff,0b35a333-2a3c-45e6-8bc9-a585b0e52fd1,The Silent River,Anita Rao,Campus Publications,fiction,FIC-235,25/04/2024,16/05/2024,07/05/2024,TRUE,1,Overdue,15,300,Reserved
+519,lecturer,433fd112-8b84-49e1-b4ab-1e416d6a4518,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-162,29/08/2024,28/09/2024,02/09/2024,FALSE,0,On time,0,0,Available / Returned
+520,staff,4e395419-a209-4268-bf00-25105572efad,Beyond the Gate,N. Perera,Campus Publications,fiction,FIC-259,17/06/2020,08/07/2020,27/06/2020,FALSE,1,Overdue,17,340,Borrowed - Overdue
+521,lecturer,9bca7b20-5886-47ee-b037-375e097075d5,The Silent River,Anita Rao,Pearl Academic Press,fiction,FIC-225,30/03/2024,29/04/2024,19/04/2024,FALSE,1,Overdue,15,300,Borrowed - Overdue
+522,staff,e35b080e-9647-45fb-82f2-3c8fd1e40f2a,Effective Study Skills,Dr. Helen Morris,Global Learning House,non-fiction,NF-900,21/01/2022,11/02/2022,06/02/2022,FALSE,1,Overdue,17,340,Borrowed - Overdue
+523,staff,457087c9-0fea-4115-9a11-e1d9c1334df8,Color and Composition,A. Silva,EduWorld Press,art,ART-874,23/04/2022,14/05/2022,30/04/2022,TRUE,0,On time,0,0,Reserved
+524,student,7b6ec010-2953-4c11-95a6-da9db6335d74,Color and Composition,A. Silva,Campus Publications,art,ART-594,12/04/2023,26/04/2023,14/04/2023,FALSE,0,On time,0,0,Available / Returned
+525,lecturer,31192a2b-1ac1-4f9a-b976-3b8e482f3220,Effective Study Skills,Dr. Helen Morris,Global Learning House,non-fiction,NF-885,04/07/2020,03/08/2020,11/07/2020,TRUE,0,On time,0,0,Reserved
+526,student,374847e6-2b11-4ab0-89e6-fd87a1a8a85c,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-510,11/10/2020,25/10/2020,13/10/2020,TRUE,0,On time,0,0,Reserved
+527,student,a77b58bc-90bc-445f-9591-5f301c095397,Art Through Time,Victor Silva,Campus Publications,art,ART-546,17/01/2024,31/01/2024,25/01/2024,FALSE,1,Overdue,1,20,Borrowed - Overdue
+528,student,6694bbe3-1567-4d7c-9bf8-bd26d203f170,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-856,03/03/2021,17/03/2021,12/03/2021,FALSE,1,Overdue,2,40,Borrowed - Overdue
+529,staff,a18d635b-be27-4881-8972-29420647d0ed,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-301,23/03/2023,13/04/2023,05/04/2023,FALSE,1,Overdue,14,280,Borrowed - Overdue
+530,student,58a2d3a3-bd69-4e25-8800-3b21603b9a76,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-735,06/02/2025,20/02/2025,25/02/2025,FALSE,1,Overdue,5,100,Borrowed - Overdue
+531,student,ea6061a5-8df3-4192-8885-251049671652,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-891,14/07/2020,28/07/2020,01/08/2020,FALSE,1,Overdue,4,80,Borrowed - Overdue
+532,lecturer,4790aa0b-972a-46e7-bc8b-6f4778ea3653,Island Dreams,S. Wijesinghe,Global Learning House,fiction,FIC-508,30/04/2024,30/05/2024,06/05/2024,FALSE,0,On time,0,0,Available / Returned
+533,student,44b97a43-704a-4a4c-b84e-b036c3552eff,Earth and Space Science,L. Anderson,Global Learning House,science,SCI-448,11/08/2020,25/08/2020,15/08/2020,FALSE,0,On time,0,0,Available / Returned
+534,staff,a27f6195-f111-48c3-89b3-49c93c37789b,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-724,05/05/2022,26/05/2022,16/05/2022,TRUE,1,Overdue,5,100,Reserved
+535,student,feb89342-48b0-4f6c-aa43-7c5fb2669f77,Modern Asia,Robert Adams,EduWorld Press,history,HIS-303,08/03/2025,22/03/2025,19/03/2025,FALSE,1,Overdue,13,260,Borrowed - Overdue
+536,staff,4bc4c1e7-f4c8-46f7-9821-dd101562e36c,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-117,27/09/2021,18/10/2021,29/09/2021,TRUE,0,On time,0,0,Reserved
+537,student,faafecbd-8037-4823-8ad7-7110a67cf0ff,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-590,09/07/2020,23/07/2020,14/07/2020,FALSE,0,On time,0,0,Available / Returned
+538,lecturer,eb0adcfd-dc21-484f-bbb9-40f045968022,Modern Asia,Robert Adams,Global Learning House,history,HIS-643,30/06/2023,30/07/2023,13/07/2023,FALSE,1,Overdue,16,320,Borrowed - Overdue
+539,student,9b5ce096-3a6c-413f-ae08-fbd24d63b40d,Modern Asia,Robert Adams,Campus Publications,history,HIS-808,27/08/2024,10/09/2024,10/09/2024,TRUE,1,Overdue,1,20,Reserved
+540,staff,8b0bfa33-2f9b-4755-a43f-ff794ac8cc3a,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-995,08/08/2022,29/08/2022,10/08/2022,FALSE,0,On time,0,0,Available / Returned
+541,lecturer,633a01c5-c783-4f88-8f3f-987476ff1ef4,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-804,04/03/2020,03/04/2020,22/03/2020,TRUE,1,Overdue,3,60,Reserved
+542,student,e00d64ce-699c-4913-9417-ff9fddd50ef0,Color and Composition,A. Silva,EduWorld Press,art,ART-164,26/09/2022,10/10/2022,30/09/2022,FALSE,0,On time,0,0,Available / Returned
+543,student,8c0c2b58-1fe1-49e6-b968-e7da1184eb1b,Modern Art Guide,Laura King,Northern Books,art,ART-963,15/06/2022,29/06/2022,26/06/2022,FALSE,1,Overdue,14,280,Borrowed - Overdue
+544,staff,d02b03dc-fbba-49ed-b692-201225de8704,The Silent River,Anita Rao,EduWorld Press,fiction,FIC-970,29/03/2020,19/04/2020,12/04/2020,TRUE,1,Overdue,14,280,Reserved
+545,student,d65e53f6-53df-418a-885c-b35edc561466,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-827,24/05/2022,07/06/2022,03/06/2022,TRUE,1,Overdue,4,80,Reserved
+546,lecturer,aff6fe71-4afd-421e-a498-4f25de55d37e,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-516,04/01/2022,03/02/2022,05/01/2022,TRUE,0,On time,0,0,Reserved
+547,student,522e433c-bab5-40cf-ae40-429ac809c91b,Cultural Heritage,Latha Raman,EduWorld Press,history,HIS-949,19/05/2023,02/06/2023,22/05/2023,FALSE,0,On time,0,0,Available / Returned
+548,staff,5eb97469-f235-4cba-af8f-e7a388d3e066,World History Overview,James Carter,Pearl Academic Press,history,HIS-445,30/08/2024,20/09/2024,17/09/2024,FALSE,1,Overdue,14,280,Borrowed - Overdue
+549,student,78ab1bb2-0ec0-409e-a8d7-816987fcc125,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-792,14/05/2021,28/05/2021,21/05/2021,TRUE,0,On time,0,0,Reserved
+550,student,853fcd8b-718b-4e0c-ba60-19e7c2a1da0e,World History Overview,James Carter,Northern Books,history,HIS-320,16/08/2023,30/08/2023,29/08/2023,TRUE,1,Overdue,14,280,Reserved
+551,staff,3f7ad0db-1f8b-4499-a8da-8e866a054bd3,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-604,21/07/2023,11/08/2023,05/08/2023,TRUE,1,Overdue,5,100,Reserved
+552,student,f490a30d-fd28-47d4-80b1-b76aa975d41b,Introduction to Physics,Dr. Alan Reed,Northern Books,science,SCI-455,17/08/2020,31/08/2020,24/08/2020,FALSE,0,On time,0,0,Available / Returned
+553,lecturer,990cfc12-efd1-4d33-bc17-a5f25ece150d,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-891,10/12/2020,09/01/2021,23/12/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+554,lecturer,d5f3c505-ea11-40b0-a8cb-70950cda9e4c,Earth and Space Science,L. Anderson,EduWorld Press,science,SCI-493,28/06/2021,28/07/2021,29/06/2021,FALSE,0,On time,0,0,Available / Returned
+555,lecturer,1fa186d8-b240-496e-85a3-98654846d9ed,Learning to Research,Maria Stone,Global Learning House,non-fiction,NF-253,06/12/2024,05/01/2025,08/12/2024,TRUE,0,On time,0,0,Reserved
+556,staff,20a1ad18-3671-41e3-bf7b-055bf92ea292,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-155,29/11/2022,20/12/2022,03/12/2022,FALSE,0,On time,0,0,Available / Returned
+557,student,a81d0d3d-620e-45fc-8de9-ff73dfd93e76,Island Dreams,S. Wijesinghe,Global Learning House,fiction,FIC-213,08/04/2024,22/04/2024,11/04/2024,TRUE,0,On time,0,0,Reserved
+558,staff,d10502b6-530a-4866-99f1-d955902f4269,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-494,22/11/2024,13/12/2024,03/12/2024,TRUE,1,Overdue,6,120,Reserved
+559,staff,81e980ef-be5c-4aee-9fa7-9bcb4742bd79,Art Through Time,Victor Silva,Pearl Academic Press,art,ART-181,18/12/2024,08/01/2025,27/12/2024,FALSE,1,Overdue,14,280,Borrowed - Overdue
+560,lecturer,06d9ea2b-bc87-4e81-bb60-0f6b88ba68a3,Color and Composition,A. Silva,Campus Publications,art,ART-404,07/04/2024,07/05/2024,24/04/2024,TRUE,1,Overdue,11,220,Reserved
+561,student,fc5e2381-8bd2-45b3-8b75-567d8c23a1a4,History of Sri Lanka,D. Senanayake,Pearl Academic Press,history,HIS-712,22/04/2023,06/05/2023,25/04/2023,FALSE,0,On time,0,0,Available / Returned
+562,lecturer,3dedfdd3-85c1-4a39-90ba-0ab92edd95f9,Modern Art Guide,Laura King,Pearl Academic Press,art,ART-243,28/02/2021,30/03/2021,16/03/2021,FALSE,1,Overdue,3,60,Borrowed - Overdue
+563,lecturer,6ddc705d-6108-4e66-9eb8-3e458264af99,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-426,17/06/2024,17/07/2024,19/06/2024,TRUE,0,On time,0,0,Reserved
+564,student,da5aeecd-1b5a-4428-b3e0-d7595a91a1b6,Modern Art Guide,Laura King,Global Learning House,art,ART-663,23/07/2022,06/08/2022,11/08/2022,FALSE,1,Overdue,5,100,Borrowed - Overdue
+565,student,13b1af16-91d7-4ce3-ba0a-c8880f7a6c04,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-811,08/05/2020,22/05/2020,27/05/2020,FALSE,1,Overdue,5,100,Borrowed - Overdue
+566,lecturer,feaf0b23-478f-4baf-b54e-88671664f3dc,Island Dreams,S. Wijesinghe,Pearl Academic Press,fiction,FIC-283,27/06/2020,27/07/2020,08/07/2020,FALSE,1,Overdue,3,60,Borrowed - Overdue
+567,student,e6d65beb-355f-4fc7-9652-739af0ffd74d,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-885,02/06/2022,16/06/2022,13/06/2022,TRUE,1,Overdue,9,180,Reserved
+568,staff,242dfb5a-a7df-4859-b307-2105351e116a,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-415,24/08/2020,14/09/2020,25/08/2020,FALSE,0,On time,0,0,Available / Returned
+569,staff,77a440aa-8a88-474d-9dac-8ffafed9b685,The Last Letter,Meera Collins,Pearl Academic Press,fiction,FIC-857,15/01/2021,05/02/2021,04/02/2021,TRUE,1,Overdue,3,60,Reserved
+570,lecturer,43b8e494-c7bf-4031-94f2-bc7efffeec83,Island Dreams,S. Wijesinghe,Global Learning House,fiction,FIC-488,20/07/2024,19/08/2024,30/07/2024,TRUE,1,Overdue,5,100,Reserved
+571,student,8b5b55ec-e84a-42a2-a6b4-66b8e2a80e8b,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-763,11/11/2024,25/11/2024,15/11/2024,TRUE,0,On time,0,0,Reserved
+572,lecturer,6cf35868-7bbe-42b2-ae03-62405cf0ca48,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-194,21/03/2021,20/04/2021,01/04/2021,FALSE,1,Overdue,15,300,Borrowed - Overdue
+573,lecturer,121eaf9c-a262-4fab-a13c-8a926786dc6e,Leadership Basics,A. Jayawardena,EduWorld Press,non-fiction,NF-902,19/01/2025,18/02/2025,29/01/2025,FALSE,1,Overdue,11,220,Borrowed - Overdue
+574,staff,2fc79d72-e90b-47f1-96b0-4050befd232f,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-466,17/03/2025,07/04/2025,21/03/2025,TRUE,0,On time,0,0,Reserved
+575,lecturer,acd1dbdd-0965-4092-8b9b-ae20198df6e5,The Silent River,Anita Rao,Global Learning House,fiction,FIC-270,20/10/2021,19/11/2021,05/11/2021,FALSE,1,Overdue,18,360,Borrowed - Overdue
+576,staff,89f90a85-1b1c-4ad8-b718-aeafcee3a257,Computer Science Fundamentals,M. Kumar,Northern Books,science,SCI-719,27/11/2023,18/12/2023,17/12/2023,FALSE,1,Overdue,8,160,Borrowed - Overdue
+577,student,b147005a-495d-43d6-8895-79ad85c9bcda,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-256,14/05/2023,28/05/2023,02/06/2023,FALSE,1,Overdue,5,100,Borrowed - Overdue
+578,student,9d5f0867-12b2-4ac2-966f-958545503306,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-841,01/02/2020,15/02/2020,19/02/2020,FALSE,1,Overdue,4,80,Borrowed - Overdue
+579,lecturer,762ab983-6b17-41b6-8346-60e723bc800e,Computer Science Fundamentals,M. Kumar,Northern Books,science,SCI-644,25/01/2022,24/02/2022,01/02/2022,FALSE,0,On time,0,0,Available / Returned
+580,staff,61c78dd0-b08a-4cd5-8428-2294606b45bd,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-366,05/06/2024,26/06/2024,11/06/2024,FALSE,0,On time,0,0,Available / Returned
+581,lecturer,7d3d6ffa-0bc3-4c8b-a90c-b672d960fae2,Effective Study Skills,Dr. Helen Morris,Global Learning House,non-fiction,NF-725,15/07/2022,14/08/2022,19/07/2022,FALSE,0,On time,0,0,Available / Returned
+582,student,577c112a-3cf8-4d82-bc38-d125470cb080,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-161,13/04/2023,27/04/2023,17/04/2023,FALSE,0,On time,0,0,Available / Returned
+583,staff,8e0d1090-710c-410c-b5bb-d6b8fcd32de6,Color and Composition,A. Silva,EduWorld Press,art,ART-754,04/03/2023,25/03/2023,07/03/2023,FALSE,0,On time,0,0,Available / Returned
+584,student,3185e86f-f007-4d7b-83a8-5e5bcbb5093c,The Silent River,Anita Rao,Pearl Academic Press,fiction,FIC-330,28/02/2021,14/03/2021,15/03/2021,FALSE,1,Overdue,1,20,Borrowed - Overdue
+585,student,0cbb3262-8823-435d-8495-b2e12dcd24b3,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-449,26/03/2023,09/04/2023,12/04/2023,FALSE,1,Overdue,3,60,Borrowed - Overdue
+586,lecturer,1c2696be-7e77-40f4-a7e9-1720f895acb8,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-531,03/12/2024,02/01/2025,18/12/2024,FALSE,1,Overdue,13,260,Borrowed - Overdue
+587,student,19a89a83-b47d-4e73-aa73-92588e37cbb3,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-563,29/02/2024,14/03/2024,11/03/2024,FALSE,1,Overdue,17,340,Borrowed - Overdue
+588,lecturer,63cf9bc7-f8af-460f-ab26-dde6bf4ccd43,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-802,25/09/2024,25/10/2024,12/10/2024,TRUE,1,Overdue,5,100,Reserved
+589,student,148faa5a-145e-4558-92b6-d7ec53a2aa43,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-897,15/12/2022,29/12/2022,04/01/2023,TRUE,1,Overdue,6,120,Reserved
+590,staff,7dc7fc4f-03c4-44a0-b16e-b521a334e6e9,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-295,23/09/2021,14/10/2021,26/09/2021,FALSE,0,On time,0,0,Available / Returned
+591,student,0a5e7f67-41cb-4776-bf1d-c1e84329d66f,Beyond the Gate,N. Perera,Campus Publications,fiction,FIC-329,05/12/2022,19/12/2022,12/12/2022,FALSE,0,On time,0,0,Available / Returned
+592,student,fd722548-c950-4ec2-bc8d-75f532f0dd6b,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-246,13/06/2024,27/06/2024,23/06/2024,TRUE,1,Overdue,1,20,Reserved
+593,staff,df275e38-7e60-4751-a340-430511042320,Chemistry in Daily Life,Prof. David Lee,EduWorld Press,science,SCI-937,09/11/2023,30/11/2023,13/11/2023,FALSE,0,On time,0,0,Available / Returned
+594,lecturer,a288a35c-0db5-46fa-8645-4969ef33a1c8,World History Overview,James Carter,Global Learning House,history,HIS-950,01/07/2022,31/07/2022,05/07/2022,TRUE,0,On time,0,0,Reserved
+595,staff,ac4af231-2f3d-46df-8369-8b8462a396b5,Island Dreams,S. Wijesinghe,Global Learning House,fiction,FIC-938,24/07/2023,14/08/2023,30/07/2023,FALSE,0,On time,0,0,Available / Returned
+596,lecturer,c7b75f79-7ce6-4a92-9e03-87d4c7abcdbd,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-415,04/11/2023,04/12/2023,14/11/2023,TRUE,1,Overdue,1,20,Reserved
+597,staff,510490c5-2b85-44eb-ae9f-bf13882871a9,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-377,18/11/2023,09/12/2023,08/12/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+598,lecturer,11aff13b-1dfc-4495-89f5-03b540e7a933,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-386,05/07/2022,04/08/2022,17/07/2022,FALSE,1,Overdue,14,280,Borrowed - Overdue
+599,student,44fe83a6-dc30-45b2-82f1-b6681a801d0a,Color and Composition,A. Silva,Global Learning House,art,ART-804,22/11/2024,06/12/2024,23/11/2024,FALSE,0,On time,0,0,Available / Returned
+600,student,7032bf18-23ba-4250-a775-0043b4d582a7,Chemistry in Daily Life,Prof. David Lee,Global Learning House,science,SCI-457,16/02/2023,02/03/2023,06/03/2023,FALSE,1,Overdue,4,80,Borrowed - Overdue
+601,student,b317a379-13ff-45f6-98c3-36a58a3d222a,Principles of Design,Emily Hart,Northern Books,art,ART-240,12/02/2023,26/02/2023,25/02/2023,FALSE,1,Overdue,14,280,Borrowed - Overdue
+602,staff,23ae326b-2c41-48e9-b8ba-a51d8cf9cec5,Midnight Pages,R. K. Fernando,Northern Books,fiction,FIC-466,18/06/2022,09/07/2022,01/07/2022,FALSE,1,Overdue,13,260,Borrowed - Overdue
+603,lecturer,2b0679af-a274-443a-86c5-34191bb52fe3,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-757,01/09/2022,01/10/2022,18/09/2022,FALSE,1,Overdue,11,220,Borrowed - Overdue
+604,student,43785681-4171-4b1f-98c8-a3c882f7d134,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-756,01/12/2020,15/12/2020,02/12/2020,TRUE,0,On time,0,0,Reserved
+605,student,72575190-d19b-4c60-aea2-ef011b7b1a1f,Midnight Pages,R. K. Fernando,Campus Publications,fiction,FIC-151,17/07/2022,31/07/2022,24/07/2022,TRUE,0,On time,0,0,Reserved
+606,staff,8d5c7c1f-ef83-4b73-8662-e8d8dcd3f3e9,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-279,14/06/2022,05/07/2022,30/06/2022,FALSE,1,Overdue,4,80,Borrowed - Overdue
+607,lecturer,11efa19a-303a-4957-bae7-d44231dc8a1b,The Silent River,Anita Rao,Global Learning House,fiction,FIC-145,25/10/2021,24/11/2021,14/11/2021,TRUE,1,Overdue,5,100,Reserved
+608,staff,fd911cba-1f72-43b5-bc70-43b7023a38ab,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-231,18/02/2020,10/03/2020,06/03/2020,TRUE,1,Overdue,18,360,Reserved
+609,lecturer,83d9dc38-4c78-44cb-b8c6-fa75e6bca8d3,Modern Art Guide,Laura King,Pearl Academic Press,art,ART-203,19/05/2023,18/06/2023,26/05/2023,FALSE,0,On time,0,0,Available / Returned
+610,lecturer,b45b487b-9e4d-4486-9cd8-ba423ab23c93,Creative Drawing,Nisha Raj,Global Learning House,art,ART-352,17/09/2021,17/10/2021,24/09/2021,TRUE,0,On time,0,0,Reserved
+611,student,9cb5d01c-a28d-494b-8af0-17b8fd2c5368,Modern Art Guide,Laura King,EduWorld Press,art,ART-578,12/02/2024,26/02/2024,28/02/2024,TRUE,1,Overdue,2,40,Reserved
+612,lecturer,968530c7-fbe3-40df-9710-e87de5184c2b,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-416,19/02/2025,21/03/2025,01/03/2025,TRUE,1,Overdue,19,380,Reserved
+613,lecturer,5ac61838-8984-4125-b4fe-30fe4cd7f4f3,Chemistry in Daily Life,Prof. David Lee,Global Learning House,science,SCI-782,04/08/2022,03/09/2022,16/08/2022,FALSE,1,Overdue,14,280,Borrowed - Overdue
+614,staff,80489141-451d-4262-b971-1a7119753fae,The Silent River,Anita Rao,Global Learning House,fiction,FIC-200,13/09/2024,04/10/2024,28/09/2024,TRUE,1,Overdue,5,100,Reserved
+615,student,80065ce8-93d0-4e80-ab93-45851f458232,Creative Drawing,Nisha Raj,Pearl Academic Press,art,ART-177,20/09/2020,04/10/2020,04/10/2020,FALSE,1,Overdue,8,160,Borrowed - Overdue
+616,student,6f1c2b40-71f4-46eb-a42c-a5cfb3e4fba4,World History Overview,James Carter,Northern Books,history,HIS-570,27/12/2022,10/01/2023,15/01/2023,FALSE,1,Overdue,5,100,Borrowed - Overdue
+617,student,d47865b5-9a63-445f-a688-fd48252ac74c,Modern Art Guide,Laura King,Northern Books,art,ART-248,31/12/2021,14/01/2022,06/01/2022,FALSE,0,On time,0,0,Available / Returned
+618,lecturer,d5f7d216-a17d-498f-a068-40ee207ddb91,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-916,10/09/2022,10/10/2022,18/09/2022,FALSE,1,Overdue,11,220,Borrowed - Overdue
+619,lecturer,165c26b5-01f9-4727-a168-ac3311a90751,World History Overview,James Carter,Campus Publications,history,HIS-680,21/07/2023,20/08/2023,05/08/2023,TRUE,1,Overdue,12,240,Reserved
+620,lecturer,c0d1b4bc-f693-431b-87c2-15857b27e0d0,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-464,27/06/2022,27/07/2022,02/07/2022,TRUE,0,On time,0,0,Reserved
+621,student,da68632a-d209-4106-9941-e7f5ed446d26,Art Through Time,Victor Silva,Northern Books,art,ART-751,02/01/2025,16/01/2025,05/01/2025,TRUE,0,On time,0,0,Reserved
+622,student,679c419d-3f60-4b5b-b158-aca923fa55d4,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-407,11/05/2024,25/05/2024,13/05/2024,TRUE,0,On time,0,0,Reserved
+623,lecturer,d128691e-130d-4cff-8af9-7b0b8675a43e,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-532,05/01/2025,04/02/2025,08/01/2025,TRUE,0,On time,0,0,Reserved
+624,lecturer,00f3b2b5-6ba4-451f-afb3-64dd51d6dcfb,Midnight Pages,R. K. Fernando,Northern Books,fiction,FIC-846,03/11/2022,03/12/2022,17/11/2022,FALSE,1,Overdue,9,180,Borrowed - Overdue
+625,student,f64b3c2b-e261-4e5d-a5b4-40274b6d5616,Color and Composition,A. Silva,Global Learning House,art,ART-749,07/12/2024,21/12/2024,11/12/2024,FALSE,0,On time,0,0,Available / Returned
+626,student,1a86c065-7cb7-4d5c-823f-e0aeefe2cf4d,Effective Study Skills,Dr. Helen Morris,Global Learning House,non-fiction,NF-205,07/05/2021,21/05/2021,22/05/2021,FALSE,1,Overdue,1,20,Borrowed - Overdue
+627,staff,fcc76f9a-de48-4784-875d-94e965a0caae,Principles of Design,Emily Hart,Global Learning House,art,ART-240,15/12/2021,05/01/2022,17/12/2021,FALSE,0,On time,0,0,Available / Returned
+628,lecturer,825513fa-888e-443e-8915-6b045c77a6c2,Ancient Civilizations,Priya Menon,Campus Publications,history,HIS-246,09/03/2024,08/04/2024,23/03/2024,FALSE,1,Overdue,10,200,Borrowed - Overdue
+629,lecturer,0c59ac6c-ab2a-4db2-a325-49e9fc49029a,Computer Science Fundamentals,M. Kumar,Northern Books,science,SCI-519,28/07/2020,27/08/2020,12/08/2020,FALSE,1,Overdue,12,240,Borrowed - Overdue
+630,student,314cf603-d855-41a7-b8ed-17f62e9a2f37,Midnight Pages,R. K. Fernando,Global Learning House,fiction,FIC-611,23/03/2024,06/04/2024,07/04/2024,FALSE,1,Overdue,1,20,Borrowed - Overdue
+631,staff,b8215133-3772-4e7f-9726-a11e39eca364,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-187,22/06/2022,13/07/2022,26/06/2022,FALSE,0,On time,0,0,Available / Returned
+632,student,e0f7e382-43fc-493a-897d-c1f6c8aaf4f8,Learning to Research,Maria Stone,Northern Books,non-fiction,NF-748,06/03/2022,20/03/2022,09/03/2022,FALSE,0,On time,0,0,Available / Returned
+633,lecturer,0f92bc37-27be-4ba6-951c-b617d6b4fab5,The Last Letter,Meera Collins,EduWorld Press,fiction,FIC-332,13/05/2020,12/06/2020,14/05/2020,TRUE,0,On time,0,0,Reserved
+634,staff,24d948b3-4852-4301-b4ec-82eb89d4cfb3,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-646,23/04/2024,14/05/2024,25/04/2024,TRUE,0,On time,0,0,Reserved
+635,staff,68cc6f22-9700-417c-9672-12c9c8822b9a,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-213,17/12/2024,07/01/2025,26/12/2024,FALSE,1,Overdue,15,300,Borrowed - Overdue
+636,staff,46537c75-40a4-4793-a64b-bfc78d8ca7ef,Color and Composition,A. Silva,Global Learning House,art,ART-584,11/04/2021,02/05/2021,30/04/2021,FALSE,1,Overdue,11,220,Borrowed - Overdue
+637,lecturer,e2ac11ea-e583-4465-88a1-cde4884e6c0b,Island Dreams,S. Wijesinghe,Pearl Academic Press,fiction,FIC-338,14/06/2022,14/07/2022,18/06/2022,TRUE,0,On time,0,0,Reserved
+638,staff,8f8ae172-4dc8-4450-8955-9f45ab872c9b,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-145,17/07/2021,07/08/2021,04/08/2021,FALSE,1,Overdue,1,20,Borrowed - Overdue
+639,student,51ac321b-a135-46f4-a9c4-ea55507dff5f,Leadership Basics,A. Jayawardena,EduWorld Press,non-fiction,NF-142,22/10/2020,05/11/2020,05/11/2020,TRUE,1,Overdue,2,40,Reserved
+640,lecturer,e717b7f9-61fe-405a-932c-6f3619c195f9,Earth and Space Science,L. Anderson,Global Learning House,science,SCI-733,18/08/2021,17/09/2021,25/08/2021,TRUE,0,On time,0,0,Reserved
+641,lecturer,73a73783-4605-41d4-9205-fb7671d12c34,History of Sri Lanka,D. Senanayake,Global Learning House,history,HIS-772,22/08/2020,21/09/2020,30/08/2020,FALSE,1,Overdue,5,100,Borrowed - Overdue
+642,staff,9d2cb9b0-f7f1-4ad7-8d1d-38a02987c9e5,History of Sri Lanka,D. Senanayake,Northern Books,history,HIS-722,27/02/2021,20/03/2021,08/03/2021,TRUE,1,Overdue,16,320,Reserved
+643,student,3ca8e78c-b7b5-446a-88ce-ca120576a14c,Modern Asia,Robert Adams,Campus Publications,history,HIS-353,10/03/2025,24/03/2025,25/03/2025,FALSE,1,Overdue,1,20,Borrowed - Overdue
+644,staff,47313049-2814-4390-accb-c8c36eb869ac,History of Sri Lanka,D. Senanayake,EduWorld Press,history,HIS-427,24/04/2024,15/05/2024,25/04/2024,FALSE,0,On time,0,0,Available / Returned
+645,staff,cfb40cb0-23aa-4e91-8837-d373c0301b39,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-474,07/11/2022,28/11/2022,17/11/2022,FALSE,1,Overdue,1,20,Borrowed - Overdue
+646,lecturer,eda22b63-0025-4257-b515-f1f802e8edc0,Computer Science Fundamentals,M. Kumar,Pearl Academic Press,science,SCI-899,17/09/2024,17/10/2024,20/09/2024,TRUE,0,On time,0,0,Reserved
+647,staff,f09890bb-d288-449f-b1bd-34fc31cfe454,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-773,21/02/2020,13/03/2020,22/02/2020,TRUE,0,On time,0,0,Reserved
+648,staff,38a1e172-a74b-4cb5-a603-6e27f91856b5,Art Through Time,Victor Silva,Campus Publications,art,ART-566,26/01/2022,16/02/2022,15/02/2022,FALSE,1,Overdue,5,100,Borrowed - Overdue
+649,staff,71c19b6b-2406-412d-b89a-12d710af4e80,Principles of Design,Emily Hart,Pearl Academic Press,art,ART-155,30/05/2023,20/06/2023,19/06/2023,TRUE,1,Overdue,17,340,Reserved
+650,student,6ffb8e74-e1a1-4e74-88d5-74f1c3db8c8e,Basics of Biology,Sarah Green,Northern Books,science,SCI-886,12/01/2024,26/01/2024,16/01/2024,TRUE,0,On time,0,0,Reserved
+651,lecturer,b04656ba-a440-428a-89ef-3db382b99a9c,Chemistry in Daily Life,Prof. David Lee,EduWorld Press,science,SCI-152,15/04/2024,15/05/2024,16/04/2024,TRUE,0,On time,0,0,Reserved
+652,lecturer,82bb6698-296e-4fcc-875d-69cdb8c93601,Effective Study Skills,Dr. Helen Morris,Global Learning House,non-fiction,NF-465,18/11/2024,18/12/2024,24/11/2024,TRUE,0,On time,0,0,Reserved
+653,lecturer,2988d852-2a02-463a-8ebb-f74b1901142e,Ancient Civilizations,Priya Menon,Campus Publications,history,HIS-691,29/06/2024,29/07/2024,19/07/2024,TRUE,1,Overdue,9,180,Reserved
+654,student,b92818b3-97d1-409a-9b6d-6f08bd8c7740,Communication Skills,Peter Clarke,Pearl Academic Press,non-fiction,NF-674,07/12/2024,21/12/2024,24/12/2024,FALSE,1,Overdue,3,60,Borrowed - Overdue
+655,student,4e4c5b6b-878b-4b77-b3f5-8dc9137eaab2,Art Through Time,Victor Silva,Pearl Academic Press,art,ART-361,22/12/2021,05/01/2022,02/01/2022,FALSE,1,Overdue,19,380,Borrowed - Overdue
+656,student,7b4b3d2d-f016-4a3b-bc60-e63818b7f6a0,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-827,07/03/2020,21/03/2020,24/03/2020,TRUE,1,Overdue,3,60,Reserved
+657,lecturer,4f0a59eb-c527-4b2a-8542-11027c4b5e02,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-529,15/10/2024,14/11/2024,30/10/2024,TRUE,1,Overdue,4,80,Reserved
+658,lecturer,0704e676-d8df-467e-8918-4cd0214aec87,Cultural Heritage,Latha Raman,Northern Books,history,HIS-614,04/01/2024,03/02/2024,17/01/2024,FALSE,1,Overdue,8,160,Borrowed - Overdue
+659,staff,626767f4-09c2-46e5-ae44-666a96fb9b77,World History Overview,James Carter,Northern Books,history,HIS-365,11/12/2024,01/01/2025,14/12/2024,TRUE,0,On time,0,0,Reserved
+660,student,740a052d-0cb2-43a4-a0a5-a1ea826174ca,Earth and Space Science,L. Anderson,Northern Books,science,SCI-218,04/04/2022,18/04/2022,14/04/2022,TRUE,1,Overdue,16,320,Reserved
+661,staff,ae11554a-f21e-48ab-b1b2-f09932d388b2,Modern Asia,Robert Adams,EduWorld Press,history,HIS-818,15/08/2024,05/09/2024,18/08/2024,FALSE,0,On time,0,0,Available / Returned
+662,staff,436072b3-dd09-4125-b6f7-3458836a4754,Ancient Civilizations,Priya Menon,EduWorld Press,history,HIS-696,30/07/2022,20/08/2022,09/08/2022,TRUE,1,Overdue,14,280,Reserved
+663,student,6d756906-37ae-47ec-86f1-2ed9bfab79ca,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-988,27/08/2022,10/09/2022,05/09/2022,TRUE,1,Overdue,5,100,Reserved
+664,staff,83af593f-b883-46ac-9e70-38eca0f2233b,The Silent River,Anita Rao,Pearl Academic Press,fiction,FIC-140,13/03/2024,03/04/2024,21/03/2024,FALSE,1,Overdue,19,380,Borrowed - Overdue
+665,student,af17d339-736c-4585-9aec-1acae7896a8a,Modern Art Guide,Laura King,Northern Books,art,ART-213,23/10/2022,06/11/2022,01/11/2022,FALSE,1,Overdue,13,260,Borrowed - Overdue
+666,student,f598c5de-97b2-4e80-b21c-742b21067977,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-370,27/06/2023,11/07/2023,07/07/2023,TRUE,1,Overdue,3,60,Reserved
+667,student,134c843d-86bb-4b18-9abd-91a24c84f30b,Art Through Time,Victor Silva,Global Learning House,art,ART-661,15/12/2022,29/12/2022,18/12/2022,TRUE,0,On time,0,0,Reserved
+668,lecturer,1f4753d6-65b6-4a32-831c-f50290bf1188,Color and Composition,A. Silva,Pearl Academic Press,art,ART-974,02/10/2023,01/11/2023,09/10/2023,FALSE,0,On time,0,0,Available / Returned
+669,staff,03f4b925-3164-49b9-9796-3886696d9b12,Chemistry in Daily Life,Prof. David Lee,EduWorld Press,science,SCI-537,27/07/2024,17/08/2024,08/08/2024,TRUE,1,Overdue,11,220,Reserved
+670,lecturer,cd17d706-cac8-43c7-babc-1bda0e2b784b,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-772,13/03/2022,12/04/2022,29/03/2022,TRUE,1,Overdue,2,40,Reserved
+671,lecturer,da4c571d-1cc9-4edd-b40f-40235d010634,The Silent River,Anita Rao,Northern Books,fiction,FIC-240,13/03/2022,12/04/2022,21/03/2022,FALSE,1,Overdue,3,60,Borrowed - Overdue
+672,staff,5a0619ae-0019-44f8-8426-556672591a2b,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-554,05/05/2021,26/05/2021,23/05/2021,TRUE,1,Overdue,12,240,Reserved
+673,staff,58fa20f4-b57e-485e-b4d7-018b04a3a0b9,Island Dreams,S. Wijesinghe,Pearl Academic Press,fiction,FIC-828,14/04/2025,05/05/2025,26/04/2025,FALSE,1,Overdue,17,340,Borrowed - Overdue
+674,student,fd5b82ca-97ae-461f-a5ca-ae8c69ebf2f3,Leadership Basics,A. Jayawardena,Global Learning House,non-fiction,NF-197,28/08/2023,11/09/2023,02/09/2023,TRUE,0,On time,0,0,Reserved
+675,student,ae296494-06e0-40f0-ab0d-673296942fd3,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-726,28/09/2020,12/10/2020,10/10/2020,FALSE,1,Overdue,17,340,Borrowed - Overdue
+676,staff,e5b60447-aea8-4c0a-9ac4-232d2649d0f2,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-119,15/03/2023,05/04/2023,30/03/2023,FALSE,1,Overdue,19,380,Borrowed - Overdue
+677,lecturer,d652c33b-8b54-4e34-a5e9-b20214665534,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-109,24/06/2024,24/07/2024,10/07/2024,FALSE,1,Overdue,16,320,Borrowed - Overdue
+678,lecturer,2029d126-2cc3-48e1-989b-45dd65562378,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-414,18/05/2023,17/06/2023,30/05/2023,TRUE,1,Overdue,7,140,Reserved
+679,staff,5029dcfc-213d-4551-a763-1150c0f877de,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-525,20/02/2024,12/03/2024,07/03/2024,TRUE,1,Overdue,3,60,Reserved
+680,student,deca61b5-c42f-4a12-803e-c990a54e0581,Color and Composition,A. Silva,Global Learning House,art,ART-419,28/10/2021,11/11/2021,16/11/2021,TRUE,1,Overdue,5,100,Reserved
+681,student,1f5af2cd-69ce-4e5a-80cd-ca40c6f7a49b,Communication Skills,Peter Clarke,EduWorld Press,non-fiction,NF-984,29/06/2024,13/07/2024,15/07/2024,FALSE,1,Overdue,2,40,Borrowed - Overdue
+682,staff,3dbb6ced-8e23-4c2b-8f0c-818af9bc820c,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-416,14/11/2023,05/12/2023,01/12/2023,TRUE,1,Overdue,11,220,Reserved
+683,student,aafcca6e-7633-4ad3-8e79-20a51ae8fad1,Beyond the Gate,N. Perera,Campus Publications,fiction,FIC-719,21/07/2024,04/08/2024,06/08/2024,TRUE,1,Overdue,2,40,Reserved
+684,staff,a2544b1f-1cd1-4b8c-bd7a-0e3fdf1178e8,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-222,28/11/2020,19/12/2020,06/12/2020,TRUE,1,Overdue,7,140,Reserved
+685,staff,b19bd15b-44a6-4bcb-bd12-94650e88751b,Modern Asia,Robert Adams,Northern Books,history,HIS-528,07/03/2025,28/03/2025,10/03/2025,TRUE,0,On time,0,0,Reserved
+686,staff,2a390122-e3d8-4db0-960e-31372f0bff74,Cultural Heritage,Latha Raman,Northern Books,history,HIS-909,22/08/2024,12/09/2024,06/09/2024,TRUE,1,Overdue,1,20,Reserved
+687,student,b7c800cf-85d5-419b-a4eb-0e3b44e9c4ff,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-105,26/07/2021,09/08/2021,15/08/2021,TRUE,1,Overdue,6,120,Reserved
+688,lecturer,93ca9600-19ad-49de-984f-335dd7c4f097,Principles of Design,Emily Hart,Pearl Academic Press,art,ART-320,21/01/2025,20/02/2025,02/02/2025,FALSE,1,Overdue,11,220,Borrowed - Overdue
+689,student,80fed4ca-1a3f-4798-be43-84e4e2b1d914,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-498,15/02/2022,01/03/2022,17/02/2022,TRUE,0,On time,0,0,Reserved
+690,staff,20a57b4a-c723-49ae-959b-6420287a66be,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-991,22/06/2020,13/07/2020,09/07/2020,TRUE,1,Overdue,19,380,Reserved
+691,staff,dfe3238c-8264-4d6d-b29f-3419b426c018,Principles of Design,Emily Hart,Northern Books,art,ART-985,26/09/2021,17/10/2021,08/10/2021,TRUE,1,Overdue,17,340,Reserved
+692,student,6dd6acf4-2168-4866-9860-d3b92031db13,Modern Asia,Robert Adams,Campus Publications,history,HIS-958,15/04/2022,29/04/2022,01/05/2022,FALSE,1,Overdue,2,40,Borrowed - Overdue
+693,staff,95597eca-9b89-4060-bf32-1e954f64156b,World History Overview,James Carter,Pearl Academic Press,history,HIS-695,12/09/2023,03/10/2023,19/09/2023,TRUE,0,On time,0,0,Reserved
+694,staff,b3c1f79d-c5f5-48f6-963d-326a0f847942,The Last Letter,Meera Collins,Northern Books,fiction,FIC-137,07/01/2023,28/01/2023,21/01/2023,TRUE,1,Overdue,4,80,Reserved
+695,lecturer,a19dd3fa-9327-45e2-9b43-4df3d8970879,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-582,23/05/2022,22/06/2022,27/05/2022,FALSE,0,On time,0,0,Available / Returned
+696,student,28cde833-7991-407c-9689-fa41d95d739e,Color and Composition,A. Silva,Pearl Academic Press,art,ART-404,30/11/2023,14/12/2023,09/12/2023,TRUE,1,Overdue,3,60,Reserved
+697,staff,de288034-4f2b-4c90-a66e-1e7a782e9b20,Color and Composition,A. Silva,Pearl Academic Press,art,ART-179,14/08/2022,04/09/2022,26/08/2022,TRUE,1,Overdue,13,260,Reserved
+698,student,aede382c-00a5-44dc-a39d-bb766d7c8504,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-492,14/02/2022,28/02/2022,23/02/2022,TRUE,1,Overdue,5,100,Reserved
+699,student,d9c12671-ce59-414e-9504-7fcfc98e07e4,Ancient Civilizations,Priya Menon,Pearl Academic Press,history,HIS-931,19/03/2025,02/04/2025,01/04/2025,FALSE,1,Overdue,19,380,Borrowed - Overdue
+700,lecturer,a007dd9d-7dfa-4e27-8218-af0cbc16629f,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-952,30/08/2020,29/09/2020,01/09/2020,TRUE,0,On time,0,0,Reserved
+701,staff,1def3b4d-86a3-450c-abd3-1e599e406446,Digital Society,Kevin Brown,Global Learning House,non-fiction,NF-426,31/03/2022,21/04/2022,06/04/2022,TRUE,0,On time,0,0,Reserved
+702,lecturer,79b8d643-7da2-4853-875e-95f3123e6cb0,The Last Letter,Meera Collins,Northern Books,fiction,FIC-657,07/01/2021,06/02/2021,14/01/2021,TRUE,0,On time,0,0,Reserved
+703,student,c7817fc8-8cf3-43ba-912b-c5e3cd02b3a8,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-578,13/12/2022,27/12/2022,14/12/2022,TRUE,0,On time,0,0,Reserved
+704,staff,bd3218f2-6cc3-4b9e-b240-dfc3395918e4,Leadership Basics,A. Jayawardena,Global Learning House,non-fiction,NF-362,11/09/2020,02/10/2020,01/10/2020,FALSE,1,Overdue,15,300,Borrowed - Overdue
+705,lecturer,b2554559-2514-4888-8e35-4adc2eaf4c71,Art Through Time,Victor Silva,Campus Publications,art,ART-716,31/08/2024,30/09/2024,06/09/2024,FALSE,0,On time,0,0,Available / Returned
+706,student,907d05e2-3566-4dc8-869e-48da0609f166,Earth and Space Science,L. Anderson,Global Learning House,science,SCI-303,05/05/2023,19/05/2023,20/05/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+707,lecturer,c6d987a5-c538-4785-bf96-12eec6689bdd,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-468,31/01/2020,01/03/2020,20/02/2020,FALSE,1,Overdue,17,340,Borrowed - Overdue
+708,lecturer,608113f2-963a-4293-a3fd-10fecd8ab5bb,The Silent River,Anita Rao,EduWorld Press,fiction,FIC-685,03/03/2023,02/04/2023,23/03/2023,TRUE,1,Overdue,4,80,Reserved
+709,lecturer,53ac5582-408a-4fbd-b512-6126b20987ec,Creative Drawing,Nisha Raj,Northern Books,art,ART-807,13/02/2025,15/03/2025,03/03/2025,FALSE,1,Overdue,9,180,Borrowed - Overdue
+710,staff,5ce104a7-afa9-40ff-bc46-4b95eb5e2527,Basics of Biology,Sarah Green,Global Learning House,science,SCI-421,13/10/2020,03/11/2020,31/10/2020,TRUE,1,Overdue,12,240,Reserved
+711,staff,1b87c410-7df9-40ec-8d1e-27f29f53d876,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-218,24/10/2020,14/11/2020,10/11/2020,FALSE,1,Overdue,8,160,Borrowed - Overdue
+712,staff,35803536-eaf2-47ac-93d5-063eeb7eae44,The Last Letter,Meera Collins,Global Learning House,fiction,FIC-432,28/02/2021,21/03/2021,04/03/2021,FALSE,0,On time,0,0,Available / Returned
+713,lecturer,bde6ae63-1a07-408a-9575-b9a270c0855a,Principles of Design,Emily Hart,EduWorld Press,art,ART-450,19/05/2023,18/06/2023,07/06/2023,TRUE,1,Overdue,3,60,Reserved
+714,staff,da847de4-21fd-4d2b-a4b2-bbd797c32eef,Art Through Time,Victor Silva,Global Learning House,art,ART-746,22/01/2021,12/02/2021,25/01/2021,FALSE,0,On time,0,0,Available / Returned
+715,staff,391f05c6-f675-46d5-b9bc-7ebd7b57ad78,Beyond the Gate,N. Perera,EduWorld Press,fiction,FIC-384,25/03/2020,15/04/2020,08/04/2020,FALSE,1,Overdue,6,120,Borrowed - Overdue
+716,lecturer,bd9573e0-e602-4f81-853a-e671665ad915,Modern Art Guide,Laura King,EduWorld Press,art,ART-418,14/08/2021,13/09/2021,19/08/2021,FALSE,0,On time,0,0,Available / Returned
+717,student,c57b5730-1017-410c-b871-42cc4e3e7b36,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-116,17/05/2021,31/05/2021,23/05/2021,FALSE,0,On time,0,0,Available / Returned
+718,staff,88c28cd8-d467-4f73-b701-6eaba43ecf6e,Island Dreams,S. Wijesinghe,Pearl Academic Press,fiction,FIC-318,28/07/2023,18/08/2023,14/08/2023,TRUE,1,Overdue,16,320,Reserved
+719,student,eecf719d-67f2-438a-a57e-1bf7e21a5bfa,World History Overview,James Carter,Campus Publications,history,HIS-370,13/04/2025,27/04/2025,14/04/2025,TRUE,0,On time,0,0,Reserved
+720,lecturer,ab7a28bc-889c-4eef-9e06-b17434c84f8b,Chemistry in Daily Life,Prof. David Lee,EduWorld Press,science,SCI-302,17/04/2023,17/05/2023,01/05/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+721,staff,c7787b3d-5806-4beb-98aa-1f260acd3e6c,Island Dreams,S. Wijesinghe,Pearl Academic Press,fiction,FIC-128,24/03/2025,14/04/2025,25/03/2025,TRUE,0,On time,0,0,Reserved
+722,lecturer,f1970d52-1e3b-4f04-8362-cbc8eaa101d7,Ancient Civilizations,Priya Menon,Global Learning House,history,HIS-191,12/11/2022,12/12/2022,18/11/2022,FALSE,0,On time,0,0,Available / Returned
+723,student,b78e6329-f406-4846-8d90-39a27a56145f,Principles of Design,Emily Hart,EduWorld Press,art,ART-625,16/10/2022,30/10/2022,19/10/2022,FALSE,0,On time,0,0,Available / Returned
+724,staff,111d23f3-0fa6-4149-8c86-1acb23bc642d,Art Through Time,Victor Silva,Global Learning House,art,ART-351,22/06/2022,13/07/2022,04/07/2022,FALSE,1,Overdue,1,20,Borrowed - Overdue
+725,lecturer,6052fd16-ccd3-4cec-b0cf-f4622b2838eb,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-974,03/03/2024,02/04/2024,16/03/2024,FALSE,1,Overdue,7,140,Borrowed - Overdue
+726,lecturer,bc324653-d248-43aa-9674-1d63c678be9e,Cultural Heritage,Latha Raman,Northern Books,history,HIS-849,20/03/2022,19/04/2022,22/03/2022,TRUE,0,On time,0,0,Reserved
+727,student,e00916f7-e8f7-4c93-b24b-ac20d6189438,Introduction to Physics,Dr. Alan Reed,Northern Books,science,SCI-570,25/01/2023,08/02/2023,05/02/2023,TRUE,1,Overdue,8,160,Reserved
+728,lecturer,76cad514-c232-43bd-bd59-9193771dbca7,Color and Composition,A. Silva,EduWorld Press,art,ART-134,25/01/2020,24/02/2020,07/02/2020,FALSE,1,Overdue,17,340,Borrowed - Overdue
+729,student,155597cc-2f8d-46b4-9c99-13d97e59e86e,Creative Drawing,Nisha Raj,Northern Books,art,ART-797,11/08/2021,25/08/2021,22/08/2021,TRUE,1,Overdue,13,260,Reserved
+730,student,90a1e938-2f1c-4fe6-b618-eb60c6b4080c,Midnight Pages,R. K. Fernando,Global Learning House,fiction,FIC-411,21/11/2022,05/12/2022,24/11/2022,FALSE,0,On time,0,0,Available / Returned
+731,staff,39e92474-69b8-4911-b9d4-348db05bfb5f,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-260,28/09/2021,19/10/2021,06/10/2021,FALSE,1,Overdue,5,100,Borrowed - Overdue
+732,staff,b3cc19e0-6844-4fae-98e9-80fd2ce38b29,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-341,28/05/2022,18/06/2022,08/06/2022,TRUE,1,Overdue,15,300,Reserved
+733,student,1768b7b9-ee13-4c7c-a829-45aa4ddfafbb,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-430,06/12/2023,20/12/2023,09/12/2023,FALSE,0,On time,0,0,Available / Returned
+734,student,df4cd23d-12f7-4771-9e6a-d7eb5f884987,Basics of Biology,Sarah Green,Northern Books,science,SCI-976,14/08/2021,28/08/2021,21/08/2021,FALSE,0,On time,0,0,Available / Returned
+735,lecturer,56efe245-0ba3-40ee-8f30-f38ef98021a6,Communication Skills,Peter Clarke,Campus Publications,non-fiction,NF-559,04/01/2020,03/02/2020,09/01/2020,FALSE,0,On time,0,0,Available / Returned
+736,lecturer,e51ce181-59d7-4086-8667-e7612c2009e7,Modern Art Guide,Laura King,Global Learning House,art,ART-498,17/12/2021,16/01/2022,25/12/2021,FALSE,1,Overdue,19,380,Borrowed - Overdue
+737,staff,635e02dc-e1bb-49ea-a06e-cb1487b2d8bc,Art Through Time,Victor Silva,Campus Publications,art,ART-931,18/12/2021,08/01/2022,24/12/2021,FALSE,0,On time,0,0,Available / Returned
+738,lecturer,964b28e0-26a6-4ccd-9060-b4ee00ec9194,Art Through Time,Victor Silva,EduWorld Press,art,ART-496,28/11/2020,28/12/2020,05/12/2020,FALSE,0,On time,0,0,Available / Returned
+739,student,74dbe38b-afd5-4e61-89b3-1e671f15f63e,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-962,01/02/2023,15/02/2023,17/02/2023,TRUE,1,Overdue,2,40,Reserved
+740,lecturer,6f06986f-2979-4438-bcda-6d56811b4476,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-403,21/01/2020,20/02/2020,29/01/2020,FALSE,1,Overdue,14,280,Borrowed - Overdue
+741,staff,725377b4-b7af-4416-b184-ec0d688bdb98,Ancient Civilizations,Priya Menon,Global Learning House,history,HIS-536,21/05/2020,11/06/2020,10/06/2020,FALSE,1,Overdue,1,20,Borrowed - Overdue
+742,staff,f9839b96-ee13-4e9d-8c87-2b30cc38e097,History of Sri Lanka,D. Senanayake,Global Learning House,history,HIS-702,07/09/2020,28/09/2020,14/09/2020,FALSE,0,On time,0,0,Available / Returned
+743,lecturer,8255e2f1-a373-4fb7-a167-c18a84887e10,Digital Society,Kevin Brown,Campus Publications,non-fiction,NF-351,14/03/2020,13/04/2020,22/03/2020,TRUE,1,Overdue,14,280,Reserved
+744,student,345133fd-9fa3-478d-b886-5a46ca1fba22,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-188,30/01/2021,13/02/2021,31/01/2021,TRUE,0,On time,0,0,Reserved
+745,lecturer,a41c81f1-2139-4f3f-b300-f98256bdefea,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-625,26/10/2024,25/11/2024,11/11/2024,TRUE,1,Overdue,12,240,Reserved
+746,lecturer,f5a3a680-39a6-44f8-8d66-2fef0c8d37ef,Modern Asia,Robert Adams,Global Learning House,history,HIS-468,27/06/2022,27/07/2022,29/06/2022,TRUE,0,On time,0,0,Reserved
+747,student,27322605-6ff9-45fe-a8bb-a964ae409ef4,Communication Skills,Peter Clarke,EduWorld Press,non-fiction,NF-684,13/11/2023,27/11/2023,14/11/2023,TRUE,0,On time,0,0,Reserved
+748,student,d4fc756d-bd0d-4322-8a08-85cea73cf19e,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-221,12/03/2023,26/03/2023,19/03/2023,TRUE,0,On time,0,0,Reserved
+749,lecturer,365dfa4d-ac56-4b64-82f2-9b0484c7fdc1,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-697,02/09/2022,02/10/2022,22/09/2022,TRUE,1,Overdue,8,160,Reserved
+750,lecturer,cb2ae61b-2f09-471e-a2b4-506763951206,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-514,07/04/2020,07/05/2020,14/04/2020,TRUE,0,On time,0,0,Reserved
+751,lecturer,d6be2f87-8cb6-4c2f-b1fb-dc18887146a7,Ancient Civilizations,Priya Menon,Pearl Academic Press,history,HIS-951,21/09/2023,21/10/2023,02/10/2023,TRUE,1,Overdue,6,120,Reserved
+752,staff,727769fb-befa-4594-9f43-82dd2b12a5ce,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-517,25/08/2022,15/09/2022,02/09/2022,FALSE,1,Overdue,13,260,Borrowed - Overdue
+753,lecturer,f562cf2f-fd0c-4f56-9a9d-762caddd0068,Color and Composition,A. Silva,EduWorld Press,art,ART-744,03/11/2023,03/12/2023,18/11/2023,FALSE,1,Overdue,17,340,Borrowed - Overdue
+754,staff,d1e60e89-bc3d-4eb1-95b0-99d12b327f35,Learning to Research,Maria Stone,Northern Books,non-fiction,NF-538,01/03/2025,22/03/2025,11/03/2025,TRUE,1,Overdue,16,320,Reserved
+755,staff,bd607310-80c8-4d22-be8c-cbb615edc561,Color and Composition,A. Silva,Global Learning House,art,ART-884,18/09/2022,09/10/2022,25/09/2022,TRUE,0,On time,0,0,Reserved
+756,staff,aa23588d-d436-4035-94bc-c8e5a3656a55,Beyond the Gate,N. Perera,EduWorld Press,fiction,FIC-754,29/08/2020,19/09/2020,09/09/2020,TRUE,1,Overdue,8,160,Reserved
+757,student,62624972-d102-464b-a308-ef20548c5039,Ancient Civilizations,Priya Menon,Pearl Academic Press,history,HIS-481,05/07/2022,19/07/2022,18/07/2022,TRUE,1,Overdue,16,320,Reserved
+758,staff,06cfa103-6d52-4961-8347-9a8145908cd0,Modern Asia,Robert Adams,Northern Books,history,HIS-268,27/07/2020,17/08/2020,15/08/2020,FALSE,1,Overdue,14,280,Borrowed - Overdue
+759,lecturer,960d31d8-84bb-4c68-b2bb-f38c9c1d0b1c,History of Sri Lanka,D. Senanayake,Campus Publications,history,HIS-382,19/06/2024,19/07/2024,21/06/2024,FALSE,0,On time,0,0,Available / Returned
+760,staff,e585d384-41a9-4ff0-9811-d87b56ba03e5,Effective Study Skills,Dr. Helen Morris,Global Learning House,non-fiction,NF-170,25/09/2024,16/10/2024,12/10/2024,TRUE,1,Overdue,13,260,Reserved
+761,lecturer,718a2e1f-dbd4-46f2-9fc0-1b156be2e8a2,World History Overview,James Carter,Northern Books,history,HIS-995,15/04/2022,15/05/2022,03/05/2022,FALSE,1,Overdue,8,160,Borrowed - Overdue
+762,lecturer,972d98a9-0c70-436b-b358-0d1ba695e44b,Modern Art Guide,Laura King,Campus Publications,art,ART-558,21/05/2024,20/06/2024,02/06/2024,TRUE,1,Overdue,15,300,Reserved
+763,lecturer,66ab7ab6-44b1-43b9-8f5f-247e13190359,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-990,03/02/2022,05/03/2022,08/02/2022,TRUE,0,On time,0,0,Reserved
+764,lecturer,87d7fba6-e504-4e23-ab29-6ca251f63f93,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-732,22/10/2020,21/11/2020,03/11/2020,FALSE,1,Overdue,18,360,Borrowed - Overdue
+765,staff,2a941f88-45f4-47ff-b7d7-adf6744a3cb5,Basics of Biology,Sarah Green,Campus Publications,science,SCI-341,28/08/2022,18/09/2022,11/09/2022,TRUE,1,Overdue,9,180,Reserved
+766,staff,cf4779e6-8e16-4e05-97f8-ac3921a395e1,Cultural Heritage,Latha Raman,EduWorld Press,history,HIS-104,10/08/2020,31/08/2020,14/08/2020,FALSE,0,On time,0,0,Available / Returned
+767,student,b0d2730e-274f-48f4-9080-c2251214f37d,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-664,12/01/2021,26/01/2021,26/01/2021,TRUE,1,Overdue,15,300,Reserved
+768,student,7b9a7f07-5ce6-4aa3-8f90-b89e9ca843a5,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-989,16/06/2024,30/06/2024,19/06/2024,FALSE,0,On time,0,0,Available / Returned
+769,lecturer,71ce9ddd-14a9-4bda-b448-e298abaa6732,Modern Asia,Robert Adams,EduWorld Press,history,HIS-803,04/12/2020,03/01/2021,20/12/2020,FALSE,1,Overdue,10,200,Borrowed - Overdue
+770,lecturer,6abe23e7-11ef-4ace-bda1-0dd5673d9288,Learning to Research,Maria Stone,Northern Books,non-fiction,NF-598,07/08/2022,06/09/2022,16/08/2022,FALSE,1,Overdue,3,60,Borrowed - Overdue
+771,lecturer,82949d95-ffdc-4491-8258-af769c1dffa4,Leadership Basics,A. Jayawardena,Global Learning House,non-fiction,NF-982,20/07/2021,19/08/2021,28/07/2021,TRUE,1,Overdue,1,20,Reserved
+772,student,ee3a4f3b-3738-4639-ab1c-e0e344d017d2,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-906,19/01/2020,02/02/2020,29/01/2020,FALSE,1,Overdue,4,80,Borrowed - Overdue
+773,student,f87a0243-932d-4db3-bdb3-c3f86a4e5d13,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-759,28/11/2020,12/12/2020,03/12/2020,FALSE,0,On time,0,0,Available / Returned
+774,lecturer,f50f5ed4-f2cd-4397-a544-38e5a5d747ad,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-846,20/03/2024,19/04/2024,29/03/2024,FALSE,1,Overdue,16,320,Borrowed - Overdue
+775,staff,9079ef3a-abf7-48f7-bdb9-82161fc76a2d,Creative Drawing,Nisha Raj,Northern Books,art,ART-757,23/09/2020,14/10/2020,24/09/2020,FALSE,0,On time,0,0,Available / Returned
+776,student,baa589bb-f676-4e90-9030-8c1cc6f81442,Art Through Time,Victor Silva,EduWorld Press,art,ART-381,24/01/2020,07/02/2020,13/02/2020,TRUE,1,Overdue,6,120,Reserved
+777,staff,98146af2-8e52-4997-9ec0-4843d11cc468,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-208,26/02/2020,18/03/2020,01/03/2020,TRUE,0,On time,0,0,Reserved
+778,lecturer,aebd4b55-f8c4-4c00-aecf-bdf548f8bf2e,Communication Skills,Peter Clarke,EduWorld Press,non-fiction,NF-514,21/04/2023,21/05/2023,03/05/2023,FALSE,1,Overdue,12,240,Borrowed - Overdue
+779,student,4fbcdc1c-3719-4c6e-9644-e08d40296cf5,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-663,05/11/2024,19/11/2024,16/11/2024,TRUE,1,Overdue,4,80,Reserved
+780,student,ff8baf05-a659-4146-b1cc-d0fba7b1fd5f,History of Sri Lanka,D. Senanayake,Northern Books,history,HIS-247,12/05/2021,26/05/2021,13/05/2021,FALSE,0,On time,0,0,Available / Returned
+781,student,0a60655b-6087-48a2-8cc6-a4531016bdf9,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-846,05/07/2023,19/07/2023,20/07/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+782,staff,bf6cc0bb-208f-4b04-a3ef-c5b928410fae,Communication Skills,Peter Clarke,Northern Books,non-fiction,NF-854,31/10/2023,21/11/2023,02/11/2023,TRUE,0,On time,0,0,Reserved
+783,staff,6aa2646c-d400-4dcc-b882-1d08ad85cab7,Modern Asia,Robert Adams,EduWorld Press,history,HIS-738,09/10/2022,30/10/2022,23/10/2022,FALSE,1,Overdue,9,180,Borrowed - Overdue
+784,lecturer,4d4a601e-83cc-4d66-bea2-6731ffd23cae,Introduction to Physics,Dr. Alan Reed,Northern Books,science,SCI-545,23/01/2024,22/02/2024,01/02/2024,TRUE,1,Overdue,4,80,Reserved
+785,staff,ca348ecb-b29d-4840-abc0-1df8d58cac74,The Last Letter,Meera Collins,Northern Books,fiction,FIC-887,04/10/2022,25/10/2022,11/10/2022,TRUE,0,On time,0,0,Reserved
+786,staff,e4d3927a-cbb2-476e-a519-c4825704b2ff,The Last Letter,Meera Collins,Campus Publications,fiction,FIC-232,26/09/2021,17/10/2021,06/10/2021,TRUE,1,Overdue,17,340,Reserved
+787,staff,492cddc6-0038-412a-a751-b38549edb357,Modern Art Guide,Laura King,Northern Books,art,ART-768,03/09/2024,24/09/2024,06/09/2024,TRUE,0,On time,0,0,Reserved
+788,lecturer,697f4f82-34c1-4a2e-a507-7ac80c4a2e2e,Island Dreams,S. Wijesinghe,Campus Publications,fiction,FIC-558,13/02/2022,15/03/2022,28/02/2022,TRUE,1,Overdue,13,260,Reserved
+789,student,e5f38856-e430-495d-90e0-0317c49b42bf,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-296,11/01/2025,25/01/2025,17/01/2025,TRUE,0,On time,0,0,Reserved
+790,student,aecd0e99-0eeb-4fb0-ad7a-90ea61247231,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-446,04/01/2021,18/01/2021,07/01/2021,FALSE,0,On time,0,0,Available / Returned
+791,staff,d966bd51-edc1-47b7-a4c4-618b7f78e2dd,Ancient Civilizations,Priya Menon,Global Learning House,history,HIS-156,07/12/2021,28/12/2021,19/12/2021,FALSE,1,Overdue,17,340,Borrowed - Overdue
+792,student,645566ce-67fc-430b-91ce-1dde915cada0,Introduction to Physics,Dr. Alan Reed,Pearl Academic Press,science,SCI-295,23/06/2021,07/07/2021,01/07/2021,FALSE,1,Overdue,6,120,Borrowed - Overdue
+793,staff,520eec49-5855-42c1-a7c6-f4b41d7e08de,Island Dreams,S. Wijesinghe,EduWorld Press,fiction,FIC-288,14/06/2022,05/07/2022,20/06/2022,FALSE,0,On time,0,0,Available / Returned
+794,staff,ecb9b6e0-ad3a-4900-b501-12b11d1b4eea,Art Through Time,Victor Silva,Northern Books,art,ART-511,24/05/2020,14/06/2020,26/05/2020,TRUE,0,On time,0,0,Reserved
+795,staff,5211276b-361a-482c-8452-7740d9da8f1b,Creative Drawing,Nisha Raj,Pearl Academic Press,art,ART-192,15/01/2021,05/02/2021,30/01/2021,FALSE,1,Overdue,3,60,Borrowed - Overdue
+796,student,e3870ada-4ce4-4b8d-9f43-0b5b27696f83,Chemistry in Daily Life,Prof. David Lee,Campus Publications,science,SCI-122,31/05/2022,14/06/2022,03/06/2022,TRUE,0,On time,0,0,Reserved
+797,student,75cf6548-49cd-455a-954c-397e445d9feb,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-819,09/02/2025,23/02/2025,01/03/2025,FALSE,1,Overdue,6,120,Borrowed - Overdue
+798,lecturer,bb2e5419-3718-45bb-8f2c-2ef4eab13699,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-741,19/01/2021,18/02/2021,26/01/2021,TRUE,0,On time,0,0,Reserved
+799,lecturer,4e64631d-0226-4a1d-b71d-785a8b110a3b,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-399,21/12/2023,20/01/2024,07/01/2024,FALSE,1,Overdue,3,60,Borrowed - Overdue
+800,lecturer,b9fc87b4-f410-45c9-87b9-d31fff268cb3,Beyond the Gate,N. Perera,Pearl Academic Press,fiction,FIC-814,23/11/2024,23/12/2024,11/12/2024,TRUE,1,Overdue,17,340,Reserved
+801,staff,326c4114-0893-4520-98bb-96847a98a8c1,Principles of Design,Emily Hart,Campus Publications,art,ART-655,14/03/2023,04/04/2023,23/03/2023,FALSE,1,Overdue,1,20,Borrowed - Overdue
+802,staff,b5f4c32c-3893-451b-831e-e5ed8f2d4269,Modern Asia,Robert Adams,EduWorld Press,history,HIS-178,19/01/2024,09/02/2024,31/01/2024,FALSE,1,Overdue,7,140,Borrowed - Overdue
+803,lecturer,255a8462-8e53-41c7-b4ee-fea9ab330fde,Modern Art Guide,Laura King,Pearl Academic Press,art,ART-483,07/08/2023,06/09/2023,23/08/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+804,student,13ca838f-acb4-475c-a42c-347eb5daf878,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-541,03/11/2022,17/11/2022,11/11/2022,FALSE,1,Overdue,13,260,Borrowed - Overdue
+805,lecturer,d16c8431-584c-45f6-83d3-906cbe9cee99,Beyond the Gate,N. Perera,Pearl Academic Press,fiction,FIC-344,24/07/2022,23/08/2022,30/07/2022,FALSE,0,On time,0,0,Available / Returned
+806,lecturer,11e2b3bd-e5b6-491d-9a46-798a525ea408,Midnight Pages,R. K. Fernando,Campus Publications,fiction,FIC-836,18/08/2023,17/09/2023,29/08/2023,TRUE,1,Overdue,7,140,Reserved
+807,staff,58133340-8f21-4e1e-b240-86b8f34387b8,Communication Skills,Peter Clarke,Northern Books,non-fiction,NF-549,01/09/2024,22/09/2024,21/09/2024,TRUE,1,Overdue,3,60,Reserved
+808,staff,a29743d5-a9c9-44d2-aee7-c7b491b49298,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-712,24/03/2022,14/04/2022,26/03/2022,FALSE,0,On time,0,0,Available / Returned
+809,lecturer,5e67bf48-4b35-44c0-ac34-ef2c45fc4b9d,Modern Art Guide,Laura King,Pearl Academic Press,art,ART-493,17/09/2023,17/10/2023,01/10/2023,TRUE,1,Overdue,9,180,Reserved
+810,lecturer,b92eb22a-6ad5-48e6-b726-d8ce34fa571e,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-861,07/08/2022,06/09/2022,14/08/2022,TRUE,0,On time,0,0,Reserved
+811,staff,f4907966-0f91-4947-b47f-c7278da99ba5,Chemistry in Daily Life,Prof. David Lee,Northern Books,science,SCI-382,12/03/2020,02/04/2020,21/03/2020,FALSE,1,Overdue,20,400,Borrowed - Overdue
+812,student,f4207979-7016-43cb-80ae-acf334772383,Learning to Research,Maria Stone,Northern Books,non-fiction,NF-883,27/11/2023,11/12/2023,02/12/2023,TRUE,0,On time,0,0,Reserved
+813,student,9568cd87-9356-493f-bfce-4a37e101589e,Cultural Heritage,Latha Raman,Northern Books,history,HIS-234,01/11/2020,15/11/2020,20/11/2020,TRUE,1,Overdue,5,100,Reserved
+814,student,0a59be14-f3c0-4b95-aa03-dd08c7dbbbd8,Principles of Design,Emily Hart,Pearl Academic Press,art,ART-430,21/05/2024,04/06/2024,09/06/2024,TRUE,1,Overdue,5,100,Reserved
+815,student,72456c97-5516-407f-a651-4c382f045657,Computer Science Fundamentals,M. Kumar,Pearl Academic Press,science,SCI-609,14/11/2021,28/11/2021,16/11/2021,TRUE,0,On time,0,0,Reserved
+816,staff,becf240b-56b1-438c-aef7-7bfaf24ddd7e,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-466,17/03/2021,07/04/2021,25/03/2021,TRUE,1,Overdue,2,40,Reserved
+817,lecturer,13705548-b2d7-480c-91fa-b1bdac6e9725,World History Overview,James Carter,Pearl Academic Press,history,HIS-555,14/03/2021,13/04/2021,23/03/2021,FALSE,1,Overdue,18,360,Borrowed - Overdue
+818,student,1ecf3e9a-c094-44f5-9a50-aef3e1f85777,World History Overview,James Carter,Global Learning House,history,HIS-570,10/10/2024,24/10/2024,27/10/2024,FALSE,1,Overdue,3,60,Borrowed - Overdue
+819,lecturer,9870c869-ad76-4c77-b540-fe24d8190168,World History Overview,James Carter,Global Learning House,history,HIS-535,24/11/2022,24/12/2022,08/12/2022,FALSE,1,Overdue,9,180,Borrowed - Overdue
+820,staff,eea2ea13-fcb3-4481-8cc0-91662b8393a5,Effective Study Skills,Dr. Helen Morris,Northern Books,non-fiction,NF-865,31/01/2020,21/02/2020,01/02/2020,FALSE,0,On time,0,0,Available / Returned
+821,student,857f3323-3f9b-4e27-8b66-6e6eb8f3e163,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-854,20/09/2024,04/10/2024,08/10/2024,FALSE,1,Overdue,4,80,Borrowed - Overdue
+822,student,5a5db290-7075-48f7-ad0a-0532ac5be4d0,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-758,26/03/2025,09/04/2025,09/04/2025,TRUE,1,Overdue,11,220,Reserved
+823,student,8b868116-1b61-4f74-97f9-7cb022a817d0,Modern Art Guide,Laura King,EduWorld Press,art,ART-193,22/12/2021,05/01/2022,10/01/2022,FALSE,1,Overdue,5,100,Borrowed - Overdue
+824,lecturer,a4fd9a9e-c628-431f-80e9-5006d1527a95,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-377,25/06/2021,25/07/2021,29/06/2021,FALSE,0,On time,0,0,Available / Returned
+825,staff,680b9572-5489-4c8a-b15c-18d89db8b47a,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-329,24/05/2020,14/06/2020,08/06/2020,TRUE,1,Overdue,12,240,Reserved
+826,student,d058801b-0d8c-4ead-8234-f9e819413c41,Island Dreams,S. Wijesinghe,EduWorld Press,fiction,FIC-988,10/09/2023,24/09/2023,17/09/2023,FALSE,0,On time,0,0,Available / Returned
+827,student,5c16e8ad-92fc-4bc2-973a-bfabce310ad9,Ancient Civilizations,Priya Menon,Campus Publications,history,HIS-426,09/06/2024,23/06/2024,12/06/2024,FALSE,0,On time,0,0,Available / Returned
+828,lecturer,9d0a54b1-14e1-4d43-9fbc-2c47093b114f,Computer Science Fundamentals,M. Kumar,Northern Books,science,SCI-184,02/02/2022,04/03/2022,14/02/2022,FALSE,1,Overdue,9,180,Borrowed - Overdue
+829,staff,24f6b5f7-9fb6-4739-8757-2a794f0b6bc2,Art Through Time,Victor Silva,Campus Publications,art,ART-256,12/05/2024,02/06/2024,21/05/2024,TRUE,1,Overdue,6,120,Reserved
+830,student,5a2617d3-5c04-4cb0-b25d-8b4dfe0d0346,Chemistry in Daily Life,Prof. David Lee,Northern Books,science,SCI-842,06/10/2023,20/10/2023,19/10/2023,FALSE,1,Overdue,19,380,Borrowed - Overdue
+831,staff,16ac2dcc-53e5-42e2-adeb-f9ba8dbb55f9,History of Sri Lanka,D. Senanayake,EduWorld Press,history,HIS-477,14/06/2023,05/07/2023,20/06/2023,FALSE,0,On time,0,0,Available / Returned
+832,staff,01a76ce2-100e-4452-8c64-5d220b10aa83,World History Overview,James Carter,Campus Publications,history,HIS-620,21/12/2020,11/01/2021,05/01/2021,TRUE,1,Overdue,14,280,Reserved
+833,staff,5b2bb629-9c9d-4971-bd99-791425480c0d,Beyond the Gate,N. Perera,Pearl Academic Press,fiction,FIC-524,05/11/2021,26/11/2021,24/11/2021,TRUE,1,Overdue,17,340,Reserved
+834,staff,6f18f796-afb8-42b6-9f41-02264666f1f7,Color and Composition,A. Silva,Campus Publications,art,ART-974,14/05/2023,04/06/2023,03/06/2023,TRUE,1,Overdue,17,340,Reserved
+835,staff,1733a7c6-7f12-4780-9e3d-745a5fc95527,Color and Composition,A. Silva,Campus Publications,art,ART-194,05/09/2020,26/09/2020,21/09/2020,TRUE,1,Overdue,14,280,Reserved
+836,student,d779b276-7238-4b9d-a1db-8bd67b93ed19,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-583,09/12/2021,23/12/2021,12/12/2021,TRUE,0,On time,0,0,Reserved
+837,student,348183da-a576-4a95-aec8-e475013280d4,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-271,22/02/2020,07/03/2020,07/03/2020,FALSE,1,Overdue,4,80,Borrowed - Overdue
+838,student,04e4a8c7-d4d4-4d8b-9a6c-443efddf4de7,Ancient Civilizations,Priya Menon,Pearl Academic Press,history,HIS-251,06/11/2021,20/11/2021,23/11/2021,TRUE,1,Overdue,3,60,Reserved
+839,student,d32fef41-0d7e-404b-a13f-8c42804b4bba,Art Through Time,Victor Silva,EduWorld Press,art,ART-421,26/10/2021,09/11/2021,01/11/2021,TRUE,0,On time,0,0,Reserved
+840,staff,464dcf91-8e5b-46b9-83d3-e7908d6486ae,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-406,06/06/2022,27/06/2022,13/06/2022,FALSE,0,On time,0,0,Available / Returned
+841,lecturer,727081cb-e0fd-449a-bb8c-982d6fee96b3,Ancient Civilizations,Priya Menon,EduWorld Press,history,HIS-456,02/02/2023,04/03/2023,09/02/2023,FALSE,0,On time,0,0,Available / Returned
+842,staff,985c6da6-3556-4c40-9ab1-391942d94aa6,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-853,03/01/2021,24/01/2021,19/01/2021,TRUE,1,Overdue,13,260,Reserved
+843,staff,179f75f2-7893-409a-b92e-bd66376f1d1b,Creative Drawing,Nisha Raj,Northern Books,art,ART-527,25/04/2020,16/05/2020,10/05/2020,FALSE,1,Overdue,5,100,Borrowed - Overdue
+844,staff,d127d78a-9129-493b-9eaa-0672b0a9980c,World History Overview,James Carter,Pearl Academic Press,history,HIS-860,01/04/2020,22/04/2020,17/04/2020,TRUE,1,Overdue,18,360,Reserved
+845,staff,e11203e9-6073-4bd3-931e-e027b015ebbf,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-565,05/08/2024,26/08/2024,20/08/2024,TRUE,1,Overdue,11,220,Reserved
+846,student,325ea587-958a-470d-81e6-64126216e88d,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-584,06/04/2023,20/04/2023,10/04/2023,FALSE,0,On time,0,0,Available / Returned
+847,student,05d8ebf1-b402-4147-8458-d5a0caf4f5d2,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-800,08/05/2023,22/05/2023,21/05/2023,FALSE,1,Overdue,2,40,Borrowed - Overdue
+848,lecturer,dd367e4c-960f-4840-b213-537717282c62,World History Overview,James Carter,Northern Books,history,HIS-765,01/03/2021,31/03/2021,03/03/2021,FALSE,0,On time,0,0,Available / Returned
+849,lecturer,cde44f7b-ea87-4d49-902f-0b0a50452824,Island Dreams,S. Wijesinghe,EduWorld Press,fiction,FIC-468,25/12/2024,24/01/2025,10/01/2025,TRUE,1,Overdue,7,140,Reserved
+850,staff,b7ed4786-b901-4de1-8f1e-a42f9d0c45cb,Cultural Heritage,Latha Raman,Pearl Academic Press,history,HIS-629,27/01/2024,17/02/2024,04/02/2024,TRUE,1,Overdue,19,380,Reserved
+851,student,7bc86425-f125-4998-a3bb-fad198de353b,Color and Composition,A. Silva,Global Learning House,art,ART-914,23/11/2023,07/12/2023,02/12/2023,TRUE,1,Overdue,11,220,Reserved
+852,staff,9ec1676f-7dab-4f1a-a4b4-3044ce95edb6,Principles of Design,Emily Hart,Pearl Academic Press,art,ART-710,15/09/2022,06/10/2022,26/09/2022,TRUE,1,Overdue,6,120,Reserved
+853,lecturer,73f4ddb4-265a-4527-8b30-b6ffd76d11ef,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-659,22/06/2024,22/07/2024,11/07/2024,TRUE,1,Overdue,17,340,Reserved
+854,staff,76f03309-f062-427c-bb17-fbf474c2f57f,Modern Art Guide,Laura King,Campus Publications,art,ART-273,05/04/2025,26/04/2025,07/04/2025,FALSE,0,On time,0,0,Available / Returned
+855,lecturer,9acbebc6-fbf2-4b75-a175-97b8924ce220,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-261,18/04/2020,18/05/2020,21/04/2020,TRUE,0,On time,0,0,Reserved
+856,staff,126f90f1-ac6c-4575-a16c-3e92783071f7,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-331,12/10/2022,02/11/2022,29/10/2022,TRUE,1,Overdue,9,180,Reserved
+857,student,c5a3db3f-23da-4436-ab11-df3978394567,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-891,12/05/2022,26/05/2022,23/05/2022,FALSE,1,Overdue,12,240,Borrowed - Overdue
+858,staff,262e4e75-5551-40ad-8961-3731fc6ce9f5,Creative Drawing,Nisha Raj,EduWorld Press,art,ART-547,23/11/2024,14/12/2024,08/12/2024,FALSE,1,Overdue,3,60,Borrowed - Overdue
+859,staff,a98047b8-cd65-4954-8e52-82f50f2d5e8f,Cultural Heritage,Latha Raman,Northern Books,history,HIS-134,21/07/2021,11/08/2021,28/07/2021,FALSE,0,On time,0,0,Available / Returned
+860,staff,7c549073-54f0-4d1f-b167-ce754e41b517,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-916,11/12/2022,01/01/2023,22/12/2022,FALSE,1,Overdue,14,280,Borrowed - Overdue
+861,staff,ac95d7bf-01cb-4f9c-9c89-8cd88719a0d8,Communication Skills,Peter Clarke,Pearl Academic Press,non-fiction,NF-214,20/04/2024,11/05/2024,23/04/2024,TRUE,0,On time,0,0,Reserved
+862,lecturer,40a6f267-bd0b-40dd-a129-1a9e7b6ae9aa,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-499,18/07/2022,17/08/2022,01/08/2022,TRUE,1,Overdue,18,360,Reserved
+863,student,a9a755f7-996f-4d88-82fd-6157389c9040,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-525,06/07/2023,20/07/2023,16/07/2023,FALSE,1,Overdue,5,100,Borrowed - Overdue
+864,student,c421c53d-a1dd-497b-a66a-faeadb6a823e,Art Through Time,Victor Silva,Northern Books,art,ART-991,24/04/2022,08/05/2022,01/05/2022,FALSE,0,On time,0,0,Available / Returned
+865,student,2e6fe1a9-cbca-4674-a68f-8559734376c5,Basics of Biology,Sarah Green,Global Learning House,science,SCI-246,05/11/2021,19/11/2021,10/11/2021,TRUE,0,On time,0,0,Reserved
+866,staff,e897b131-8dd2-4676-baed-78cda781f0b2,Creative Drawing,Nisha Raj,Northern Books,art,ART-842,18/06/2024,09/07/2024,08/07/2024,TRUE,1,Overdue,2,40,Reserved
+867,student,6e53dd28-907e-4337-8b29-69a335ec25a1,Basics of Biology,Sarah Green,Campus Publications,science,SCI-981,05/05/2023,19/05/2023,06/05/2023,FALSE,0,On time,0,0,Available / Returned
+868,lecturer,2a04a88d-a8e9-4ca7-8b5a-bc6a77a97590,The Silent River,Anita Rao,Global Learning House,fiction,FIC-405,11/05/2022,10/06/2022,17/05/2022,FALSE,0,On time,0,0,Available / Returned
+869,student,1a10978e-c9c9-458b-a266-f054264655f0,Ancient Civilizations,Priya Menon,EduWorld Press,history,HIS-641,12/10/2023,26/10/2023,15/10/2023,TRUE,0,On time,0,0,Reserved
+870,staff,f0592372-495f-4505-b102-86b6403e4f24,Ancient Civilizations,Priya Menon,Campus Publications,history,HIS-166,31/12/2023,21/01/2024,08/01/2024,FALSE,1,Overdue,9,180,Borrowed - Overdue
+871,student,e39e86ce-4144-48ae-84e8-adf55c52dd60,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-789,26/03/2023,09/04/2023,31/03/2023,TRUE,0,On time,0,0,Reserved
+872,staff,2bad462a-92e8-4e8c-9808-8d687f26492a,Art Through Time,Victor Silva,Northern Books,art,ART-256,06/11/2024,27/11/2024,20/11/2024,TRUE,1,Overdue,3,60,Reserved
+873,staff,cdb62f9a-7818-4f3b-b503-f6c58fe33a94,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-212,08/06/2020,29/06/2020,17/06/2020,FALSE,1,Overdue,4,80,Borrowed - Overdue
+874,lecturer,36b8d75f-5b1a-4010-bb07-79f4179537f9,History of Sri Lanka,D. Senanayake,Pearl Academic Press,history,HIS-267,25/11/2020,25/12/2020,27/11/2020,FALSE,0,On time,0,0,Available / Returned
+875,lecturer,fb38d280-c342-4294-bc83-7bfdbd716488,Computer Science Fundamentals,M. Kumar,Pearl Academic Press,science,SCI-179,01/04/2020,01/05/2020,03/04/2020,TRUE,0,On time,0,0,Reserved
+876,student,03628779-2475-4169-b6bd-ec05fe969d00,Effective Study Skills,Dr. Helen Morris,Pearl Academic Press,non-fiction,NF-675,16/02/2021,02/03/2021,26/02/2021,FALSE,1,Overdue,12,240,Borrowed - Overdue
+877,staff,2bdcd757-c5aa-4120-92e5-d3c642cc0712,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-836,02/10/2023,23/10/2023,11/10/2023,FALSE,1,Overdue,8,160,Borrowed - Overdue
+878,lecturer,09bad90d-cb34-452f-9f9b-f41cabda14d5,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-803,27/04/2024,27/05/2024,28/04/2024,FALSE,0,On time,0,0,Available / Returned
+879,staff,ef480e23-d117-48b6-9e2a-1ee028f4db2e,Principles of Design,Emily Hart,Campus Publications,art,ART-250,06/03/2020,27/03/2020,21/03/2020,TRUE,1,Overdue,18,360,Reserved
+880,student,3f2901bd-a09e-45d0-aeb9-e31b69dfc836,Cultural Heritage,Latha Raman,Campus Publications,history,HIS-564,12/12/2021,26/12/2021,14/12/2021,TRUE,0,On time,0,0,Reserved
+881,staff,722b7f4b-d77e-47ee-a6ac-4c0a4239f2f3,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-474,17/10/2024,07/11/2024,27/10/2024,FALSE,1,Overdue,15,300,Borrowed - Overdue
+882,staff,4cc612b7-253c-46f1-92f9-df4e4d8ed636,The Last Letter,Meera Collins,Campus Publications,fiction,FIC-802,09/05/2021,30/05/2021,21/05/2021,TRUE,1,Overdue,2,40,Reserved
+883,lecturer,2a96137e-2b4c-451a-bad6-c8fec6ffb5a8,Ancient Civilizations,Priya Menon,Pearl Academic Press,history,HIS-146,27/04/2023,27/05/2023,15/05/2023,TRUE,1,Overdue,16,320,Reserved
+884,staff,1ef23e6c-fe2a-4f91-970d-649659c1de93,Island Dreams,S. Wijesinghe,Global Learning House,fiction,FIC-968,18/11/2020,09/12/2020,25/11/2020,TRUE,0,On time,0,0,Reserved
+885,lecturer,ba535397-52f0-41f9-ad59-cd5ae2fb0ea6,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-685,01/01/2023,31/01/2023,12/01/2023,FALSE,1,Overdue,17,340,Borrowed - Overdue
+886,student,15eaccaf-f502-45f9-8450-703ff27eb4a3,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-986,03/08/2021,17/08/2021,16/08/2021,TRUE,1,Overdue,13,260,Reserved
+887,student,0233a163-ca16-4a7c-9584-ca2285261248,The Silent River,Anita Rao,Northern Books,fiction,FIC-965,28/11/2024,12/12/2024,16/12/2024,TRUE,1,Overdue,4,80,Reserved
+888,staff,ef8622f3-2258-4fee-8eb3-b8239a7cf88e,Ancient Civilizations,Priya Menon,Global Learning House,history,HIS-281,20/02/2025,13/03/2025,03/03/2025,FALSE,1,Overdue,4,80,Borrowed - Overdue
+889,staff,19998c03-bed9-4c10-ae57-b44c36ec463c,Earth and Space Science,L. Anderson,Global Learning House,science,SCI-688,29/01/2023,19/02/2023,17/02/2023,TRUE,1,Overdue,1,20,Reserved
+890,lecturer,2ccf56e9-6523-40c0-9684-4a4af03746e5,Ancient Civilizations,Priya Menon,Northern Books,history,HIS-716,21/04/2023,21/05/2023,25/04/2023,TRUE,0,On time,0,0,Reserved
+891,student,4bfe9324-e94f-4889-a408-2e6a6bc2fca6,Beyond the Gate,N. Perera,Pearl Academic Press,fiction,FIC-959,05/11/2022,19/11/2022,06/11/2022,FALSE,0,On time,0,0,Available / Returned
+892,staff,e22afef4-aeee-44cc-872a-671cd5e4856c,Communication Skills,Peter Clarke,Campus Publications,non-fiction,NF-654,07/08/2020,28/08/2020,19/08/2020,TRUE,1,Overdue,4,80,Reserved
+893,student,008aada1-0809-4eff-8c6e-ab020cfc3622,Color and Composition,A. Silva,EduWorld Press,art,ART-359,23/04/2024,07/05/2024,29/04/2024,TRUE,0,On time,0,0,Reserved
+894,staff,cee0044d-e183-415f-8a94-8f589958583d,Color and Composition,A. Silva,Pearl Academic Press,art,ART-304,03/03/2022,24/03/2022,14/03/2022,FALSE,1,Overdue,11,220,Borrowed - Overdue
+895,lecturer,d8b4b542-1d2a-4e5f-8018-b268d7be83e5,Modern Asia,Robert Adams,Pearl Academic Press,history,HIS-868,17/09/2022,17/10/2022,24/09/2022,FALSE,0,On time,0,0,Available / Returned
+896,lecturer,50283995-6696-4ce7-99a9-09f1b2534342,Basics of Biology,Sarah Green,Pearl Academic Press,science,SCI-741,22/09/2021,22/10/2021,04/10/2021,FALSE,1,Overdue,11,220,Borrowed - Overdue
+897,lecturer,0a1706c9-386d-4495-8099-4c57fa9e8515,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-585,24/12/2022,23/01/2023,04/01/2023,FALSE,1,Overdue,11,220,Borrowed - Overdue
+898,student,b7d2421c-b9cb-46e3-8f29-d19d66497726,Color and Composition,A. Silva,Global Learning House,art,ART-254,09/01/2022,23/01/2022,16/01/2022,FALSE,0,On time,0,0,Available / Returned
+899,staff,81333a93-e30b-4a0d-ad7d-e0795cd8fd97,Principles of Design,Emily Hart,Northern Books,art,ART-895,23/03/2022,13/04/2022,07/04/2022,FALSE,1,Overdue,3,60,Borrowed - Overdue
+900,lecturer,efb6e5c9-f022-4fad-aba1-3bb0454bb37c,Learning to Research,Maria Stone,Northern Books,non-fiction,NF-663,30/09/2023,30/10/2023,13/10/2023,TRUE,1,Overdue,16,320,Reserved
+901,staff,b1e79bf5-f7a1-4489-a899-cf671a12a74c,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-966,27/05/2021,17/06/2021,09/06/2021,FALSE,1,Overdue,1,20,Borrowed - Overdue
+902,lecturer,edae59c7-cb05-4884-9636-ce249e026f0b,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-291,06/10/2020,05/11/2020,09/10/2020,TRUE,0,On time,0,0,Reserved
+903,lecturer,b73b19ed-cb47-4dcb-9a2e-983dceea1349,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-782,02/03/2024,01/04/2024,14/03/2024,FALSE,1,Overdue,10,200,Borrowed - Overdue
+904,staff,73486a5d-0e64-4ca1-aec2-4cb50c3927a5,Creative Drawing,Nisha Raj,Global Learning House,art,ART-902,07/04/2022,28/04/2022,19/04/2022,FALSE,1,Overdue,14,280,Borrowed - Overdue
+905,staff,1d8ac910-7478-4791-8ff6-2b6338bafcc1,The Last Letter,Meera Collins,Pearl Academic Press,fiction,FIC-512,22/07/2021,12/08/2021,27/07/2021,TRUE,0,On time,0,0,Reserved
+906,student,d2351451-9eff-4eee-a4c0-e82efd8d65ac,Digital Society,Kevin Brown,Global Learning House,non-fiction,NF-991,03/10/2023,17/10/2023,17/10/2023,TRUE,1,Overdue,18,360,Reserved
+907,staff,450e108f-8f7d-4129-b860-d7e18198c52b,Introduction to Physics,Dr. Alan Reed,Global Learning House,science,SCI-370,21/12/2020,11/01/2021,09/01/2021,FALSE,1,Overdue,1,20,Borrowed - Overdue
+908,staff,84d8e0aa-a414-4b80-af99-9d44f4b79477,Modern Art Guide,Laura King,Pearl Academic Press,art,ART-328,11/02/2020,03/03/2020,20/02/2020,TRUE,1,Overdue,3,60,Reserved
+909,student,ceefa59b-e4a7-422f-9225-0fb1e8669489,Earth and Space Science,L. Anderson,Campus Publications,science,SCI-638,08/11/2020,22/11/2020,25/11/2020,TRUE,1,Overdue,3,60,Reserved
+910,lecturer,948a81ac-be3d-4deb-994a-c4b15733860d,The Silent River,Anita Rao,Northern Books,fiction,FIC-165,09/02/2025,11/03/2025,27/02/2025,TRUE,1,Overdue,5,100,Reserved
+911,staff,60843824-f12f-4c8e-9dfc-cf436980c38b,World History Overview,James Carter,EduWorld Press,history,HIS-105,18/04/2022,09/05/2022,24/04/2022,FALSE,0,On time,0,0,Available / Returned
+912,lecturer,b0459415-0eb7-4533-929a-27418a00bced,Computer Science Fundamentals,M. Kumar,EduWorld Press,science,SCI-189,19/07/2023,18/08/2023,06/08/2023,FALSE,1,Overdue,15,300,Borrowed - Overdue
+913,student,babb5e4e-e0b1-45ce-b86e-e50d439e07ac,Cultural Heritage,Latha Raman,EduWorld Press,history,HIS-594,22/12/2022,05/01/2023,28/12/2022,TRUE,0,On time,0,0,Reserved
+914,student,64dbe455-49a1-41b5-9fea-67f058dcea0f,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-414,26/07/2021,09/08/2021,30/07/2021,TRUE,0,On time,0,0,Reserved
+915,staff,7382f1c2-9819-441b-83e4-31f8a69eccd7,Midnight Pages,R. K. Fernando,Global Learning House,fiction,FIC-556,25/04/2024,16/05/2024,07/05/2024,FALSE,1,Overdue,1,20,Borrowed - Overdue
+916,student,3653291f-2caf-4c8d-acb5-574f652ae035,Ancient Civilizations,Priya Menon,Global Learning House,history,HIS-766,29/05/2023,12/06/2023,02/06/2023,TRUE,0,On time,0,0,Reserved
+917,student,1d3acb20-3914-4e4d-b299-d6414ada43af,Midnight Pages,R. K. Fernando,Pearl Academic Press,fiction,FIC-481,24/04/2024,08/05/2024,26/04/2024,FALSE,0,On time,0,0,Available / Returned
+918,staff,0ae9c7e7-4b78-4a33-9591-84ed9d1d977b,Digital Society,Kevin Brown,Global Learning House,non-fiction,NF-926,14/10/2023,04/11/2023,28/10/2023,TRUE,1,Overdue,8,160,Reserved
+919,lecturer,94d78443-74d0-4d54-b92e-dc889465b74c,The Last Letter,Meera Collins,Northern Books,fiction,FIC-927,12/10/2023,11/11/2023,28/10/2023,FALSE,1,Overdue,11,220,Borrowed - Overdue
+920,lecturer,d30eb859-154b-43b8-909a-8b93c70cf1df,Leadership Basics,A. Jayawardena,Campus Publications,non-fiction,NF-757,18/10/2022,17/11/2022,27/10/2022,TRUE,1,Overdue,11,220,Reserved
+921,lecturer,97bb2179-bd47-4a39-b7f4-68ac1de38e14,Color and Composition,A. Silva,Global Learning House,art,ART-224,10/05/2024,09/06/2024,13/05/2024,FALSE,0,On time,0,0,Available / Returned
+922,staff,a8999764-a23a-4503-abaf-a4145bc19e04,Midnight Pages,R. K. Fernando,EduWorld Press,fiction,FIC-766,09/11/2024,30/11/2024,25/11/2024,FALSE,1,Overdue,1,20,Borrowed - Overdue
+923,staff,46a20b05-deeb-4f60-bf5a-39bc8c6c3c35,Leadership Basics,A. Jayawardena,EduWorld Press,non-fiction,NF-977,02/11/2021,23/11/2021,11/11/2021,FALSE,1,Overdue,9,180,Borrowed - Overdue
+924,lecturer,a5a7bd27-6f8b-42da-a61d-c1b4fa8f6898,Island Dreams,S. Wijesinghe,Northern Books,fiction,FIC-173,05/03/2020,04/04/2020,09/03/2020,FALSE,0,On time,0,0,Available / Returned
+925,student,c7bb6bdf-5097-49f1-8645-7783989e8113,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-256,05/02/2021,19/02/2021,13/02/2021,FALSE,1,Overdue,18,360,Borrowed - Overdue
+926,student,95b3367c-e785-49aa-a2e6-98a052ff3e05,Computer Science Fundamentals,M. Kumar,Global Learning House,science,SCI-189,19/02/2023,05/03/2023,11/03/2023,TRUE,1,Overdue,6,120,Reserved
+927,staff,fec49fe0-abea-482f-9ee1-a2890dc28c81,Computer Science Fundamentals,M. Kumar,Global Learning House,science,SCI-174,25/11/2022,16/12/2022,03/12/2022,TRUE,1,Overdue,5,100,Reserved
+928,lecturer,1f67626a-73cf-46aa-bc1e-c9fb825d0360,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-666,17/06/2023,17/07/2023,05/07/2023,TRUE,1,Overdue,17,340,Reserved
+929,lecturer,48fda223-d759-4282-9bc9-e698ddb797dd,Beyond the Gate,N. Perera,Pearl Academic Press,fiction,FIC-229,31/10/2022,30/11/2022,18/11/2022,TRUE,1,Overdue,10,200,Reserved
+930,staff,f2e05b8f-3ca7-4b05-b192-c13184f408a8,World History Overview,James Carter,Northern Books,history,HIS-210,23/12/2022,13/01/2023,06/01/2023,FALSE,1,Overdue,16,320,Borrowed - Overdue
+931,staff,e29dd334-e493-49b7-ae3f-01149e570d62,The Last Letter,Meera Collins,Campus Publications,fiction,FIC-482,01/05/2021,22/05/2021,15/05/2021,FALSE,1,Overdue,16,320,Borrowed - Overdue
+932,lecturer,0a6c6c31-54d1-4766-9b67-bb1890fcd994,Modern Asia,Robert Adams,Global Learning House,history,HIS-258,15/06/2023,15/07/2023,02/07/2023,FALSE,1,Overdue,20,400,Borrowed - Overdue
+933,staff,adf6a570-7c1f-40c8-8bfc-7187f983bf15,Creative Drawing,Nisha Raj,EduWorld Press,art,ART-132,25/04/2021,16/05/2021,27/04/2021,TRUE,0,On time,0,0,Reserved
+934,staff,41f74624-2caf-43a7-9777-caaaad83238f,Creative Drawing,Nisha Raj,Pearl Academic Press,art,ART-102,29/01/2024,19/02/2024,13/02/2024,TRUE,1,Overdue,9,180,Reserved
+935,lecturer,e2b79641-cb49-4ade-8727-842902322dd2,Chemistry in Daily Life,Prof. David Lee,Global Learning House,science,SCI-112,01/11/2024,01/12/2024,03/11/2024,TRUE,0,On time,0,0,Reserved
+936,staff,6526d7ca-6830-475c-80f8-4184d4c9e4e9,Digital Society,Kevin Brown,Pearl Academic Press,non-fiction,NF-731,08/08/2024,29/08/2024,20/08/2024,FALSE,1,Overdue,12,240,Borrowed - Overdue
+937,student,328ffc88-d25c-4555-a52d-98ffbc05c629,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-582,31/03/2025,14/04/2025,09/04/2025,TRUE,1,Overdue,12,240,Reserved
+938,staff,3a5ef598-5f2f-437a-9139-3256c5c92f57,Creative Drawing,Nisha Raj,EduWorld Press,art,ART-372,23/08/2020,13/09/2020,24/08/2020,FALSE,0,On time,0,0,Available / Returned
+939,lecturer,c8c3c904-67dc-4710-ad30-4e07f66d2b1b,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-819,19/09/2024,19/10/2024,24/09/2024,TRUE,0,On time,0,0,Reserved
+940,staff,f3d8e98b-078a-4e12-80b8-c47121f4c99d,Cultural Heritage,Latha Raman,Northern Books,history,HIS-569,31/05/2023,21/06/2023,04/06/2023,TRUE,0,On time,0,0,Reserved
+941,staff,44eee7e1-f9cc-43f3-8094-0292f5297c78,Creative Drawing,Nisha Raj,Pearl Academic Press,art,ART-997,31/10/2021,21/11/2021,03/11/2021,TRUE,0,On time,0,0,Reserved
+942,lecturer,e5b971a7-0670-4126-9792-3320a06d2853,Creative Drawing,Nisha Raj,Global Learning House,art,ART-622,28/05/2020,27/06/2020,04/06/2020,FALSE,0,On time,0,0,Available / Returned
+943,lecturer,5d9c21c0-b18c-4811-b159-45ac43e651e2,Introduction to Physics,Dr. Alan Reed,EduWorld Press,science,SCI-905,03/10/2023,02/11/2023,10/10/2023,TRUE,0,On time,0,0,Reserved
+944,lecturer,e2ad7bfe-1992-42c5-8bc7-a48f992bb873,History of Sri Lanka,D. Senanayake,Northern Books,history,HIS-887,16/05/2020,15/06/2020,21/05/2020,FALSE,0,On time,0,0,Available / Returned
+945,lecturer,90effcc1-4b7d-4fa7-b1a9-bd29bfa6a7f7,Creative Drawing,Nisha Raj,Pearl Academic Press,art,ART-107,20/07/2024,19/08/2024,01/08/2024,TRUE,1,Overdue,1,20,Reserved
+946,lecturer,a2f9f892-05c3-4b10-8e04-c936d9a7fae7,The Silent River,Anita Rao,Global Learning House,fiction,FIC-170,25/07/2024,24/08/2024,29/07/2024,FALSE,0,On time,0,0,Available / Returned
+947,staff,b801c93d-d173-4bd1-bcc0-4819b5b5281c,Color and Composition,A. Silva,Northern Books,art,ART-589,22/09/2020,13/10/2020,29/09/2020,TRUE,0,On time,0,0,Reserved
+948,lecturer,92416001-b9b9-4a32-8aa9-f53d6f041e1f,Basics of Biology,Sarah Green,EduWorld Press,science,SCI-826,14/01/2020,13/02/2020,28/01/2020,TRUE,1,Overdue,16,320,Reserved
+949,staff,3f542fbe-13e3-4368-9ec1-b3e0245147a5,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-765,14/01/2022,04/02/2022,21/01/2022,FALSE,0,On time,0,0,Available / Returned
+950,student,162e477f-1aea-4e48-ae8f-f4a7b680d7fc,Ancient Civilizations,Priya Menon,Pearl Academic Press,history,HIS-746,29/01/2021,12/02/2021,02/02/2021,FALSE,0,On time,0,0,Available / Returned
+951,student,39b122f5-f42c-445b-b7dd-d96ca2744599,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-964,07/02/2022,21/02/2022,12/02/2022,TRUE,0,On time,0,0,Reserved
+952,student,aedaa531-9627-4bbd-8ec6-7c7a125f8215,Principles of Design,Emily Hart,Northern Books,art,ART-450,03/09/2022,17/09/2022,06/09/2022,TRUE,0,On time,0,0,Reserved
+953,lecturer,e1bb9385-8654-4187-ab7e-334d325b51bc,Introduction to Physics,Dr. Alan Reed,EduWorld Press,science,SCI-210,11/12/2023,10/01/2024,30/12/2023,TRUE,1,Overdue,8,160,Reserved
+954,student,f5a2dc11-2a57-4432-b681-9054706d0d3c,Art Through Time,Victor Silva,Northern Books,art,ART-266,25/03/2020,08/04/2020,30/03/2020,FALSE,0,On time,0,0,Available / Returned
+955,lecturer,786561d2-9dda-4860-a685-53b1f9213bf7,Earth and Space Science,L. Anderson,EduWorld Press,science,SCI-533,19/09/2023,19/10/2023,08/10/2023,TRUE,1,Overdue,2,40,Reserved
+956,student,c3e983c3-a992-4a1b-a375-7beb79044e6d,Midnight Pages,R. K. Fernando,Northern Books,fiction,FIC-591,18/04/2024,02/05/2024,24/04/2024,TRUE,0,On time,0,0,Reserved
+957,staff,79bee1d9-5cbf-441f-a8d8-aa28e51c0480,Art Through Time,Victor Silva,Campus Publications,art,ART-771,21/03/2025,11/04/2025,30/03/2025,FALSE,1,Overdue,7,140,Borrowed - Overdue
+958,student,77bc1ad8-653c-4170-a95a-3b7d6c93d083,Computer Science Fundamentals,M. Kumar,Pearl Academic Press,science,SCI-939,09/06/2020,23/06/2020,15/06/2020,FALSE,0,On time,0,0,Available / Returned
+959,lecturer,ee990c15-cd93-459f-b356-5b89535babde,World History Overview,James Carter,Pearl Academic Press,history,HIS-805,01/05/2020,31/05/2020,06/05/2020,TRUE,0,On time,0,0,Reserved
+960,staff,5414c24c-cd55-46b2-a3cf-32cceb2167f8,Basics of Biology,Sarah Green,Northern Books,science,SCI-281,22/01/2020,12/02/2020,02/02/2020,TRUE,1,Overdue,10,200,Reserved
+961,staff,33056454-e20c-4289-9079-b3987574abcb,World History Overview,James Carter,Pearl Academic Press,history,HIS-125,12/11/2022,03/12/2022,27/11/2022,TRUE,1,Overdue,7,140,Reserved
+962,lecturer,3131ea24-7abb-405e-a514-48321ebe7247,Digital Society,Kevin Brown,EduWorld Press,non-fiction,NF-846,31/10/2023,30/11/2023,12/11/2023,TRUE,1,Overdue,11,220,Reserved
+963,lecturer,d3dcffc5-fa1b-4c0c-9d47-e86f23adea7d,Effective Study Skills,Dr. Helen Morris,Campus Publications,non-fiction,NF-685,29/04/2024,29/05/2024,07/05/2024,FALSE,1,Overdue,1,20,Borrowed - Overdue
+964,student,4bde7d89-1772-4702-90ef-33e54115692b,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-179,05/01/2021,19/01/2021,24/01/2021,FALSE,1,Overdue,5,100,Borrowed - Overdue
+965,lecturer,febe217a-d596-464d-bbb3-45e2f43a0778,Computer Science Fundamentals,M. Kumar,Pearl Academic Press,science,SCI-569,24/10/2022,23/11/2022,08/11/2022,TRUE,1,Overdue,19,380,Reserved
+966,lecturer,64eee709-16ba-441d-a962-3dafb9423130,Chemistry in Daily Life,Prof. David Lee,Pearl Academic Press,science,SCI-432,23/07/2020,22/08/2020,01/08/2020,TRUE,1,Overdue,3,60,Reserved
+967,staff,0380e548-d975-4de5-820d-2893634789f6,Color and Composition,A. Silva,Campus Publications,art,ART-389,01/06/2022,22/06/2022,13/06/2022,FALSE,1,Overdue,16,320,Borrowed - Overdue
+968,staff,f9ce6ae3-79ab-44cf-8dc5-0337c76e975f,Introduction to Physics,Dr. Alan Reed,Campus Publications,science,SCI-840,05/01/2025,26/01/2025,15/01/2025,TRUE,1,Overdue,10,200,Reserved
+969,staff,bd43c50f-dd11-4808-bfd6-b49ba9f856e0,History of Sri Lanka,D. Senanayake,Pearl Academic Press,history,HIS-687,01/04/2020,22/04/2020,02/04/2020,FALSE,0,On time,0,0,Available / Returned
+970,lecturer,232b8189-95ff-46e2-b97d-8ec42bf0ca1b,Effective Study Skills,Dr. Helen Morris,EduWorld Press,non-fiction,NF-895,15/03/2022,14/04/2022,18/03/2022,TRUE,0,On time,0,0,Reserved
+971,staff,ba297875-7106-4f46-b05c-b6d6b52ba399,Learning to Research,Maria Stone,Pearl Academic Press,non-fiction,NF-603,11/09/2023,02/10/2023,16/09/2023,TRUE,0,On time,0,0,Reserved
+972,lecturer,5f549d03-4553-4053-aaa8-3db345336093,Beyond the Gate,N. Perera,Northern Books,fiction,FIC-454,29/05/2023,28/06/2023,05/06/2023,FALSE,0,On time,0,0,Available / Returned
+973,student,9a67b2b4-8327-4d59-b650-498f4e1764e8,Introduction to Physics,Dr. Alan Reed,EduWorld Press,science,SCI-800,04/05/2023,18/05/2023,18/05/2023,FALSE,1,Overdue,14,280,Borrowed - Overdue
+974,lecturer,6b291510-6a32-4a6a-a59c-275ed8cd73f3,Art Through Time,Victor Silva,Northern Books,art,ART-191,06/03/2025,05/04/2025,13/03/2025,FALSE,0,On time,0,0,Available / Returned
+975,lecturer,32fa59e8-544b-4592-af86-ff4a9ec69219,The Last Letter,Meera Collins,Global Learning House,fiction,FIC-272,24/07/2023,23/08/2023,31/07/2023,TRUE,0,On time,0,0,Reserved
+976,student,c5d232a3-b14d-40d4-95f4-0ad875e6d253,Art Through Time,Victor Silva,Global Learning House,art,ART-451,12/01/2021,26/01/2021,19/01/2021,TRUE,0,On time,0,0,Reserved
+977,lecturer,cdb25109-321f-475f-8b6f-04bf111bc83f,Basics of Biology,Sarah Green,Campus Publications,science,SCI-241,28/05/2024,27/06/2024,11/06/2024,TRUE,1,Overdue,2,40,Reserved
+978,student,7e263f7c-8622-4edd-bedf-1d347400835d,History of Sri Lanka,D. Senanayake,Pearl Academic Press,history,HIS-107,04/08/2022,18/08/2022,14/08/2022,TRUE,1,Overdue,18,360,Reserved
+979,staff,6929a523-9959-45e0-9d3d-2a9830b9bd73,Leadership Basics,A. Jayawardena,Northern Books,non-fiction,NF-247,09/02/2024,01/03/2024,15/02/2024,TRUE,0,On time,0,0,Reserved
+980,student,33bb6ceb-3755-49f5-bc31-f6e646f5ee6a,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-464,16/01/2025,30/01/2025,26/01/2025,FALSE,1,Overdue,20,400,Borrowed - Overdue
+981,lecturer,c7be1bf8-7bcc-403a-ba44-c4aff3ee4ae2,Chemistry in Daily Life,Prof. David Lee,Global Learning House,science,SCI-252,23/12/2024,22/01/2025,12/01/2025,FALSE,1,Overdue,11,220,Borrowed - Overdue
+982,student,4bab1644-eb39-4c49-9bb8-3d22c1cf9527,Computer Science Fundamentals,M. Kumar,Campus Publications,science,SCI-214,08/11/2021,22/11/2021,22/11/2021,TRUE,1,Overdue,7,140,Reserved
+983,staff,4857aa8f-6e0e-41c4-b4f9-a5d67565067a,Art Through Time,Victor Silva,Northern Books,art,ART-906,12/10/2023,02/11/2023,31/10/2023,FALSE,1,Overdue,7,140,Borrowed - Overdue
+984,student,87130ae7-139a-48b7-82bb-14f932916691,The Silent River,Anita Rao,EduWorld Press,fiction,FIC-440,23/04/2021,07/05/2021,01/05/2021,TRUE,1,Overdue,9,180,Reserved
+985,lecturer,d5b7ea69-5d87-49ff-8008-f454f6e85d1f,Cultural Heritage,Latha Raman,EduWorld Press,history,HIS-709,26/01/2022,25/02/2022,31/01/2022,TRUE,0,On time,0,0,Reserved
+986,student,5c151cf5-f463-40ea-b3f0-723c40e5ea08,Midnight Pages,R. K. Fernando,Campus Publications,fiction,FIC-721,12/05/2020,26/05/2020,28/05/2020,FALSE,1,Overdue,2,40,Borrowed - Overdue
+987,student,1587b587-846a-40c2-8d6b-b42bb6e44f01,Beyond the Gate,N. Perera,Global Learning House,fiction,FIC-149,26/11/2024,10/12/2024,12/12/2024,FALSE,1,Overdue,2,40,Borrowed - Overdue
+988,staff,e89cf68e-3c0a-4be4-92a1-324499f7962d,Learning to Research,Maria Stone,Campus Publications,non-fiction,NF-248,06/01/2025,27/01/2025,13/01/2025,TRUE,0,On time,0,0,Reserved
+989,staff,fd5fd47e-f313-413e-95c5-5634477ae520,Cultural Heritage,Latha Raman,Global Learning House,history,HIS-464,28/02/2021,21/03/2021,04/03/2021,TRUE,0,On time,0,0,Reserved
+990,staff,2170cc9b-2f8a-4320-bf62-e1e0316e99a3,World History Overview,James Carter,Campus Publications,history,HIS-130,03/09/2022,24/09/2022,14/09/2022,FALSE,1,Overdue,2,40,Borrowed - Overdue
+991,lecturer,551c0538-3866-4d24-ade7-cc1ba477d70d,Cultural Heritage,Latha Raman,Campus Publications,history,HIS-184,29/11/2024,29/12/2024,09/12/2024,FALSE,1,Overdue,13,260,Borrowed - Overdue
+992,lecturer,52be02bd-a798-4428-9453-9e3c879d9e20,Communication Skills,Peter Clarke,Global Learning House,non-fiction,NF-989,15/10/2021,14/11/2021,26/10/2021,FALSE,1,Overdue,16,320,Borrowed - Overdue
+993,staff,1bdd021c-3801-4829-95e6-007f0bd0aadb,Digital Society,Kevin Brown,Northern Books,non-fiction,NF-981,04/03/2021,25/03/2021,15/03/2021,FALSE,1,Overdue,9,180,Borrowed - Overdue
+994,student,be99e937-f1ad-47a0-b13e-d88d49fdb42f,Creative Drawing,Nisha Raj,EduWorld Press,art,ART-467,11/05/2023,25/05/2023,29/05/2023,TRUE,1,Overdue,4,80,Reserved
+995,lecturer,d8590d72-f1e7-4aed-b118-9b6683d2975d,Color and Composition,A. Silva,Campus Publications,art,ART-949,18/06/2022,18/07/2022,25/06/2022,TRUE,0,On time,0,0,Reserved
+996,student,fbdee57c-1480-465e-b418-41ad2d4d53e1,Leadership Basics,A. Jayawardena,EduWorld Press,non-fiction,NF-227,18/08/2023,01/09/2023,26/08/2023,TRUE,1,Overdue,16,320,Reserved
+997,student,69c8354d-bc4b-420a-baf1-3c1fb815a0e1,Midnight Pages,R. K. Fernando,Northern Books,fiction,FIC-781,06/03/2025,20/03/2025,15/03/2025,TRUE,1,Overdue,15,300,Reserved
+998,staff,6334faed-39a2-4465-b830-522ec704a888,Midnight Pages,R. K. Fernando,Campus Publications,fiction,FIC-486,17/09/2024,08/10/2024,27/09/2024,FALSE,1,Overdue,7,140,Borrowed - Overdue
+999,student,aaac0174-6e8e-478d-a414-8472012d56c9,Leadership Basics,A. Jayawardena,Pearl Academic Press,non-fiction,NF-772,04/04/2021,18/04/2021,06/04/2021,FALSE,0,On time,0,0,Available / Returned
+1000,lecturer,e27bc5b0-b7d2-47c3-80bc-31f499a41056,Communication Skills,Peter Clarke,EduWorld Press,non-fiction,NF-239,17/07/2020,16/08/2020,18/07/2020,FALSE,0,On time,0,0,Available / Returned

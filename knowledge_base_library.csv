@@ -1,0 +1,62 @@
+Role,Intent,Question,Answer
+Student,borrow_book,How can I borrow a book?,"You can borrow a book by using your library account or library card. The system can record the borrowed book, borrow date, due date, and user role."
+Student,return_book,How can I return a book?,"You can return the book at the library counter. The system can check the return date, return status, overdue days, and fine amount if applicable."
+Student,due_date,When should I return my book?,The chatbot can check your user ID in the library dataset and show the due date of your borrowed book.
+Student,overdue_check,Do I have overdue books?,The chatbot can check your user ID and identify whether any borrowed book has overdue status.
+Student,fine_check,Do I have a fine?,The chatbot can check the fine_amount_lkr field for your borrowed records and show the fine amount if the book is overdue.
+Student,reservation_status,Is my book reserved?,The chatbot can check the reservation_status and availability_status fields to identify whether the book is reserved.
+Student,borrow_history,Show my borrowed books,"The chatbot can show your borrowing details using your user ID, including book title, category, borrow date, due date, and return status."
+Student,book_location,Where can I find my book?,The chatbot can use the shelf_location field to tell where the selected book is located in the library.
+Student,book_availability,Is a book available?,"The chatbot can check the availability_status field to identify whether a book is available, reserved, or borrowed."
+Student,book_author,Who is the author of this book?,The chatbot can search the book_title field and return the related author name from the dataset.
+Student,book_publisher,Who published this book?,The chatbot can search the book_title field and return the related publisher name from the dataset.
+Student,category_books,Show books in a category,The chatbot can filter records by book_category and show matching book titles or categories.
+Student,recommend_books,Can you suggest books for me?,The chatbot can recommend books based on popular categories or the user���s previously borrowed book categ
+Student,library_rules,What are the library rules?,"Users should borrow books responsibly, return books on or before the due date, and pay fines for overdue returns when applicable."
+Student,late_return,What happens if I return a book late?,"If a book is returned after the due date, the system marks it as overdue and calculates days_overdue and fine_amount_lkr."
+Student,lost_card,What if I lose my library card?,Please contact the library staff to report the lost card and verify your account before borrowing new books.
+Student,renew_book,Can I renew a borrowed book?,"Book renewal depends on library policy and reservation status. If the book is reserved by another user, renewal may not be allowed."
+Student,reserved_book_available,When will my reserved book be available?,"The chatbot can check reservation and availability status, but exact availability depends on the return record in the dataset."
+Student,category_meaning,What book categories are available?,"The dataset contains book categories such as fiction, non-fiction, science, history, and art."
+Student,contact_library,How can I contact the library?,Please contact the library counter or institutional administration office for direct support.
+Lecturer,lecturer_borrow_policy,Can lecturers borrow books?,"Yes. Lecturer records are supported through the user_role field, and the chatbot can check lecturer borrowing, due date, return status, and fine details."
+Lecturer,lecturer_due_date,What is my lecturer book due date?,The chatbot can check the lecturer user ID and show the due date for borrowed books.
+Lecturer,lecturer_overdue,Do I have overdue books as a lecturer?,The chatbot can filter lecturer records by user ID and identify overdue books using overdue_status.
+Lecturer,lecturer_fine,Do lecturers have overdue fines?,"If the lecturer record has days_overdue greater than zero, the chatbot can show the related fine_amount_lkr."
+Lecturer,lecturer_history,Show my lecturer borrow history,"The chatbot can display the lecturer���s borrowed book title, category, borrow date, due date, and return s"
+Lecturer,lecturer_reservation,Can I check lecturer reservations?,Yes. The chatbot can check reservation_status and availability_status for lecturer-related borrowing records.
+Lecturer,lecturer_book_location,Where is the lecturer requested book located?,The chatbot can search the dataset and return the shelf_location of the selected book.
+Lecturer,lecturer_recommendation,Suggest books for lecturer use,The chatbot can suggest books using categories and popular borrowing patterns in the dataset.
+Staff,overdue_users,Show overdue users,"The chatbot can list records where overdue_status is 1 and display user ID, user role, book title, due date, days overdue, and fine amount."
+Staff,reserved_count,How many books are reserved?,The chatbot can count records where reservation_status is TRUE and provide the number of reserved book records.
+Staff,popular_category,Which category is most borrowed?,The chatbot can group the dataset by book_category and identify the category with the highest number of borrow records.
+Staff,library_summary,Give library summary,"The chatbot can summarize total records, reserved records, overdue records, available/returned records, and most borrowed category."
+Staff,role_analysis,Which user role borrows more books?,"The chatbot can group records by user_role and compare student, lecturer, and staff borrowing counts."
+Staff,fine_report,Show fine report,The chatbot can calculate the total fine amount using fine_amount_lkr and show overdue-related fine details.
+Staff,overdue_fine_total,What is the total overdue fine?,The chatbot can sum fine_amount_lkr for overdue records and provide the total overdue fine amount.
+Staff,category_report,Show category-wise borrow report,The chatbot can count borrow records by book_category and show category-wise usage.
+Staff,availability_report,Show availability status report,"The chatbot can count books by availability_status such as Reserved, Borrowed - Overdue, and Available / Returned."
+Staff,publisher_report,Which publisher books are borrowed most?,The chatbot can group borrowing records by publisher and identify the most common publisher.
+Staff,author_report,Which author books are borrowed most?,The chatbot can group records by author and identify the most frequently borrowed author.
+Staff,book_title_report,Which book title is borrowed most?,The chatbot can count book_title values and identify the most borrowed title.
+Staff,shelf_report,Show shelf location details,The chatbot can use shelf_location to help staff locate books and manage shelf-based records.
+Staff,student_overdue,Show student overdue records,The chatbot can filter records where user_role is student and overdue_status is 1.
+Staff,lecturer_overdue,Show lecturer overdue records,The chatbot can filter records where user_role is lecturer and overdue_status is 1.
+Staff,staff_overdue,Show staff overdue records,The chatbot can filter records where user_role is staff and overdue_status is 1.
+Staff,returned_books,Show returned books,The chatbot can filter records with availability_status as Available / Returned or return_status as On time.
+Staff,borrowed_overdue_books,Show borrowed overdue books,The chatbot can filter records where availability_status is Borrowed - Overdue.
+Staff,reservation_by_category,Which category has more reservations?,The chatbot can filter reserved records and group them by book_category.
+Staff,fine_by_role,Which user role has more fines?,The chatbot can group fine_amount_lkr by user_role and compare total fines.
+Staff,due_today,Which books are due today?,The chatbot can compare due_date with the current date and list books due today if the date field is parsed.
+Staff,return_status_report,Show return status report,The chatbot can count records by return_status such as On time and Overdue.
+Staff,data_quality_check,Check dataset quality,"The chatbot can inspect missing values, role values, status values, and basic consistency of the library dataset."
+General,greeting,Hi,"Hello! I am the Library Management Support Chatbot. I can help students, lecturers, and library staff with borrowing, returning, reservations, overdue records, fines, and library reports."
+General,help,What can you do?,"I can answer library questions, check overdue status, show return dates, locate books, provide reservation details, summarize library records, and support staff reports."
+General,about_system,What is this chatbot?,"This is a Library Management Support Chatbot that uses a custom knowledge base, dataset analysis, NLP, RAG, and an inference engine to answer user queries."
+General,data_source,What data do you use?,The chatbot uses library_data.csv for borrowing records and knowledge_base.csv for general library question-answer knowledge.
+General,not_hardcoded,Is this chatbot hardcoded?,No. The chatbot uses external CSV files and dynamic dataset analysis instead of fixed answers inside the program code.
+General,rag_meaning,How does RAG work here?,The RAG layer retrieves relevant information from the custom knowledge base and uses it as context to generate a relevant chatbot response.
+General,nlp_meaning,How does NLP work here?,"The NLP layer processes user questions, converts text into embeddings or comparable features, and helps the system understand query meaning."
+General,inference_engine,What is the inference engine?,The inference engine decides whether a user question should be answered by dataset calculation or by RAG-based knowledge retrieval.
+General,unknown_question,What happens if the chatbot does not know an answer?,"Unknown questions can be saved for future improvement, allowing the knowledge base to be updated later."
+General,goodbye,Thank you,You are welcome! Feel free to ask another library-related question.
